@@ -1,0 +1,1539 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PADDOCK — News</title>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jszip/3.10.1/jszip.min.js"></script>
+<script src="data.js"></script>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Titillium+Web:wght@400;600;700;900&family=Barlow+Condensed:wght@500;600;700;800&display=swap');
+
+  :root{
+    --bg: #0a0b0d;
+    --bg-elevated: #131519;
+    --card: #17191d;
+    --card-hover: #1d2025;
+    --red: #E10600;
+    --red-dim: #a10500;
+    --text: #f5f5f5;
+    --text-dim: #9a9ea5;
+    --line: #26292f;
+  }
+
+  *{ box-sizing: border-box; margin:0; padding:0; }
+
+  body{
+    background: var(--bg);
+    color: var(--text);
+    font-family: 'Titillium Web', sans-serif;
+    min-height: 100vh;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  /* ---------- TOP BAR ---------- */
+  .topbar{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    padding: 14px 20px;
+    background: var(--bg-elevated);
+    border-bottom: 1px solid var(--line);
+    position: sticky;
+    top:0;
+    z-index: 20;
+    gap: 12px;
+    flex-wrap: wrap;
+  }
+  .brand{
+    display:flex;
+    align-items:center;
+    gap:10px;
+    font-family:'Barlow Condensed', sans-serif;
+    font-weight:800;
+    font-size: 22px;
+    letter-spacing: 0.5px;
+  }
+  .brand .dash{
+    width: 22px;
+    height: 12px;
+    background: var(--red);
+    clip-path: polygon(15% 0, 100% 0, 85% 100%, 0% 100%);
+  }
+  .topbar-icons{
+    display:flex;
+    gap:10px;
+    align-items:center;
+    color: var(--text-dim);
+    flex-wrap: wrap;
+  }
+  .topbar-icons svg{ width:20px; height:20px; cursor:pointer; transition:.2s; flex-shrink:0; }
+  .topbar-icons svg:hover{ color:var(--text); stroke:var(--text); }
+
+  .data-btn{
+    font-family:'Barlow Condensed', sans-serif;
+    font-weight: 700;
+    font-size: 11.5px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    color: var(--text-dim);
+    background: transparent;
+    border: 1px solid var(--line);
+    border-radius: 6px;
+    padding: 6px 10px;
+    cursor: pointer;
+    transition: all .18s ease;
+    white-space: nowrap;
+  }
+  .data-btn:hover{
+    color: var(--text);
+    border-color: #3a3d44;
+  }
+  .data-btn.primary{
+    color: var(--red);
+    border-color: rgba(225,6,0,0.4);
+  }
+  .data-btn.primary:hover{
+    background: rgba(225,6,0,0.1);
+    border-color: var(--red);
+  }
+
+  /* ---------- VIEW SWITCHING ---------- */
+  .view{ display:none; }
+  .view.active{ display:block; }
+
+  /* ---------- HERO STRIP ---------- */
+  .hero{
+    padding: 20px 20px 0;
+  }
+  .hero-label{
+    display:flex;
+    align-items:center;
+    gap:8px;
+    font-family:'Barlow Condensed', sans-serif;
+    font-weight:700;
+    font-size: 13px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: var(--red);
+    margin-bottom: 10px;
+  }
+  .hero-label::before{
+    content:"";
+    width: 4px;
+    height: 14px;
+    background: var(--red);
+    display:inline-block;
+  }
+  .hero-title{
+    font-family:'Barlow Condensed', sans-serif;
+    font-weight: 800;
+    font-size: clamp(28px, 6vw, 44px);
+    line-height: 1.02;
+    letter-spacing: 0.3px;
+    text-transform: uppercase;
+  }
+  .hero-sub{
+    color: var(--text-dim);
+    margin-top: 8px;
+    font-size: 14px;
+    max-width: 560px;
+  }
+
+  /* ---------- TABS ---------- */
+  .tabs{
+    display:flex;
+    gap: 6px;
+    padding: 18px 20px 14px;
+    overflow-x: auto;
+    scrollbar-width: none;
+    border-bottom: 1px solid var(--line);
+  }
+  .tabs::-webkit-scrollbar{ display:none; }
+  .tab{
+    flex: 0 0 auto;
+    padding: 8px 16px;
+    border-radius: 999px;
+    background: var(--card);
+    border: 1px solid var(--line);
+    color: var(--text-dim);
+    font-family:'Barlow Condensed', sans-serif;
+    font-weight: 700;
+    font-size: 14px;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+    cursor: pointer;
+    transition: all .18s ease;
+    white-space: nowrap;
+  }
+  .tab:hover{ color: var(--text); border-color:#3a3d44; }
+  .tab.active{
+    background: var(--red);
+    border-color: var(--red);
+    color: #fff;
+  }
+
+  /* ---------- FEATURED CARD ---------- */
+  .featured-wrap{ padding: 18px 20px 6px; }
+  .featured{
+    position: relative;
+    border-radius: 14px;
+    overflow: hidden;
+    border: 1px solid var(--line);
+    background:
+      radial-gradient(120% 140% at 15% 15%, #1b1010 0%, #0d0d0f 55%),
+      repeating-linear-gradient(115deg, rgba(255,255,255,0.02) 0px, rgba(255,255,255,0.02) 2px, transparent 2px, transparent 22px);
+    background-size: cover;
+    background-position: center;
+    min-height: 230px;
+    display:flex;
+    flex-direction:column;
+    justify-content:flex-end;
+    padding: 22px;
+    cursor: pointer;
+    transition: transform .2s ease, border-color .2s ease;
+  }
+  .featured:hover{ transform: translateY(-2px); border-color:#3a3d44; }
+  .featured::before{
+    content:"";
+    position:absolute;
+    inset:0;
+    background: linear-gradient(to top, rgba(0,0,0,0.7) 0%, rgba(0,0,0,0.3) 50%, rgba(0,0,0,0.1) 100%);
+    pointer-events:none;
+  }
+  .chip{
+    display:inline-flex;
+    align-items:center;
+    gap:6px;
+    align-self:flex-start;
+    background: var(--red);
+    color:#fff;
+    font-family:'Barlow Condensed', sans-serif;
+    font-weight:700;
+    font-size: 11px;
+    letter-spacing: 1.5px;
+    text-transform:uppercase;
+    padding: 4px 10px;
+    border-radius: 4px;
+    margin-bottom: 12px;
+  }
+  .featured h2{
+    font-family:'Barlow Condensed', sans-serif;
+    font-weight: 800;
+    font-size: clamp(20px, 3.4vw, 30px);
+    text-transform: uppercase;
+    line-height: 1.08;
+    max-width: 640px;
+    position: relative;
+  }
+  .featured p{
+    color: var(--text-dim);
+    font-size: 13.5px;
+    margin-top: 8px;
+    max-width: 520px;
+    position: relative;
+  }
+  .meta-row{
+    display:flex;
+    gap:14px;
+    margin-top: 14px;
+    font-size: 12px;
+    color: var(--text-dim);
+    position: relative;
+  }
+  .meta-row span{ display:flex; align-items:center; gap:5px; }
+  .dot{ width:3px; height:3px; border-radius:50%; background: var(--text-dim); }
+
+  /* ---------- GRID ---------- */
+  .section-heading{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    padding: 26px 20px 12px;
+  }
+  .section-heading h3{
+    font-family:'Barlow Condensed', sans-serif;
+    font-weight: 800;
+    font-size: 18px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+  }
+  .section-heading a{
+    font-size: 12px;
+    font-weight: 700;
+    color: var(--red);
+    text-decoration:none;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+    cursor:pointer;
+  }
+
+  .grid{
+    display:grid;
+    grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+    gap: 14px;
+    padding: 0 20px 30px;
+  }
+
+  .card{
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    overflow: hidden;
+    cursor: pointer;
+    transition: transform .18s ease, border-color .18s ease, background .18s ease;
+    display:flex;
+    flex-direction:column;
+  }
+  .card:hover{
+    transform: translateY(-3px);
+    border-color: #3a3d44;
+    background: var(--card-hover);
+  }
+  .thumb{
+    height: 130px;
+    position: relative;
+    background:
+      linear-gradient(150deg, #1b1c20 0%, #101114 100%);
+    overflow:hidden;
+  }
+  .thumb img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+    display:block;
+  }
+  .thumb .placeholder-icon{
+    position:absolute; inset:0;
+    display:flex; align-items:center; justify-content:center;
+    color: #33363c;
+  }
+  .thumb .placeholder-icon svg{ width: 34px; height:34px; }
+  .card-tag{
+    position:absolute;
+    top:10px; left:10px;
+    background: rgba(0,0,0,0.55);
+    backdrop-filter: blur(3px);
+    color: var(--text-dim);
+    font-family:'Barlow Condensed', sans-serif;
+    font-size: 10.5px;
+    font-weight: 700;
+    letter-spacing: 1.2px;
+    text-transform: uppercase;
+    padding: 3px 8px;
+    border-radius: 4px;
+    z-index: 2;
+  }
+  .card-body{
+    padding: 12px 14px 14px;
+    flex:1;
+    display:flex;
+    flex-direction:column;
+    gap:8px;
+  }
+  .card-body h4{
+    font-family:'Barlow Condensed', sans-serif;
+    font-weight: 700;
+    font-size: 15px;
+    line-height: 1.25;
+    text-transform: uppercase;
+  }
+  .card-meta{
+    margin-top:auto;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    font-size: 11px;
+    color: var(--text-dim);
+  }
+  .reporter-avatar{
+    display:inline-flex;
+    align-items:center;
+    justify-content:center;
+    width: 22px; height: 22px;
+    border-radius: 50%;
+    font-family:'Barlow Condensed', sans-serif;
+    font-weight:800;
+    font-size: 10px;
+    flex-shrink:0;
+    margin-right: 5px;
+    vertical-align:middle;
+  }
+  .meta-row .reporter-avatar{
+    width: 20px; height:20px; font-size:9px;
+  }
+
+  /* ---------- STANDINGS ---------- */
+  .standings-tabs{
+    display:flex;
+    gap:6px;
+    padding: 18px 20px 6px;
+  }
+  .standings-tab{
+    flex:1;
+    text-align:center;
+    padding: 10px 12px;
+    border-radius: 8px;
+    background: var(--card);
+    border: 1px solid var(--line);
+    color: var(--text-dim);
+    font-family:'Barlow Condensed', sans-serif;
+    font-weight:700;
+    font-size: 13px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    cursor:pointer;
+    transition: all .18s ease;
+  }
+  .standings-tab.active{
+    background: var(--red);
+    border-color: var(--red);
+    color:#fff;
+  }
+  .standings-note{
+    padding: 12px 20px 0;
+    color: var(--text-dim);
+    font-size: 12.5px;
+  }
+  .standings-list{
+    padding: 14px 20px 30px;
+    display:flex;
+    flex-direction:column;
+    gap:8px;
+  }
+  .standing-row{
+    display:flex;
+    align-items:center;
+    gap:12px;
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    padding: 10px 14px;
+  }
+  .standing-pos{
+    font-family:'Barlow Condensed', sans-serif;
+    font-weight:800;
+    font-size: 16px;
+    color: var(--text-dim);
+    width: 26px;
+    flex-shrink:0;
+  }
+  .standing-swatch{
+    width:4px;
+    align-self:stretch;
+    border-radius: 3px;
+    flex-shrink:0;
+  }
+  .standing-num{
+    font-family:'Barlow Condensed', sans-serif;
+    font-weight:800;
+    font-size: 15px;
+    color: var(--text);
+    background: rgba(255,255,255,0.06);
+    border-radius: 6px;
+    padding: 3px 8px;
+    min-width: 34px;
+    text-align:center;
+    flex-shrink:0;
+  }
+  .standing-info{ flex:1; min-width:0; }
+  .standing-name{
+    font-family:'Barlow Condensed', sans-serif;
+    font-weight:700;
+    font-size: 15px;
+    text-transform:uppercase;
+    letter-spacing: 0.3px;
+    white-space: nowrap;
+    overflow:hidden;
+    text-overflow: ellipsis;
+  }
+  .standing-team{
+    font-size: 11.5px;
+    color: var(--text-dim);
+    margin-top: 1px;
+  }
+  .standing-pts{
+    font-family:'Barlow Condensed', sans-serif;
+    font-weight:800;
+    font-size: 16px;
+    text-align:right;
+    min-width: 54px;
+    flex-shrink:0;
+  }
+  .standing-pts small{
+    display:block;
+    font-size: 9px;
+    font-weight:600;
+    color: var(--text-dim);
+    letter-spacing: 1px;
+  }
+
+  /* ---------- ARCHIVE ---------- */
+  .archive-list{
+    padding: 4px 20px 30px;
+    display:flex;
+    flex-direction:column;
+    gap:10px;
+  }
+  .archive-row{
+    display:flex;
+    align-items:center;
+    gap:12px;
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    padding: 10px;
+    cursor:pointer;
+    transition: all .18s ease;
+  }
+  .archive-row:hover{ border-color:#3a3d44; background: var(--card-hover); }
+  .archive-thumb{
+    width: 56px;
+    height: 56px;
+    border-radius: 8px;
+    background: linear-gradient(150deg, #1b1c20 0%, #101114 100%);
+    flex-shrink:0;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    color:#33363c;
+    overflow:hidden;
+  }
+  .archive-thumb svg{ width:22px; height:22px; }
+  .archive-thumb img{ width:100%; height:100%; object-fit:cover; }
+  .archive-info{ flex:1; min-width:0; }
+  .archive-info h4{
+    font-family:'Barlow Condensed', sans-serif;
+    font-weight:700;
+    font-size: 14px;
+    text-transform: uppercase;
+    line-height:1.2;
+    white-space:nowrap;
+    overflow:hidden;
+    text-overflow:ellipsis;
+  }
+  .archive-meta{
+    display:flex;
+    gap:8px;
+    align-items:center;
+    margin-top: 4px;
+    font-size: 11px;
+    color: var(--text-dim);
+  }
+  .archive-meta .sec-tag{
+    background: rgba(225,6,0,0.15);
+    color: var(--red);
+    font-weight:700;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+    padding: 2px 7px;
+    border-radius: 4px;
+    font-size: 10px;
+  }
+
+  /* ---------- MODAL ---------- */
+  .modal-overlay{
+    position: fixed; top:0; left:0; right:0; bottom:0;
+    background: rgba(0,0,0,0.75);
+    backdrop-filter: blur(4px);
+    z-index: 100;
+    display: flex; align-items: center; justify-content: center;
+    padding: 20px;
+    opacity: 0; pointer-events: none;
+    transition: opacity .25s ease;
+  }
+  .modal-overlay.open{ opacity: 1; pointer-events: all; }
+  .modal-content{
+    background: var(--bg-elevated);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    max-width: 700px;
+    width: 100%;
+    max-height: 85vh;
+    overflow-y: auto;
+    padding: 28px;
+    position: relative;
+  }
+  .modal-close{
+    position: absolute; top: 16px; right: 16px;
+    width: 28px; height: 28px;
+    cursor: pointer; color: var(--text-dim);
+    transition: color .15s;
+  }
+  .modal-close:hover{ color: var(--text); }
+  .modal-close svg{ width: 100%; height: 100%; }
+  .modal-header{
+    display: flex; gap: 8px; align-items: center;
+    margin-bottom: 12px;
+  }
+  .modal-tag{
+    background: var(--red); color: #fff;
+    font-family:'Barlow Condensed', sans-serif;
+    font-weight: 700; font-size: 11px; letter-spacing: 1.5px;
+    text-transform: uppercase;
+    padding: 3px 10px; border-radius: 4px;
+  }
+  .modal-section{
+    color: var(--text-dim);
+    font-family:'Barlow Condensed', sans-serif;
+    font-weight: 600; font-size: 11px; letter-spacing: 1px;
+    text-transform: uppercase;
+  }
+  .modal-title{
+    font-family:'Barlow Condensed', sans-serif;
+    font-weight: 800; font-size: clamp(20px, 3vw, 28px);
+    text-transform: uppercase; line-height: 1.1;
+    margin-bottom: 8px;
+  }
+  .modal-byline{
+    font-size: 12px; color: var(--red); margin-bottom: 18px;
+    font-weight: 600; letter-spacing: 0.5px;
+  }
+  .modal-body{
+    font-size: 14.5px; line-height: 1.7;
+    color: var(--text);
+    white-space: pre-wrap;
+  }
+  .modal-quote{
+    margin-top: 20px; padding: 14px 16px;
+    background: var(--card); border-left: 3px solid var(--red);
+    border-radius: 8px;
+    font-size: 13px; color: var(--text-dim);
+    font-style: italic;
+  }
+  .modal-quote::before{ content: "— "; }
+
+  /* ---------- TOAST ---------- */
+  .toast{
+    position: fixed;
+    bottom: 24px;
+    left: 50%;
+    transform: translateX(-50%) translateY(20px);
+    background: var(--bg-elevated);
+    border: 1px solid var(--line);
+    border-left: 3px solid var(--red);
+    padding: 12px 18px;
+    border-radius: 8px;
+    font-size: 13px;
+    color: var(--text);
+    opacity: 0;
+    pointer-events:none;
+    transition: opacity .25s ease, transform .25s ease;
+    z-index: 50;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.4);
+    max-width: calc(100% - 40px);
+    text-align:center;
+  }
+  .toast.show{
+    opacity: 1;
+    transform: translateX(-50%) translateY(0);
+  }
+
+  /* ---------- BOTTOM NAV ---------- */
+  .bottom-nav{
+    display:flex;
+    justify-content:space-around;
+    align-items:center;
+    padding: 10px 0 14px;
+    background: var(--bg-elevated);
+    border-top: 1px solid var(--line);
+    position: sticky;
+    bottom:0;
+  }
+  .nav-item{
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    gap:4px;
+    color: var(--text-dim);
+    font-size: 10.5px;
+    font-family:'Barlow Condensed', sans-serif;
+    font-weight:600;
+    letter-spacing:0.5px;
+    text-transform:uppercase;
+    cursor:pointer;
+  }
+  .nav-item svg{ width:20px; height:20px; }
+  .nav-item.active{ color: var(--red); }
+
+  /* ── Media Feed ── */
+  .media-feed{ display:flex; flex-direction:column; gap:10px; }
+  .media-card{
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    padding: 14px 16px;
+    transition: border-color .2s;
+  }
+  .media-card:hover{ border-color: #3a3d44; }
+  .media-card .media-header{
+    display:flex;
+    align-items:center;
+    gap: 10px;
+    margin-bottom: 8px;
+  }
+  .media-avatar{
+    width: 32px; height: 32px;
+    border-radius: 50%;
+    display:flex; align-items:center; justify-content:center;
+    font-size:13px; font-weight:700;
+    flex-shrink:0;
+    font-family:'Barlow Condensed', sans-serif;
+  }
+  .media-name{ font-weight:600; font-size:13px; }
+  .media-handle{ color: var(--text-dim); font-size:11px; }
+  .media-badge{
+    margin-left:auto;
+    font-size:10px;
+    padding:2px 8px;
+    border-radius:4px;
+    background: var(--bg-elevated);
+    color: var(--text-dim);
+    font-weight:600;
+    text-transform:uppercase;
+    letter-spacing:0.3px;
+  }
+  .media-card .media-text{ font-size:13px; line-height:1.6; color: var(--text); }
+  .media-card .media-text .rumour{ color: #ffa726; }
+  .media-card .media-text .hot{ color: var(--red); }
+  .media-card .media-text .agenda{ color: #64b5f6; }
+  .media-card .media-time{ font-size:10.5px; color: var(--text-dim); margin-top:6px; }
+  .media-card .media-footer{ display:flex; align-items:center; justify-content:space-between; margin-top:6px; }
+  .media-card .media-actions{ display:flex; gap:12px; align-items:center; }
+  .media-card .media-actions button{
+    background:none; border:none; cursor:pointer;
+    display:inline-flex; align-items:center; gap:3px;
+    font-size:11px; color: var(--text-dim); padding:2px 4px;
+    border-radius:4px; transition:color .2s, background .2s;
+    font-family:'Titillium Web', sans-serif;
+  }
+  .media-card .media-actions button:hover{ color: var(--text); background: var(--bg-elevated); }
+  .media-card .media-actions button svg{ width:13px; height:13px; }
+  .media-card .media-actions .liked{ color: var(--red); }
+  .pinned-tag{ font-size:10px; color:#ffa726; margin-left:4px; font-weight:600; }
+  .pin-btn{
+    background:none; border:none; cursor:pointer; padding:2px;
+    color: var(--text-dim); opacity:0.5; transition: opacity .2s, color .2s;
+    width:20px; height:20px; display:inline-flex; align-items:center; justify-content:center;
+  }
+  .pin-btn:hover{ opacity:1; color: var(--text); }
+  .pin-btn.pinned{ opacity:1; color: #ffa726; }
+  .pin-btn.permanent{ opacity:1; color: #ffa726; cursor:default; }
+  .pin-btn.permanent:hover::after{
+    content:"Permanent pin — add to meta.json to protect from trim";
+    position:absolute; background:var(--bg-elevated); color:var(--text-dim);
+    font-size:10px; padding:4px 8px; border-radius:4px; white-space:nowrap;
+    transform:translateY(-100%); margin-top:-4px; border:1px solid var(--line);
+  }
+  .pin-hint{ font-size:10px; color:var(--text-dim); opacity:0.6; cursor:pointer; }
+  .pin-hint:hover{ opacity:1; }
+
+  @media (max-width: 480px){
+    .grid{ grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); }
+    .featured{ min-height: 200px; padding: 16px; }
+    .data-btn{ font-size: 10.5px; padding: 5px 8px; }
+  }
+</style>
+</head>
+<body>
+
+  <div class="topbar">
+    <div class="brand"><span class="dash"></span>PADDOCK</div>
+    <div class="topbar-icons">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg>
+      <button class="data-btn" id="btn-import">Import</button>
+      <button class="data-btn" id="btn-update">Update</button>
+      <button class="data-btn primary" id="btn-export">Export</button>
+      <input type="file" id="zip-input" accept=".zip" style="display:none">
+    </div>
+  </div>
+
+  <!-- ============ NEWS VIEW ============ -->
+  <div class="view active" id="view-news">
+    <div class="hero">
+      <div class="hero-label">News Centre</div>
+      <div class="hero-title" id="hero-title">Everything Off Track</div>
+      <div class="hero-sub" id="hero-sub">Live coverage from the 2031 season — powered by your save data and our paddock reporters.</div>
+    </div>
+
+    <div class="tabs" id="tabs">
+      <div class="tab active">Latest</div>
+      <div class="tab">Analysis</div>
+      <div class="tab">Interviews</div>
+      <div class="tab">Behind The Scenes</div>
+      <div class="tab">Standings Watch</div>
+    </div>
+
+    <div class="featured-wrap">
+      <div class="featured" id="featured-card">
+        <span class="chip" id="featured-chip">Feature</span>
+        <h2 id="featured-title">Loading...</h2>
+        <p id="featured-excerpt"></p>
+        <div class="meta-row">
+          <span id="featured-source"></span>
+          <span class="dot"></span>
+          <span id="featured-readtime">3 min read</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="section-heading">
+      <h3 id="section-title">Top Stories</h3>
+      <a onclick="ghostClick(event)">View All</a>
+    </div>
+    <div class="grid" id="grid"></div>
+  </div>
+
+  <!-- ============ ARCHIVE VIEW ============ -->
+  <div class="view" id="view-archive">
+    <div class="hero">
+      <div class="hero-label">Full Archive</div>
+      <div class="hero-title">Every Story, Kept</div>
+      <div class="hero-sub">Every story from every section lives here permanently, including anything imported or updated in.</div>
+    </div>
+    <div class="section-heading">
+      <h3 id="archive-count">All Stories</h3>
+      <span></span>
+    </div>
+    <div class="archive-list" id="archive-list"></div>
+  </div>
+
+  <!-- ============ STANDINGS VIEW ============ -->
+  <div class="view" id="view-standings">
+    <div class="hero">
+      <div class="hero-label">2026 Season</div>
+      <div class="hero-title">Championship Standings</div>
+      <div class="hero-sub">Real grid, real numbers — points totals update from imported or updated race-week data.</div>
+    </div>
+    <div class="standings-tabs">
+      <div class="standings-tab active" data-view="drivers">Drivers</div>
+      <div class="standings-tab" data-view="constructors">Constructors</div>
+    </div>
+    <div class="standings-note" id="standings-note">Pos · # · Driver · Team · Points</div>
+    <div class="standings-list" id="standings-list"></div>
+  </div>
+
+  <!-- ============ MEDIA VIEW ============ -->
+  <div class="view" id="view-media">
+    <div class="hero">
+      <div class="hero-label">The Paddock</div>
+      <div class="hero-title">Fan Voices & Rumour Mill</div>
+      <div class="hero-sub">What the fans are saying — the good, the bad, the baseless.</div>
+    </div>
+    <div class="section-heading">
+      <h3>Latest Comments</h3>
+      <span></span>
+    </div>
+    <div class="media-feed" id="media-feed"></div>
+  </div>
+
+  <div class="toast" id="toast">This is a placeholder — no article is linked here.</div>
+
+  <!-- ============ ARTICLE MODAL ============ -->
+  <div class="modal-overlay" id="article-modal">
+    <div class="modal-content">
+      <div class="modal-close" id="modal-close">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M18 6L6 18M6 6l12 12"/></svg>
+      </div>
+      <div class="modal-header">
+        <span class="modal-tag" id="modal-tag"></span>
+        <span class="modal-section" id="modal-section"></span>
+      </div>
+      <h2 class="modal-title" id="modal-title"></h2>
+      <div class="modal-byline" id="modal-byline"></div>
+      <div class="modal-body" id="modal-body"></div>
+      <div class="modal-quote" id="modal-quote"></div>
+    </div>
+  </div>
+
+  <div class="bottom-nav" id="bottom-nav">
+    <div class="nav-item active" data-nav="view-news">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16v16H4z"/><path d="M4 9h16M9 4v16"/></svg>
+      News
+    </div>
+    <div class="nav-item" data-nav="view-archive">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="5" rx="1"/><path d="M5 9v9a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V9"/><path d="M10 13h4"/></svg>
+      Archive
+    </div>
+    <div class="nav-item" data-nav="view-standings">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 3v18h18"/><path d="M7 15l4-6 3 3 5-8"/></svg>
+      Standings
+    </div>
+    <div class="nav-item" data-nav="view-media">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/><path d="M8 10h.01M12 10h.01M16 10h.01"/></svg>
+      Media
+    </div>
+  </div>
+
+<script>
+  // ===================== DATA LOADING =====================
+  const sectionOrder = ["Latest","Analysis","Interviews","Behind The Scenes","Standings Watch"];
+
+  const headingLabel = {
+    "Latest": "Top Stories",
+    "Analysis": "Latest Analysis",
+    "Interviews": "Latest Interviews",
+    "Behind The Scenes": "Behind The Scenes",
+    "Standings Watch": "Standings Watch"
+  };
+
+  // storyStore: each story has full article data
+  let storyStore = {};
+
+  function loadFromBundle(){
+    sectionOrder.forEach(s => { storyStore[s] = []; });
+    (PADDOCK_DATA.articles || []).forEach(a => {
+      if (!storyStore[a.section]) storyStore[a.section] = [];
+      storyStore[a.section].push({...a});
+    });
+    // Fallback: if a section has no articles, add a placeholder
+    sectionOrder.forEach(s => {
+      if (storyStore[s].length === 0) {
+        storyStore[s].push({
+          title: `No ${s} articles yet`,
+          tag: "Update",
+          source: "PADDOCK Desk",
+          content: "Articles will appear here once more race data is imported."
+        });
+      }
+    });
+  }
+
+  // ── Standings from save data ──
+  let drivers = [];
+  let constructors = [];
+  function loadStandings(){
+    if (PADDOCK_DATA && PADDOCK_DATA.standings) {
+      const sd = PADDOCK_DATA.standings;
+      drivers = sd.drivers.map((d,i) => ({
+        pos: i+1,
+        num: i+1,
+        name: d.name,
+        team: d.team,
+        color: d.color || "#E10600",
+        points: d.points
+      }));
+      constructors = sd.constructors.map((c,i) => ({
+        pos: i+1,
+        name: c.name,
+        color: c.color || "#E10600",
+        points: c.points
+      }));
+    }
+  }
+
+  function resortByPoints(){
+    drivers.sort((a,b)=> b.points - a.points);
+    drivers.forEach((d,i)=> d.pos = i+1);
+    constructors.sort((a,b)=> b.points - a.points);
+    constructors.forEach((c,i)=> c.pos = i+1);
+  }
+
+  // ===================== REPORTER AVATARS =====================
+  const REPORTERS = {
+    "Dieter Vance":          { color: "#FF6B35", initials: "DV" },
+    "Chloe Martinez":        { color: "#E91E63", initials: "CM" },
+    "Alistair Sterling":     { color: "#7C4DFF", initials: "AS" },
+    "Enzo Marchetti":        { color: "#FFB300", initials: "EM" },
+    "Sarah Jenkins":         { color: "#00BCD4", initials: "SJ" },
+    "Pierre Dubois":         { color: "#0055A4", initials: "PD" },
+    "Jax Vanderbilt":        { color: "#FF9800", initials: "JV" },
+    "Mimi Takahashi":        { color: "#E040FB", initials: "MT" },
+  };
+  function reporterData(name) {
+    if (!name) return { color: "#9a9ea5", initials: "??" };
+    // Try direct match, then match by first part of name
+    let found = REPORTERS[name];
+    if (found) return found;
+    for (const [key, val] of Object.entries(REPORTERS)) {
+      if (name.startsWith(key) || key.startsWith(name)) return val;
+    }
+    // Fallback: generate initials from first two words
+    const parts = name.split(/[\s,]+/);
+    const initials = parts.slice(0,2).map(p => p[0] || "").join("").toUpperCase() || "?";
+    return { color: "#9a9ea5", initials };
+  }
+  function reporterAvatarHTML(name) {
+    const d = reporterData(name);
+    return `<span class="reporter-avatar" style="background:${d.color}22; color:${d.color}">${d.initials}</span>`;
+  }
+
+  // ===================== ARTICLE MODAL =====================
+  let currentArticle = null;
+  const modal = document.getElementById('article-modal');
+  const modalClose = document.getElementById('modal-close');
+
+  function openArticle(article){
+    currentArticle = article;
+    document.getElementById('modal-tag').textContent = article.tag || "";
+    document.getElementById('modal-section').textContent = article.section || "";
+    document.getElementById('modal-title').textContent = article.title || "";
+    document.getElementById('modal-byline').innerHTML = `${reporterAvatarHTML(article.reporter)}By ${article.reporter || "PADDOCK Staff"} — ${article.publication || ""}`;
+    document.getElementById('modal-body').textContent = article.content || "";
+    const qEl = document.getElementById('modal-quote');
+    if (article.reporterQuote) {
+      qEl.textContent = article.reporter;
+      qEl.style.display = "block";
+    } else {
+      qEl.style.display = "none";
+    }
+    modal.classList.add('open');
+    document.body.style.overflow = "hidden";
+  }
+
+  function closeModal(){
+    modal.classList.remove('open');
+    document.body.style.overflow = "";
+  }
+
+  modalClose.addEventListener('click', closeModal);
+  modal.addEventListener('click', (e) => { if (e.target === modal) closeModal(); });
+  document.addEventListener('keydown', (e) => { if (e.key === 'Escape') closeModal(); });
+
+  // ===================== RENDER =====================
+  function storyCardHTML(story, localIdx, section){
+    // Find the global index in PADDOCK_DATA.articles by matching title+section
+    let globalIdx = -1;
+    if (PADDOCK_DATA && PADDOCK_DATA.articles) {
+      for (let i = 0; i < PADDOCK_DATA.articles.length; i++) {
+        const a = PADDOCK_DATA.articles[i];
+        if (a.title === story.title && a.section === section) {
+          globalIdx = i;
+          break;
+        }
+      }
+    }
+    const clickHandler = globalIdx >= 0
+      ? `openArticle(PADDOCK_DATA.articles[${globalIdx}])`
+      : `ghostClick(event)`;
+    const hasImg = story.image && globalIdx >= 0;
+    const imgPath = hasImg ? story.image.replace(/ /g, '%20') : '';
+    return `
+      <div class="card" onclick="${clickHandler}">
+        <div class="thumb">
+          <span class="card-tag">${escapeHTML(story.tag || "")}</span>
+          ${hasImg
+            ? `<img src="${imgPath}" alt="" loading="lazy">`
+            : `<div class="placeholder-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="M21 15l-5-5L5 21"/></svg>
+            </div>`
+          }
+        </div>
+        <div class="card-body">
+          <h4>${escapeHTML(story.title || "Untitled")}</h4>
+          <div class="card-meta">
+            <span>${reporterAvatarHTML(story.reporter)}${escapeHTML(story.reporter || story.source || "")}</span>
+            <span>${escapeHTML(story.publication || "")}</span>
+          </div>
+        </div>
+      </div>`;
+  }
+
+  const grid = document.getElementById('grid');
+  const sectionTitleEl = document.getElementById('section-title');
+  let activeSection = "Latest";
+
+  function renderSection(section){
+    activeSection = section;
+    const allStories = (storyStore[section] || []).slice();
+    const stories = allStories.reverse().slice(0, 5);
+    grid.innerHTML = stories.map((s, i) => {
+      return storyCardHTML(s, i, section);
+    }).join("") || `<div style="color:var(--text-dim); font-size:13px; padding:20px 0;">No stories in this section yet.</div>`;
+    sectionTitleEl.textContent = headingLabel[section] || section;
+  }
+
+  // Featured card — show latest/most important article
+  function renderFeatured(){
+    const first = PADDOCK_DATA.articles[PADDOCK_DATA.articles.length - 1];
+    if (!first) return;
+    document.getElementById('featured-chip').textContent = first.tag || "Feature";
+    document.getElementById('featured-title').textContent = first.title || "";
+    document.getElementById('featured-excerpt').textContent = (first.content || "").substring(0, 150) + "...";
+    document.getElementById('featured-source').innerHTML = `${reporterAvatarHTML(first.reporter)}${first.reporter}, ${first.publication}`;
+    document.getElementById('featured-card').onclick = () => openArticle(first);
+    // Set background image
+    const fc = document.getElementById('featured-card');
+    if (first.image) {
+      fc.style.backgroundImage = `url('${first.image.replace(/ /g, '%20')}')`;
+      fc.style.backgroundSize = 'cover';
+      fc.style.backgroundPosition = 'center';
+    }
+  }
+
+  document.getElementById('tabs').addEventListener('click', (e)=>{
+    const t = e.target.closest('.tab');
+    if(!t) return;
+    document.querySelectorAll('.tab').forEach(el=>el.classList.remove('active'));
+    t.classList.add('active');
+    renderSection(t.textContent.trim());
+  });
+
+  // ===================== ARCHIVE =====================
+  const archiveList = document.getElementById('archive-list');
+  const archiveCount = document.getElementById('archive-count');
+  function renderArchive(){
+    let html = "";
+    let total = 0;
+    sectionOrder.forEach(section => {
+      (storyStore[section] || []).forEach(story => {
+        // Find global index for click handler
+        let gIdx = -1;
+        if (PADDOCK_DATA && PADDOCK_DATA.articles) {
+          for (let i = 0; i < PADDOCK_DATA.articles.length; i++) {
+            const a = PADDOCK_DATA.articles[i];
+            if (a.title === story.title && a.section === section) {
+              gIdx = i; break;
+            }
+          }
+        }
+        const clickHandler = gIdx >= 0
+          ? `openArticle(PADDOCK_DATA.articles[${gIdx}])`
+          : `ghostClick(event)`;
+        const imgPath = story.image ? story.image.replace(/ /g, '%20') : '';
+        html += `
+          <div class="archive-row" onclick="${clickHandler}">
+            <div class="archive-thumb">
+              ${imgPath
+                ? `<img src="${imgPath}" alt="" loading="lazy">`
+                : `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="M21 15l-5-5L5 21"/></svg>`
+              }
+            </div>
+            <div class="archive-info">
+              <h4>${escapeHTML(story.title || "Untitled")}</h4>
+              <div class="archive-meta">
+                <span class="sec-tag">${escapeHTML(section)}</span>
+                <span>${escapeHTML(story.tag || "")}</span>
+                <span>— ${reporterAvatarHTML(story.reporter)}${escapeHTML(story.reporter || story.source || "")}</span>
+              </div>
+            </div>
+          </div>`;
+        total++;
+      });
+    });
+    archiveList.innerHTML = html;
+    archiveCount.textContent = `All Stories (${total})`;
+  }
+
+  // ===================== STANDINGS =====================
+  const colorPalette = ["#E10600","#3671C6","#27F4D2","#FF8000","#229971","#0093CC","#64C4FF","#6692FF","#B6BABD","#D40000","#00594F","#F2C94C","#9B59B6","#2ECC71"];
+  function colorForIndex(i){ return colorPalette[i % colorPalette.length]; }
+
+  function driverRowHTML(d){
+    return `
+      <div class="standing-row">
+        <span class="standing-pos">${d.pos}</span>
+        <span class="standing-swatch" style="background:${d.color}"></span>
+        <span class="standing-num">${d.num}</span>
+        <span class="standing-info">
+          <div class="standing-name">${escapeHTML(d.name)}</div>
+          <div class="standing-team">${escapeHTML(d.team)}</div>
+        </span>
+        <span class="standing-pts">${d.points}<small>PTS</small></span>
+      </div>`;
+  }
+
+  function constructorRowHTML(c){
+    return `
+      <div class="standing-row">
+        <span class="standing-pos">${c.pos}</span>
+        <span class="standing-swatch" style="background:${c.color}"></span>
+        <span class="standing-info">
+          <div class="standing-name">${escapeHTML(c.name)}</div>
+          <div class="standing-team">Constructor</div>
+        </span>
+        <span class="standing-pts">${c.points}<small>PTS</small></span>
+      </div>`;
+  }
+
+  const standingsList = document.getElementById('standings-list');
+  const standingsNote = document.getElementById('standings-note');
+  let activeStandingsView = "drivers";
+  function renderStandings(view){
+    if(view) activeStandingsView = view;
+    if(activeStandingsView === "drivers"){
+      standingsList.innerHTML = drivers.map(driverRowHTML).join("");
+      standingsNote.textContent = "Pos · Driver · Team · Points";
+    } else {
+      standingsList.innerHTML = constructors.map(constructorRowHTML).join("");
+      standingsNote.textContent = "Pos · Team · Points";
+    }
+  }
+
+  document.querySelectorAll('.standings-tab').forEach(tab=>{
+    tab.addEventListener('click', ()=>{
+      document.querySelectorAll('.standings-tab').forEach(t=>t.classList.remove('active'));
+      tab.classList.add('active');
+      renderStandings(tab.dataset.view);
+    });
+  });
+
+  function renderAll(){
+    renderSection(activeSection);
+    renderArchive();
+    renderMedia();
+    resortByPoints();
+    renderStandings();
+  }
+
+  // ===================== MEDIA FEED =====================
+  // Fallback comments if PADDOCK_DATA.mediaComments not available
+  const defaultComments = [
+    { name: "KimiFan4Life", handle: "@antonelli_army", badge: "FAN", color: "#808080", round: 13,
+      text: "Kimi is the GOAT. Five titles in six seasons — the numbers speak for themselves." },
+    { name: "Maximus Prime", handle: "@verstappen_verstaan", badge: "FAN", color: "#3671C6", round: 13,
+      text: "Max is the most complete driver on the grid. Change my mind." }
+  ];
+
+  function renderMedia(){
+    const comments = (PADDOCK_DATA && PADDOCK_DATA.mediaComments) || defaultComments;
+    const permanentPins = (PADDOCK_DATA && PADDOCK_DATA.pinnedCommentIds) || [];
+    const feed = document.getElementById('media-feed');
+    const pinnedFromStorage = loadPinned();
+    const raceNames = { 13: "Barcelona" };
+
+    // Annotate & sort: pinned on top
+    const withPin = comments.map(c => ({
+      ...c,
+      isPinned: pinnedFromStorage.includes(c.id) || permanentPins.includes(c.id),
+      isPerm: permanentPins.includes(c.id)
+    }));
+    withPin.sort((a, b) => (b.isPinned ? 1 : 0) - (a.isPinned ? 1 : 0));
+
+    feed.innerHTML = withPin.map(c => {
+      const pinCls = c.isPerm ? 'pin-btn permanent pinned' : c.isPinned ? 'pin-btn pinned' : 'pin-btn';
+      const pinIcon = c.isPinned
+        ? '<svg viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-width="1"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"/><circle cx="12" cy="9" r="2.5" fill="var(--bg)"/></svg>'
+        : '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"/><circle cx="12" cy="9" r="2.5"/></svg>';
+      const hint = c.isPerm ? '' : (c.isPinned ? '<span class="pin-hint" onclick="copyPinId('+c.id+')" title="Copy ID for permanent pin">ID '+c.id+' — click to copy</span>' : '');
+      const liked = isLiked(c.id);
+      return `<div class="media-card"${c.isPinned ? ' style="border-color:#ffa72644"' : ''}>
+        <div class="media-header">
+          <div class="media-avatar" style="background:${c.color}22; color:${c.color}">${c.name[0]}</div>
+          <div class="media-author">
+            <div class="media-name">${escapeHTML(c.name)}</div>
+            <div class="media-handle">${escapeHTML(c.handle)}${c.isPinned ? ' <span class="pinned-tag">\u{1f4cc} Pinned by PADDOCK</span>' : ''}</div>
+          </div>
+          <span class="media-badge">${c.badge}</span>
+          <button class="${pinCls}" onclick="togglePin(${c.id}, this)" ${c.isPerm ? 'disabled' : ''} title="${c.isPerm ? 'Permanent pin' : 'Pin comment'}">${pinIcon}</button>
+        </div>
+        <div class="media-text">${c.text}</div>
+        <div class="media-footer">
+          <div class="media-time">Posted after Round ${c.round || "?"}</div>
+          <div class="media-actions">
+            <button class="${liked ? 'liked' : ''}" onclick="toggleLike(${c.id})" title="Like">
+              ${liked
+                ? '<svg viewBox="0 0 24 24" fill="currentColor" stroke="none"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>'
+                : '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>'
+              }
+              <span>${c.likes || 0}</span>
+            </button>
+            <button title="Reply">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+              <span>${c.replies || 0}</span>
+            </button>
+            <button title="Share">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 12v8a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-8"/><polyline points="16 6 12 2 8 6"/><line x1="12" y1="2" x2="12" y2="15"/></svg>
+              <span>${c.shares || 0}</span>
+            </button>
+          </div>
+        </div>
+        ${hint ? '<div style="text-align:right">' + hint + '</div>' : ''}
+      </div>`;
+    }).join("");
+  }
+
+  function loadPinned(){
+    try{ return JSON.parse(localStorage.getItem('pinnedComments')) || []; }
+    catch(e){ return []; }
+  }
+
+  function savePinned(ids){
+    localStorage.setItem('pinnedComments', JSON.stringify(ids));
+  }
+
+  function togglePin(id, btn){
+    if(btn.classList.contains('permanent')) return;
+    const ids = loadPinned();
+    const idx = ids.indexOf(id);
+    if(idx > -1){ ids.splice(idx, 1); } else { ids.push(id); }
+    savePinned(ids);
+    renderMedia();
+  }
+
+  function loadLiked(){
+    try{ return JSON.parse(localStorage.getItem('likedComments')) || []; }
+    catch(e){ return []; }
+  }
+  function saveLiked(ids){
+    localStorage.setItem('likedComments', JSON.stringify(ids));
+  }
+  function isLiked(id){
+    return loadLiked().includes(id);
+  }
+  function toggleLike(id){
+    const ids = loadLiked();
+    const idx = ids.indexOf(id);
+    if(idx > -1){ ids.splice(idx, 1); } else { ids.push(id); }
+    saveLiked(ids);
+    renderMedia();
+  }
+
+  function copyPinId(id){
+    navigator.clipboard.writeText(String(id)).then(() => {
+      showToast('Comment ID '+id+' copied. Add to pinnedCommentIds in meta.json for permanent pin.');
+    }).catch(() => {
+      showToast('ID: '+id+' — add to pinnedCommentIds in meta.json');
+    });
+  }
+
+  // ===================== NAV / VIEW SWITCHING =====================
+  document.getElementById('bottom-nav').addEventListener('click', (e)=>{
+    const item = e.target.closest('.nav-item');
+    if(!item) return;
+    document.querySelectorAll('.nav-item').forEach(el=>el.classList.remove('active'));
+    item.classList.add('active');
+    document.querySelectorAll('.view').forEach(el=>el.classList.remove('active'));
+    document.getElementById(item.dataset.nav).classList.add('active');
+  });
+
+  // ===================== TOAST =====================
+  let toastTimer;
+  function ghostClick(e){
+    e.stopPropagation();
+    showToast("This is a placeholder — no article is linked here.");
+  }
+  function showToast(msg){
+    const toast = document.getElementById('toast');
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(()=> toast.classList.remove('show'), 2600);
+  }
+
+  function escapeHTML(str){
+    return String(str)
+      .replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;")
+      .replace(/"/g,"&quot;").replace(/'/g,"&#39;");
+  }
+
+  // ===================== INIT =====================
+  loadFromBundle();
+  loadStandings();
+  renderSection("Latest");
+  renderFeatured();
+  renderArchive();
+  renderMedia();
+  resortByPoints();
+  renderStandings("drivers");
+
+  // Update hero
+  const raceNum = (PADDOCK_DATA.race || 12);
+  const headline = PADDOCK_DATA.headline || "Everything Off Track";
+  document.getElementById('hero-title').textContent = headline;
+  document.getElementById('hero-sub').textContent = `Race ${raceNum} of 24 — ${PADDOCK_DATA.articles.length} articles from ${sectionOrder.length} sections`;
+
+  // ===================== IMPORT / UPDATE / EXPORT =====================
+  const zipInput = document.getElementById('zip-input');
+  let pendingMode = null;
+
+  document.getElementById('btn-import').addEventListener('click', ()=>{
+    pendingMode = 'import';
+    zipInput.value = "";
+    zipInput.click();
+  });
+  document.getElementById('btn-update').addEventListener('click', ()=>{
+    pendingMode = 'update';
+    zipInput.value = "";
+    zipInput.click();
+  });
+  document.getElementById('btn-export').addEventListener('click', exportZip);
+
+  zipInput.addEventListener('change', async (e)=>{
+    const file = e.target.files[0];
+    if(!file) return;
+    try{
+      const zip = await JSZip.loadAsync(file);
+
+      let storiesJSON = null;
+      let standingsJSON = null;
+      if(zip.file("stories.json")){
+        storiesJSON = JSON.parse(await zip.file("stories.json").async("string"));
+      }
+      if(zip.file("standings.json")){
+        standingsJSON = JSON.parse(await zip.file("standings.json").async("string"));
+      }
+
+      if(!storiesJSON && !standingsJSON){
+        showToast("No stories.json or standings.json found in that zip.");
+        return;
+      }
+
+      let storyCount = 0;
+
+      if(pendingMode === 'import'){
+        sectionOrder.forEach(s=> storyStore[s] = []);
+        drivers.forEach(d=> d.points = 0);
+        constructors.forEach(c=> c.points = 0);
+
+        if(Array.isArray(storiesJSON)){
+          storiesJSON.forEach(story=>{
+            if(story && sectionOrder.includes(story.section)){
+              storyStore[story.section].push({
+                title: story.title || "Untitled",
+                tag: story.tag || "",
+                source: story.source || ""
+              });
+              storyCount++;
+            }
+          });
+        }
+
+        if(standingsJSON){
+          applyStandingsImport(standingsJSON);
+        }
+
+        showToast(`Import complete — ${storyCount} stories loaded, standings set from file.`);
+
+      } else if(pendingMode === 'update'){
+        if(Array.isArray(storiesJSON)){
+          storiesJSON.forEach(story=>{
+            if(story && sectionOrder.includes(story.section)){
+              if(!storyStore[story.section]) storyStore[story.section] = [];
+              storyStore[story.section].push({
+                title: story.title || "Untitled",
+                tag: story.tag || "",
+                source: story.source || ""
+              });
+              storyCount++;
+            }
+          });
+        }
+
+        if(standingsJSON){
+          applyStandingsUpdate(standingsJSON);
+        }
+
+        showToast(`Update complete — ${storyCount} stories added, points updated.`);
+      }
+
+      renderAll();
+
+    } catch(err){
+      console.error(err);
+      showToast("Couldn't read that zip — check it matches the expected format.");
+    }
+  });
+
+  function applyStandingsImport(standingsJSON){
+    if(Array.isArray(standingsJSON.drivers) && standingsJSON.drivers.length){
+      drivers = standingsJSON.drivers.map((d,i)=>({
+        pos: i+1,
+        num: (d.num !== undefined && d.num !== null && d.num !== "") ? Number(d.num) : (i+1),
+        name: d.name || `Driver ${i+1}`,
+        team: d.team || "Unknown Team",
+        color: d.color || colorForIndex(i),
+        points: typeof d.points === "number" ? d.points : 0
+      }));
+    }
+    if(Array.isArray(standingsJSON.constructors) && standingsJSON.constructors.length){
+      constructors = standingsJSON.constructors.map((c,i)=>({
+        pos: i+1,
+        name: c.name || `Team ${i+1}`,
+        color: c.color || colorForIndex(i),
+        points: typeof c.points === "number" ? c.points : 0
+      }));
+    }
+  }
+
+  function applyStandingsUpdate(standingsJSON){
+    if(Array.isArray(standingsJSON.drivers)){
+      standingsJSON.drivers.forEach(entry=>{
+        let match = null;
+        if(entry.num !== undefined && entry.num !== null && entry.num !== ""){
+          match = drivers.find(d=> d.num === Number(entry.num));
+        }
+        if(!match && entry.name){
+          match = drivers.find(d=> d.name.toLowerCase() === String(entry.name).toLowerCase());
+        }
+        if(match){
+          if(entry.name) match.name = entry.name;
+          if(entry.team) match.team = entry.team;
+          if(entry.color) match.color = entry.color;
+          if(typeof entry.points === "number") match.points += entry.points;
+        } else if(entry.name || entry.num !== undefined){
+          drivers.push({
+            pos: drivers.length+1,
+            num: entry.num !== undefined ? Number(entry.num) : (drivers.length+1),
+            name: entry.name || `Driver ${drivers.length+1}`,
+            team: entry.team || "Unknown Team",
+            color: entry.color || colorForIndex(drivers.length),
+            points: typeof entry.points === "number" ? entry.points : 0
+          });
+        }
+      });
+    }
+    if(Array.isArray(standingsJSON.constructors)){
+      standingsJSON.constructors.forEach(entry=>{
+        const match = constructors.find(c=>
+          entry.name && c.name.toLowerCase() === String(entry.name).toLowerCase()
+        );
+        if(match){
+          if(entry.color) match.color = entry.color;
+          if(typeof entry.points === "number") match.points += entry.points;
+        } else if(entry.name){
+          constructors.push({
+            pos: constructors.length+1,
+            name: entry.name,
+            color: entry.color || colorForIndex(constructors.length),
+            points: typeof entry.points === "number" ? entry.points : 0
+          });
+        }
+      });
+    }
+  }
+
+  async function exportZip(){
+    try{
+      const zip = new JSZip();
+
+      const storiesOut = [];
+      sectionOrder.forEach(section=>{
+        (storyStore[section] || []).forEach(story=>{
+          storiesOut.push({
+            section: section,
+            title: story.title,
+            tag: story.tag,
+            source: story.source
+          });
+        });
+      });
+
+      const standingsOut = {
+        drivers: drivers.map(d=>({ num: d.num, name: d.name, team: d.team, points: d.points, color: d.color })),
+        constructors: constructors.map(c=>({ name: c.name, points: c.points, color: c.color }))
+      };
+
+      zip.file("stories.json", JSON.stringify(storiesOut, null, 2));
+      zip.file("standings.json", JSON.stringify(standingsOut, null, 2));
+
+      const blob = await zip.generateAsync({ type: "blob" });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url;
+      a.download = "paddock-export.zip";
+      document.body.appendChild(a);
+      a.click();
+      document.body.removeChild(a);
+      URL.revokeObjectURL(url);
+
+      showToast(`Exported ${storiesOut.length} stories and standings to paddock-export.zip`);
+    } catch(err){
+      console.error(err);
+      showToast("Export failed — see console for details.");
+    }
+  }
+</script>
+
+</body>
+</html>

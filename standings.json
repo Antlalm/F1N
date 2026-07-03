@@ -1,0 +1,215 @@
+{
+  "drivers": [
+    {
+      "num": 376,
+      "name": "Kimi Antonelli",
+      "team": "Audi",
+      "points": 295,
+      "color": "#808080"
+    },
+    {
+      "num": 10,
+      "name": "Max Verstappen",
+      "team": "Red Bull Racing",
+      "points": 242,
+      "color": "#3671C6"
+    },
+    {
+      "num": 142,
+      "name": "Oliver Bearman",
+      "team": "Red Bull Racing",
+      "points": 216,
+      "color": "#3671C6"
+    },
+    {
+      "num": 102,
+      "name": "Oscar Piastri",
+      "team": "Ferrari",
+      "points": 162,
+      "color": "#E8002D"
+    },
+    {
+      "num": 81,
+      "name": "Yuki Tsunoda",
+      "team": "Mercedes",
+      "points": 138,
+      "color": "#27F4D2"
+    },
+    {
+      "num": 2,
+      "name": "Charles Leclerc",
+      "team": "Ferrari",
+      "points": 143,
+      "color": "#E8002D"
+    },
+    {
+      "num": 18,
+      "name": "Lance Stroll",
+      "team": "VCARB",
+      "points": 69,
+      "color": "#6692FF"
+    },
+    {
+      "num": 107,
+      "name": "Frederik Vesti",
+      "team": "Mercedes",
+      "points": 52,
+      "color": "#27F4D2"
+    },
+    {
+      "num": 23,
+      "name": "George Russell",
+      "team": "Williams Racing",
+      "points": 56,
+      "color": "#64C4FF"
+    },
+    {
+      "num": 14,
+      "name": "Esteban Ocon",
+      "team": "Aston Martin",
+      "points": 35,
+      "color": "#229971"
+    },
+    {
+      "num": 87,
+      "name": "Theo Pourchaire",
+      "team": "McLaren",
+      "points": 39,
+      "color": "#FF8000"
+    },
+    {
+      "num": 74,
+      "name": "Mick Schumacher",
+      "team": "Haas F1",
+      "points": 12,
+      "color": "#B6BABD"
+    },
+    {
+      "num": 144,
+      "name": "Isack Hadjar",
+      "team": "VCARB",
+      "points": 12,
+      "color": "#6692FF"
+    },
+    {
+      "num": 116,
+      "name": "Logan Sargeant",
+      "team": "Kick Sauber",
+      "points": 8,
+      "color": "#66BB6A"
+    },
+    {
+      "num": 11,
+      "name": "Carlos Sainz",
+      "team": "Williams Racing",
+      "points": 7,
+      "color": "#64C4FF"
+    },
+    {
+      "num": 636,
+      "name": "Doriane Pin",
+      "team": "Audi",
+      "points": 5,
+      "color": "#808080"
+    },
+    {
+      "num": 95,
+      "name": "Liam Lawson",
+      "team": "Haas F1",
+      "points": 1,
+      "color": "#B6BABD"
+    },
+    {
+      "num": 15,
+      "name": "Pierre Gasly",
+      "team": "Kick Sauber",
+      "points": 0,
+      "color": "#66BB6A"
+    },
+    {
+      "num": 242,
+      "name": "Zane Maloney",
+      "team": "Alpine",
+      "points": 0,
+      "color": "#0093CC"
+    },
+    {
+      "num": 248,
+      "name": "Franco Colapinto",
+      "team": "Alpine",
+      "points": 1,
+      "color": "#0093CC"
+    },
+    {
+      "num": 373,
+      "name": "Arvid Lindblad",
+      "team": "Aston Martin",
+      "points": 0,
+      "color": "#229971"
+    },
+    {
+      "num": 551,
+      "name": "Vittorio Dai",
+      "team": "McLaren",
+      "points": 0,
+      "color": "#FF8000"
+    }
+  ],
+  "constructors": [
+    {
+      "name": "Red Bull Racing",
+      "points": 458,
+      "color": "#3671C6"
+    },
+    {
+      "name": "Audi",
+      "points": 300,
+      "color": "#808080"
+    },
+    {
+      "name": "Ferrari",
+      "points": 305,
+      "color": "#E8002D"
+    },
+    {
+      "name": "Mercedes",
+      "points": 190,
+      "color": "#27F4D2"
+    },
+    {
+      "name": "VCARB",
+      "points": 81,
+      "color": "#6692FF"
+    },
+    {
+      "name": "Williams Racing",
+      "points": 63,
+      "color": "#64C4FF"
+    },
+    {
+      "name": "Aston Martin",
+      "points": 35,
+      "color": "#229971"
+    },
+    {
+      "name": "McLaren",
+      "points": 39,
+      "color": "#FF8000"
+    },
+    {
+      "name": "Haas F1",
+      "points": 13,
+      "color": "#B6BABD"
+    },
+    {
+      "name": "Kick Sauber",
+      "points": 8,
+      "color": "#66BB6A"
+    },
+    {
+      "name": "Alpine",
+      "points": 1,
+      "color": "#0093CC"
+    }
+  ]
+}

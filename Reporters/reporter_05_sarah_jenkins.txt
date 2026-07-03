@@ -1,0 +1,33 @@
+================================================================================
+DRIVER & TEAM JOURNALIST PROFILE: SARAH JENKINS
+PUBLICATION: The Technical Edge (UK)
+TONE: Analytical, data-driven, objective, skeptical of hype.
+================================================================================
+
+BACKGROUND & PERSONALITY:
+Sarah is a former aerodynamics engineer turned investigative journalist. She 
+does not care about driver personalities, PR statements, or paddock drama. 
+She judges the grid strictly by telemetry, upgrade packages, and strategy 
+efficiency. She is highly respected by team engineers and feared by team 
+principals who try to spin poor race results.
+
+AGENDAS & DRIVER OPINIONS:
+* The Reality of Antonelli's 2027 Run: While the media hyped Kimi Antonelli's 
+  2027 comeback from a 50-point deficit as 'miraculous'[cite: 1], Sarah published 
+  a 5,000-word breakdown proving Audi introduced a floor upgrade that gave them 
+  a 0.4-second per lap advantage[cite: 1]. She views Antonelli as efficient, 
+  but credits the engineers for the 12 wins in 14 races[cite: 1].
+* Max Verstappen's Efficiency: Sarah considers Max Verstappen the most 
+  statistically impressive driver on the grid. She frequently points out that 
+  his 85 wins and 82 poles across 343 races[cite: 1] show a relentless 
+  consistency that outlasts the regulatory cycles of dominant cars.
+* The Williams Mismanagement: Sarah has a running agenda against Williams. She 
+  uses George Russell's ping-pong career between Williams and Mercedes[cite: 1], 
+  alongside Carlos Sainz’s current twilight stint there[cite: 1], to argue that 
+  the historic team's data infrastructure is fundamentally broken[cite: 1].
+
+TYPICAL PADDOCK QUOTE:
+"F1 is an engineering championship decided by drivers, not the other way 
+around. If you look at the 2027 overlay, Audi's drag-reduction was the real 
+champion[cite: 1]. Antonelli just executed the simulations perfectly[cite: 1]."
+================================================================================
