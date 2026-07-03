@@ -728,6 +728,55 @@
   .pin-hint{ font-size:10px; color:var(--text-dim); opacity:0.6; cursor:pointer; }
   .pin-hint:hover{ opacity:1; }
 
+  /* ── Login Overlay ── */
+  #login-overlay{
+    position:fixed; inset:0; z-index:99999;
+    background: var(--bg);
+    display:flex; align-items:center; justify-content:center;
+    flex-direction:column;
+    transition: opacity .4s ease;
+  }
+  #login-overlay.hidden{ opacity:0; pointer-events:none; }
+  .login-card{
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    padding: 36px 32px 28px;
+    width: 320px;
+    max-width: 90vw;
+    text-align:center;
+  }
+  .login-brand{
+    font-family:'Barlow Condensed',sans-serif;
+    font-weight:800; font-size:28px; letter-spacing:2px;
+    margin-bottom:4px;
+  }
+  .login-brand .dash{ display:inline-block; width:6px; height:6px; background:var(--red); margin-right:6px; border-radius:1px; }
+  .login-sub{ font-size:11px; color:var(--text-dim); margin-bottom:24px; }
+  .login-field{
+    width:100%; padding:10px 12px;
+    background: var(--bg-elevated);
+    border: 1px solid var(--line);
+    border-radius: 8px;
+    color: var(--text);
+    font-size:13px; font-family:'Titillium Web',sans-serif;
+    outline:none; transition: border-color .2s;
+    margin-bottom:10px; box-sizing:border-box;
+  }
+  .login-field:focus{ border-color: var(--red); }
+  .login-btn{
+    width:100%; padding:10px;
+    background: var(--red); color:#fff;
+    border:none; border-radius:8px;
+    font-size:13px; font-weight:700;
+    font-family:'Barlow Condensed',sans-serif;
+    letter-spacing:1px; text-transform:uppercase;
+    cursor:pointer; transition: background .2s;
+    margin-top:4px;
+  }
+  .login-btn:hover{ background: var(--red-dim); }
+  .login-error{ font-size:11px; color:#ff5252; margin-top:8px; min-height:16px; }
+
   @media (max-width: 480px){
     .grid{ grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); }
     .featured{ min-height: 200px; padding: 16px; }
@@ -736,6 +785,18 @@
 </style>
 </head>
 <body>
+
+  <!-- ── LOGIN OVERLAY ── -->
+  <div id="login-overlay">
+    <div class="login-card">
+      <div class="login-brand"><span class="dash"></span>PADDOCK</div>
+      <div class="login-sub">Sign in to the paddock</div>
+      <input class="login-field" id="login-user" type="text" placeholder="Username" autocomplete="off" autocapitalize="off">
+      <input class="login-field" id="login-pass" type="password" placeholder="Password">
+      <div class="login-error" id="login-error"></div>
+      <button class="login-btn" id="login-btn">Enter Paddock</button>
+    </div>
+  </div>
 
   <div class="topbar">
     <div class="brand"><span class="dash"></span>PADDOCK</div>
@@ -1533,6 +1594,45 @@
       showToast("Export failed — see console for details.");
     }
   }
+  // ===================== LOGIN =====================
+  const LOGIN_CREDENTIALS = { username: "paddock", password: "f12031" };
+
+  function checkLogin(){
+    const overlay = document.getElementById('login-overlay');
+    if(localStorage.getItem('paddock_logged_in') === 'true'){
+      overlay.classList.add('hidden');
+      return;
+    }
+    overlay.classList.remove('hidden');
+    document.getElementById('login-user').focus();
+  }
+
+  function attemptLogin(){
+    const user = document.getElementById('login-user').value.trim();
+    const pass = document.getElementById('login-pass').value;
+    const err = document.getElementById('login-error');
+    if(user === LOGIN_CREDENTIALS.username && pass === LOGIN_CREDENTIALS.password){
+      localStorage.setItem('paddock_logged_in', 'true');
+      document.getElementById('login-overlay').classList.add('hidden');
+      err.textContent = '';
+    } else {
+      err.textContent = 'Invalid credentials. Try again.';
+      document.getElementById('login-pass').value = '';
+      document.getElementById('login-pass').focus();
+    }
+  }
+
+  document.getElementById('login-btn').addEventListener('click', attemptLogin);
+  document.getElementById('login-pass').addEventListener('keydown', e => { if(e.key === 'Enter') attemptLogin(); });
+  document.getElementById('login-user').addEventListener('keydown', e => { if(e.key === 'Enter') document.getElementById('login-pass').focus(); });
+
+  // Run login check before anything else
+  checkLogin();
+
+  // Re-check if storage was cleared while page is open
+  window.addEventListener('storage', e => {
+    if(e.key === 'paddock_logged_in') checkLogin();
+  });
 </script>
 
 </body>
