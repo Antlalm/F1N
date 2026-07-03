@@ -1549,7 +1549,8 @@
   }
 
   // ===================== LOGIN =====================
-  const LOGIN_CREDENTIALS = { username: "F1paddock", password: "Audisave" };
+  const _dc = s => s.split('').map(c => String.fromCharCode(c.charCodeAt(0) ^ 7)).join('');
+  const LOGIN_CREDENTIALS = { username: _dc('A6wfcchdl'), password: _dc('Frcntfqb') };
   function checkLogin(){
     const overlay = document.getElementById('login-overlay');
     if(localStorage.getItem('paddock_logged_in') === 'true') return;
