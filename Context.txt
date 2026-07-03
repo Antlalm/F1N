@@ -1,0 +1,305 @@
+DRIVERS
+
+
+Name: Max Verstappen
+Age: 33
+Races:345
+Wins:85
+Podiums: 174
+Poles: 82
+WDCs: 4
+Team: Toro Rosso (2015–2016), Red Bull (2016–Present)
+
+Name: Oliver Bearman
+Age: 26
+Races: 61
+Wins: 4
+Podiums: 8
+Poles: 2
+WDCs: 0
+Teams: Visa Cash App Red Bull (2029), Red Bull (2030-present)
+
+Name: Kimi Antonelli
+Age: 24
+Races: 181
+Wins: 69
+Podiums: 128
+Poles: 29
+WDCs: 4 (2027,2028,2029,2030)
+Teams: Audi (2024-present)
+
+Name: Doriane Pin
+Age: 27
+Races: 13
+Wins: 0
+Podiums: 0
+Poles: 0
+WDCs: 0
+Teams: Audi (2031-Present)
+
+Name: Oscar Piastri
+Age: 30
+Races: 203
+Wins: 52
+Podiums: 119
+Poles: 54
+WDCs: 2 (2025,2026)
+Teams: Mclaren (2023-2024), Audi (2025-2028), Ferrari (2029-present)
+
+Name: Charles Leclerc
+Age: 33
+Races: 285
+Wins: 8
+Podiums: 62
+Poles: 31
+WDCs: 0
+Teams: Alfa Romeo Sauber (2018), Ferrari (2019–Present)
+
+Name: Carlos Sainz
+Age: 38
+Races: 343
+Wins: 7
+Podiums: 50
+Poles: 18
+WDCs: 0
+Teams: Toro Rosso (2015–2017), Renault (2017–2018), McLaren (2019–2020), Ferrari (2021–2024), Red Bull (2025-2028), Audi (2029-2030), Williams (2031-present)
+
+Name: George Russell
+Age: 33
+Races: 239
+Wins: 3
+Podiums: 24
+Poles: 3
+WDCs: 0
+Teams: Williams (2019-2021), Mercedes (2022-2023), Audi (2024), Williams (2025-2028), Williams (2030-present)
+
+Name: Yuki Tsunoda
+Age: 31
+Races: 199
+Wins: 3
+Podiums: 27
+Poles: 3
+WDCs: 0
+Teams: AlphaTauri (2021–2023), Racing Bulls (2024), Mercedes (2026-present)
+
+Name: Frederik Vesti
+Age: 29
+Races: 109
+Wins: 0
+Podiums: 0
+Poles: 0
+WDCs: 0
+Teams: Ferrari (2027-2028), Williams (2029-2030), Mercedes (2031-present)
+
+Name: Esteban Ocon
+Age: 34
+Races: 292
+Wins: 2
+Podiums: 13
+Poles: 0
+WDCs: 0
+Teams: Manor (2016), Force India (2017–2018), Renault (2020), Alpine (2021–2024), Aston Martin (2025–present).
+
+Name: Arvid Lindblad
+Age: 23
+Races: 61
+Wins: 0
+Podiums: 0
+Poles: 0
+WDCs: 0
+Teams: Alpine (2029-2030), Aston Martin (2031-present)
+
+Name: Pierre Gasly
+Age: 35
+Races: 289
+Wins: 1
+Podiums: 7
+Poles: 0
+WDCs: 0
+Teams: Toro Rosso (2017–2018), Red Bull (2019), Toro Rosso (2019), AlphaTauri (2020–2022), Alpine (2023–2028), Stake Sauber (2029-present)
+
+Name: Logan Sargeant
+Age: 30
+Races: 181
+Wins: 0
+Podiums: 0
+Poles: 0
+WDCs: 0
+Teams: Williams (2024), Haas (2025-2028), Stake Sauber (2029-present)
+
+Name: Lance Stroll
+Age: 32
+Races: 303
+Wins: 1
+Podiums: 9
+Poles: 2
+WDCs: 0
+Teams: Williams (2017–2018), Racing Point (2019–2020, Aston Martin (2021–2024), Visa Cash App Red Bull (2025-present)
+
+Name: Isack Hadjar
+Age: 26
+Races: 85
+Wins: 0
+Podiums: 0
+Poles: 0
+WDCs: 0
+Teams: Visa Cash App Red Bull (2028), Mclaren (2029-2030), Visa Cash App Red Bull (2031-present)
+
+Name: Theo Pourchaire
+Age: 27
+Races: 157
+Wins: 1
+Podiums: 17
+Poles: 6
+WDCs: 0
+Teams: Mclaren (2025-present)
+
+Name: Vittorio Dai
+Age: 26
+Races: 13
+Wins: 0
+Podiums: 0
+Poles: 0
+WDCs: 0
+Teams: Mclaren (2031-present)
+
+Name: Liam Lawson
+Age: 29
+Races: 109
+Wins: 0
+Podiums: 1
+Poles: 0
+WDCs: 0
+Teams: Williams (2026-2029), Haas (2031-present)
+
+Name: Mick Schumacher
+Age: 32
+Races: 224
+Wins: 0
+Podiums: 0
+Poles: 0
+WDCs: 0
+Teams: Haas F1 Team (2021–2022), Mercedes (2024), Haas (2025-present)
+
+Name: Franco Colapinto
+Age: 28
+Races: 61
+Wins: 0
+Podiums: 0
+Poles: 0
+WDCs: 0
+Teams: Alpine (2028), Alpine (2030-present)
+
+Name: Zane Maloney
+Age: 27
+Races: 37
+Wins: 0
+Podiums: 0
+Poles: 0
+WDCs: 0
+Teams: Apline (2029), Apline (2031-present)
+
+
+
+
+
+
+
+Teams:
+
+Name: Mercedes
+Wins: 128
+WCCs: 8
+WDCs: 9
+Debut: 2010
+One-Twos: 59
+
+Name: Ferrari
+Wins: 265
+WCCs: 17
+WDCs:  15
+Debut: 1950
+One-Twos: 87
+
+Name: Audi
+Wins: 106
+WCCs: 5
+WDCs: 6
+Debut: 2024
+One-Twos: 44
+
+Name: Mclaren
+Wins: 192
+WCCs: 9
+WDCs: 12
+Debut: 1937
+One-Twos: 48
+
+Name: Red Bull
+Wins: 151
+WCCs: 7
+WDCs: 8
+Debut: 2005
+One-Twos: 36
+
+Name: Kick Sauber
+Wins: 0
+WCCs: 0
+WDCs: 0
+Debut: 2024
+One-Twos: 0
+
+Name: Williams
+Wins: 114
+WCCs: 9
+WDCs: 7
+Debut: 1942
+One-Twos: 33
+
+Name: Haas
+Wins: 0
+WCCs: 0
+WDCs: 0
+Debut: 2016
+One-Twos: 0
+
+Name: Aston Martin
+Wins: 2
+WCCs: 0
+WDCs: 0
+Debut: 2021
+One-Twos: 0
+
+Name: Alpine
+Wins: 1
+WCCs: 0
+WDCs: 0
+Debut: 2021
+One-Twos: 0
+
+Name: Racing Bulls
+Wins: 1
+WCCs: 0
+WDCs: 0
+Debut: 2025
+One-Twos: 0
+
+
+
+NOTES:
+
+Kimi Antonelli burst onto the scene in 2024 with Audi as a second-seat rookie, finishing P9 and scoring a podium. By 2025, with Oscar Piastri joining him at Audi (replacing George Russell), the duo ignited a new golden age for the German manufacturer.
+From 2025 to 2028, Audi dominated, winning four consecutive Constructors’ Championships. Antonelli claimed his first title in 2027 in unforgettable fashion — overturning a 50-point deficit with a staggering 12 wins in the final 14 races. He followed it up with a second title in 2028. Piastri, meanwhile, secured back-to-back championships in 2025 and 2026, establishing himself as one of the grid’s elite.
+Their partnership produced staggering numbers: 49 shared 1-2 finishes, 73 shared podiums (59 as teammates), and some of the most memorable battles in recent memory. In 2027 alone, one of them won 23 of 24 races — widely regarded as the greatest constructors’ season ever.
+
+What started as mentor (Piastri) and apprentice (Antonelli) quickly became one of F1’s greatest rivalries — fierce on track, respectful off it.
+Oscar Piastri (now 30) left Audi for Ferrari in 2029, seeking a new challenge. He immediately found his feet, winning seven races that year and pushing Antonelli all the way. Their battles — from wet-weather masterclasses to last-lap duels — became must-watch television.
+Kimi Antonelli (now 24) has already achieved what few ever will: four World Championships by age 24, 69 career wins in just 179 starts, and a reputation as one of the greatest overtakers and wet-weather drivers of all time. Even when Audi no longer had the clear fastest car, Antonelli’s racecraft, tire management, and sheer will kept him at the top. Even in the 2031 season, one where Audi reportedly has a benchmarker car ability, Antonelli has been taking wins and continues as the front runner of the WDC and looking for his fifth.
+
+Max Verstappen remained a constant threat with Red Bull, winning multiple races and keeping both Antonelli and Piastri honest.
+Carlos Sainz became a key pillar at Audi, scoring his first win for the team in Shanghai 2029.
+Midfield standouts included Théo Pourchaire (McLaren), Yuki Tsunoda (Mercedes), and rising talents like Oliver Bearman and George Russell.
+
+Constructors’ battles were fierce, with Audi’s early dominance eventually challenged by Ferrari’s resurgence and Red Bull’s consistency.
+
+Note that there are other drivers, these are just the highlights of the recent era.
