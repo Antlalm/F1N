@@ -1,0 +1,103 @@
+======================================================================
+RACE - Suzuka (2031)
+Drizzle, 22°C
+======================================================================
+
+--- STARTING GRID ---
+Pos Driver                    Team                    Time        Gap
+----------------------------------------------------------------------
+  1  Oscar Piastri            Ferrari                1:33.005   +0.000
+  2  Oliver Bearman           Red Bull Racing        1:33.014   +0.009
+  3  Max Verstappen           Red Bull Racing        1:33.122   +0.117
+  4  Yuki Tsunoda             Mercedes               1:33.359   +0.354
+  5  Kimi Antonelli           Audi                   1:33.414   +0.409
+  6  Charles Leclerc          Ferrari                1:33.544   +0.539
+  7  Lance Stroll             VCARB                  1:33.647   +0.642
+  8  Mick Schumacher          Haas F1                1:33.788   +0.783
+  9  George Russell           Williams Racing        1:33.863   +0.858
+ 10  Esteban Ocon             Aston Martin           1:33.911   +0.906
+ 11  Frederik Vesti           Mercedes               1:29.395   +0.984
+ 12  Isack Hadjar             VCARB                  1:29.420   +1.009
+ 13  Vittorio Dai             McLaren                1:29.523   +1.112
+ 14  Liam Lawson              Haas F1                1:29.588   +1.177
+ 15  Zane Maloney             Alpine                 1:29.636   +1.225
+ 16  Theo Pourchaire          McLaren                1:36.918   +1.284
+ 17  Franco Colapinto         Alpine                 1:36.948   +1.314
+ 18  Logan Sargeant           Kick Sauber            1:36.951   +1.317
+ 19  Carlos Sainz             Williams Racing        1:36.996   +1.362
+ 20  Pierre Gasly             Kick Sauber            1:37.176   +1.542
+ 21  Arvid Lindblad           Aston Martin           1:37.197   +1.563
+ 22  Doriane Pin              Audi                   1:29.592   +1.181
+
+--- RACE RESULTS ---
+Pos Driver                    Team                    Pts  Start→Finish  Fastest     Overtakes Defends Status
+----------------------------------------------------------------------
+  1  Max Verstappen           Red Bull Racing         25  3→1          1:29.912     3   1  Finished
+  2  Oliver Bearman           Red Bull Racing         18  2→2          1:29.888     3   1  Finished
+  3  Oscar Piastri            Ferrari                 15  1→3          1:30.724     1   1  Finished
+  4  Kimi Antonelli           Audi                    12  5→4          1:29.151     6   3  Finished
+  5  Yuki Tsunoda             Mercedes                10  4→5          1:29.118     2   6  Finished
+  6  Lance Stroll             VCARB                    8  7→6          1:28.743     4   9  Finished
+  7  Esteban Ocon             Aston Martin             6  10→7         1:30.636    11   4  Finished
+  8  Charles Leclerc          Ferrari                  4  6→8          1:30.247     5   3  Finished
+  9  George Russell           Williams Racing          2  9→9          1:29.739     7   5  Finished
+ 10  Mick Schumacher          Haas F1                  1  8→10         1:29.314     6   7  Finished
+ 11  Isack Hadjar             VCARB                    0  12→11        1:29.884     4   7  Finished
+ 12  Zane Maloney             Alpine                   0  15→12        1:31.251     9   3  Finished
+ 13  Vittorio Dai             McLaren                  0  13→13        1:31.464     5   4  Finished
+ 14  Franco Colapinto         Alpine                   0  17→14        1:31.276     7   8  Finished
+ 15  Arvid Lindblad           Aston Martin             0  21→15        1:31.988     3  11  Finished
+ 16  Frederik Vesti           Mercedes                 0  11→16        1:31.748     4  10  Finished
+ 17  Logan Sargeant           Kick Sauber              0  18→17        1:32.359     3  21  Finished
+ 18  Liam Lawson              Haas F1                  0  14→18        1:31.559     5   4  Finished
+ 19  Doriane Pin              Audi                     0  22→19        1:31.059     0   5  Finished
+ 20  Pierre Gasly             Kick Sauber              0  20→20        1:31.764     1   4  Finished
+ 21  Carlos Sainz             Williams Racing          0  19→21        1:33.091     5   3  DNF
+ 22  Theo Pourchaire          McLaren                  0  16→22        1:31.838     8   5  DNF
+
+======================================================================
+DRIVER STANDINGS - After Suzuka
+======================================================================
+#  Driver                    Team                    Pts   Placement Race
+----------------------------------------------------------------------
+ 1  Kimi Antonelli           Audi                    196  -       +12
+ 2  Max Verstappen           Red Bull Racing         152  -       +25
+ 3  Oliver Bearman           Red Bull Racing         111  -       +18
+ 4  Oscar Piastri            Ferrari                  97  -       +15
+ 5  Yuki Tsunoda             Mercedes                 87  -       +10
+ 6  Charles Leclerc          Ferrari                  50  -       +4
+ 7  Lance Stroll             VCARB                    39  +1      +8
+ 8  Frederik Vesti           Mercedes                 36  -1      +0
+ 9  Theo Pourchaire          McLaren                  30  -       +0
+10  George Russell           Williams Racing          26  -       +2
+11  Esteban Ocon             Aston Martin             21  -       +6
+12  Mick Schumacher          Haas F1                  11  -       +1
+13  Logan Sargeant           Kick Sauber               8  -       +0
+14  Isack Hadjar             VCARB                     7  -       +0
+15  Doriane Pin              Audi                      5  -       +0
+16  Carlos Sainz             Williams Racing           3  -       +0
+17  Liam Lawson              Haas F1                   1  -       +0
+18  Pierre Gasly             Kick Sauber               0  -       +0
+19  Zane Maloney             Alpine                    0  -       +0
+20  Franco Colapinto         Alpine                    0  -       +0
+21  Arvid Lindblad           Aston Martin              0  -       +0
+22  Vittorio Dai             McLaren                   0  -       +0
+
+======================================================================
+CONSTRUCTOR STANDINGS - After Suzuka
+======================================================================
+#  Team                          Pts   Placement
+----------------------------------------------------------------------
+ 1  Red Bull Racing               263  -     
+ 2  Audi                          201  -     
+ 3  Ferrari                       147  -     
+ 4  Mercedes                      123  -     
+ 5  VCARB                          46  -     
+ 6  McLaren                        30  -     
+ 7  Williams Racing                29  -     
+ 8  Aston Martin                   21  -     
+ 9  Haas F1                        12  -     
+10  Kick Sauber                     8  -     
+11  Alpine                          0  -     
+
+======================================================================

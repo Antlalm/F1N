@@ -1,0 +1,103 @@
+======================================================================
+RACE - HermanosRodriguez (2031)
+Drizzle, 20°C
+======================================================================
+
+--- STARTING GRID ---
+Pos Driver                    Team                    Time        Gap
+----------------------------------------------------------------------
+  1  Max Verstappen           Red Bull Racing        1:13.890   +0.000
+  2  Oliver Bearman           Red Bull Racing        1:14.116   +0.226
+  3  Kimi Antonelli           Audi                   1:14.236   +0.346
+  4  Oscar Piastri            Ferrari                1:14.329   +0.439
+  5  Yuki Tsunoda             Mercedes               1:14.432   +0.542
+  6  Esteban Ocon             Aston Martin           1:14.509   +0.619
+  7  Lance Stroll             VCARB                  1:14.723   +0.833
+  8  Theo Pourchaire          McLaren                1:14.775   +0.885
+  9  George Russell           Williams Racing        1:14.801   +0.911
+ 10  Carlos Sainz             Williams Racing        1:15.465   +1.575
+ 11  Doriane Pin              Audi                   1:15.030   +0.938
+ 12  Charles Leclerc          Ferrari                1:15.043   +0.951
+ 13  Frederik Vesti           Mercedes               1:15.199   +1.107
+ 14  Logan Sargeant           Kick Sauber            1:15.609   +1.517
+ 15  Mick Schumacher          Haas F1                1:15.614   +1.522
+ 16  Franco Colapinto         Alpine                 1:16.242   +1.200
+ 17  Vittorio Dai             McLaren                1:16.272   +1.230
+ 18  Isack Hadjar             VCARB                  1:16.275   +1.233
+ 19  Arvid Lindblad           Aston Martin           1:16.329   +1.287
+ 20  Zane Maloney             Alpine                 1:16.392   +1.350
+ 21  Pierre Gasly             Kick Sauber            1:16.818   +1.776
+ 22  Liam Lawson              Haas F1                1:15.709   +1.617
+
+--- RACE RESULTS ---
+Pos Driver                    Team                    Pts  Start→Finish  Fastest     Overtakes Defends Status
+----------------------------------------------------------------------
+  1  Kimi Antonelli           Audi                    25  3→1          1:17.619     4   0  Finished
+  2  Max Verstappen           Red Bull Racing         18  1→2          1:18.758    10   5  Finished
+  3  Oliver Bearman           Red Bull Racing         15  2→3          1:18.009     7   4  Finished
+  4  Oscar Piastri            Ferrari                 12  4→4          1:19.158    12   6  Finished
+  5  Yuki Tsunoda             Mercedes                10  5→5          1:18.834    10   5  Finished
+  6  Esteban Ocon             Aston Martin             8  6→6          1:18.937    17   8  Finished
+  7  Lance Stroll             VCARB                    6  7→7          1:19.352    19   3  Finished
+  8  Theo Pourchaire          McLaren                  4  8→8          1:18.740     8  10  Finished
+  9  Mick Schumacher          Haas F1                  2  15→9         1:18.818    19   5  Finished
+ 10  Frederik Vesti           Mercedes                 1  13→10        1:20.405    33  12  Finished
+ 11  Liam Lawson              Haas F1                  0  22→11        1:18.895    17   3  Finished
+ 12  Carlos Sainz             Williams Racing          0  10→12        1:19.522    17   7  Finished
+ 13  Doriane Pin              Audi                     0  11→13        1:19.923    19   8  Finished
+ 14  Isack Hadjar             VCARB                    0  18→14        1:19.833    17  10  Finished
+ 15  Logan Sargeant           Kick Sauber              0  14→15        1:20.095    10  11  Finished
+ 16  Charles Leclerc          Ferrari                  0  12→16        1:19.972    16   8  Finished
+ 17  George Russell           Williams Racing          0  9→17         1:19.084     3   7  Finished
+ 18  Franco Colapinto         Alpine                   0  16→18        1:19.179    20   7  Finished
+ 19  Pierre Gasly             Kick Sauber              0  21→19        1:20.953     9  10  Finished
+ 20  Zane Maloney             Alpine                   0  20→20        1:20.603    10   8  Finished
+ 21  Arvid Lindblad           Aston Martin             0  19→21        1:21.479     9   8  DNF
+ 22  Vittorio Dai             McLaren                  0  17→22        1:21.639     7   3  DNF
+
+======================================================================
+DRIVER STANDINGS - After HermanosRodriguez
+======================================================================
+#  Driver                    Team                    Pts   Placement Race
+----------------------------------------------------------------------
+ 1  Kimi Antonelli           Audi                    184  -       +25
+ 2  Max Verstappen           Red Bull Racing         127  -       +18
+ 3  Oliver Bearman           Red Bull Racing          93  -       +15
+ 4  Oscar Piastri            Ferrari                  82  -       +12
+ 5  Yuki Tsunoda             Mercedes                 77  -       +10
+ 6  Charles Leclerc          Ferrari                  46  -       +0
+ 7  Frederik Vesti           Mercedes                 36  -       +1
+ 8  Lance Stroll             VCARB                    31  +1      +6
+ 9  Theo Pourchaire          McLaren                  30  -1      +4
+10  George Russell           Williams Racing          24  -       +0
+11  Esteban Ocon             Aston Martin             15  +2      +8
+12  Mick Schumacher          Haas F1                  10  -1      +2
+13  Logan Sargeant           Kick Sauber               8  -1      +0
+14  Isack Hadjar             VCARB                     7  -       +0
+15  Doriane Pin              Audi                      5  -       +0
+16  Carlos Sainz             Williams Racing           3  -       +0
+17  Liam Lawson              Haas F1                   1  -       +0
+18  Pierre Gasly             Kick Sauber               0  -       +0
+19  Zane Maloney             Alpine                    0  -       +0
+20  Franco Colapinto         Alpine                    0  -       +0
+21  Arvid Lindblad           Aston Martin              0  -       +0
+22  Vittorio Dai             McLaren                   0  -       +0
+
+======================================================================
+CONSTRUCTOR STANDINGS - After HermanosRodriguez
+======================================================================
+#  Team                          Pts   Placement
+----------------------------------------------------------------------
+ 1  Red Bull Racing               220  -     
+ 2  Audi                          189  -     
+ 3  Ferrari                       128  -     
+ 4  Mercedes                      113  -     
+ 5  VCARB                          38  -     
+ 6  McLaren                        30  +1    
+ 7  Williams Racing                27  -1    
+ 8  Aston Martin                   15  +2    
+ 9  Haas F1                        11  -1    
+10  Kick Sauber                     8  -1    
+11  Alpine                          0  -     
+
+======================================================================

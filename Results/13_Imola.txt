@@ -1,0 +1,129 @@
+======================================================================
+RACE - Imola (2031)
+LightRain, 20°C
+======================================================================
+
+--- STARTING GRID ---
+Pos Driver                    Team                    Time        Gap
+----------------------------------------------------------------------
+  1  George Russell           Williams Racing        1:12.899   +0.000
+  2  Charles Leclerc          Ferrari                1:12.915   +0.016
+  3  Max Verstappen           Red Bull Racing        1:12.925   +0.026
+  4  Kimi Antonelli           Audi                   1:12.996   +0.097
+  5  Oscar Piastri            Ferrari                1:13.141   +0.242
+  6  Yuki Tsunoda             Mercedes               1:13.175   +0.276
+  7  Oliver Bearman           Red Bull Racing        1:13.185   +0.286
+  8  Logan Sargeant           Kick Sauber            1:13.217   +0.318
+  9  Frederik Vesti           Mercedes               1:13.764   +0.865
+ 10  Carlos Sainz             Williams Racing        1:13.988   +1.089
+ 11  Theo Pourchaire          McLaren                1:13.661   +0.858
+ 12  Esteban Ocon             Aston Martin           1:13.665   +0.862
+ 13  Franco Colapinto         Alpine                 1:13.688   +0.885
+ 14  Liam Lawson              Haas F1                1:13.700   +0.897
+ 15  Lance Stroll             VCARB                  1:13.721   +0.918
+ 16  Isack Hadjar             VCARB                  1:14.212   +1.409
+ 17  Mick Schumacher          Haas F1                1:15.015   +0.894
+ 18  Doriane Pin              Audi                   1:15.048   +0.927
+ 19  Arvid Lindblad           Aston Martin           1:15.102   +0.981
+ 20  Vittorio Dai             McLaren                1:15.225   +1.104
+ 21  Zane Maloney             Alpine                 1:15.246   +1.125
+ 22  Pierre Gasly             Kick Sauber            1:15.372   +1.251
+
+--- SPRINT RESULTS ---
+Pos Driver                    Team                    Pts  Start→Finish  Fastest     Status
+----------------------------------------------------------------------
+  1  Kimi Antonelli           Audi                     8  4→1          1:16.287    Finished
+  2  Oliver Bearman           Red Bull Racing          7  1→2          1:16.215    Finished
+  3  Charles Leclerc          Ferrari                  6  2→3          1:16.963    Finished
+  4  Yuki Tsunoda             Mercedes                 5  5→4          1:16.604    Finished
+  5  George Russell           Williams Racing          4  6→5          1:17.057    Finished
+  6  Theo Pourchaire          McLaren                  3  7→6          1:17.102    Finished
+  7  Lance Stroll             VCARB                    2  8→7          1:17.194    Finished
+  8  Carlos Sainz             Williams Racing          1  14→8         1:17.359    Finished
+  9  Oscar Piastri            Ferrari                  0  3→9          1:16.863    Finished
+ 10  Frederik Vesti           Mercedes                 0  11→10        1:17.510    Finished
+ 11  Isack Hadjar             VCARB                    0  12→11        1:17.837    Finished
+ 12  Esteban Ocon             Aston Martin             0  9→12         1:16.395    Finished
+ 13  Franco Colapinto         Alpine                   0  19→13        1:17.720    Finished
+ 14  Doriane Pin              Audi                     0  13→14        1:18.136    Finished
+ 15  Max Verstappen           Red Bull Racing          0  10→15        1:17.313    Finished
+ 16  Mick Schumacher          Haas F1                  0  18→16        1:17.624    Finished
+ 17  Arvid Lindblad           Aston Martin             0  15→17        1:17.259    Finished
+ 18  Liam Lawson              Haas F1                  0  17→18        1:18.033    Finished
+ 19  Zane Maloney             Alpine                   0  16→19        1:18.400    Finished
+ 20  Logan Sargeant           Kick Sauber              0  20→20        1:18.070    Finished
+ 21  Pierre Gasly             Kick Sauber              0  22→21        1:17.670    Finished
+ 22  Vittorio Dai             McLaren                  0  21→22        1:17.945    Finished
+
+--- RACE RESULTS ---
+Pos Driver                    Team                    Pts  Start→Finish  Fastest     Overtakes Defends Status
+----------------------------------------------------------------------
+  1  Oliver Bearman           Red Bull Racing         25  7→1          1:15.943    15  18  Finished
+  2  Max Verstappen           Red Bull Racing         18  3→2          1:16.477    11  10  Finished
+  3  Charles Leclerc          Ferrari                 15  2→3          1:17.363     5   5  Finished
+  4  Kimi Antonelli           Audi                    12  4→4          1:16.503     9  21  Finished
+  5  Yuki Tsunoda             Mercedes                10  6→5          1:16.687    10  16  Finished
+  6  George Russell           Williams Racing          8  1→6          1:16.805    11  24  Finished
+  7  Lance Stroll             VCARB                    6  15→7         1:17.007    13  10  Finished
+  8  Oscar Piastri            Ferrari                  4  5→8          1:16.515     6  23  Finished
+  9  Frederik Vesti           Mercedes                 2  9→9          1:17.423     7  10  Finished
+ 10  Isack Hadjar             VCARB                    1  16→10        1:17.537    14  24  Finished
+ 11  Esteban Ocon             Aston Martin             0  12→11        1:17.469    12  22  Finished
+ 12  Theo Pourchaire          McLaren                  0  11→12        1:16.487     7  17  Finished
+ 13  Franco Colapinto         Alpine                   0  13→13        1:17.454     8  18  Finished
+ 14  Liam Lawson              Haas F1                  0  14→14        1:18.314     7  15  Finished
+ 15  Carlos Sainz             Williams Racing          0  10→15        1:17.333     5   7  Finished
+ 16  Zane Maloney             Alpine                   0  21→16        1:17.718    11  19  Finished
+ 17  Pierre Gasly             Kick Sauber              0  22→17        1:16.588     8  21  Finished
+ 18  Mick Schumacher          Haas F1                  0  17→18        1:18.215     5   7  Finished
+ 19  Doriane Pin              Audi                     0  18→19        1:17.104     5  13  Finished
+ 20  Arvid Lindblad           Aston Martin             0  19→20        1:17.502     8  19  Finished
+ 21  Vittorio Dai             McLaren                  0  20→21        1:17.478     3   9  Finished
+ 22  Logan Sargeant           Kick Sauber              0  8→22         1:17.592     8  22  Finished
+
+======================================================================
+DRIVER STANDINGS - After Imola
+======================================================================
+#  Driver                    Team                    Pts   Placement Race
+----------------------------------------------------------------------
+ 1  Kimi Antonelli           Audi                    295  -       +12
+ 2  Max Verstappen           Red Bull Racing         242  -       +18
+ 3  Oliver Bearman           Red Bull Racing         216  -       +25
+ 4  Oscar Piastri            Ferrari                 162  -       +4
+ 5  Charles Leclerc          Ferrari                 143  -       +15
+ 6  Yuki Tsunoda             Mercedes                138  -       +10
+ 7  Lance Stroll             VCARB                    69  -       +6
+ 8  George Russell           Williams Racing          56  +1      +8
+ 9  Frederik Vesti           Mercedes                 52  -1      +2
+10  Theo Pourchaire          McLaren                  39  -       +0
+11  Esteban Ocon             Aston Martin             35  -       +0
+12  Mick Schumacher          Haas F1                  12  -       +0
+13  Isack Hadjar             VCARB                    12  -       +1
+14  Logan Sargeant           Kick Sauber               8  -       +0
+15  Carlos Sainz             Williams Racing           7  -       +0
+16  Doriane Pin              Audi                      5  -       +0
+17  Liam Lawson              Haas F1                   1  -       +0
+18  Franco Colapinto         Alpine                    1  -       +0
+19  Pierre Gasly             Kick Sauber               0  -       +0
+20  Zane Maloney             Alpine                    0  -       +0
+21  Arvid Lindblad           Aston Martin              0  -       +0
+22  Vittorio Dai             McLaren                   0  -       +0
+
+======================================================================
+CONSTRUCTOR STANDINGS - After Imola
+======================================================================
+#  Team                          Pts   Placement
+----------------------------------------------------------------------
+ 1  Red Bull Racing               458  -     
+ 2  Ferrari                       305  +1    
+ 3  Audi                          300  -1    
+ 4  Mercedes                      190  -     
+ 5  VCARB                          81  -     
+ 6  Williams Racing                63  -     
+ 7  McLaren                        39  -     
+ 8  Aston Martin                   35  -     
+ 9  Haas F1                        13  -     
+10  Kick Sauber                     8  -     
+11  Alpine                          1  -     
+
+======================================================================

@@ -1,0 +1,129 @@
+======================================================================
+RACE - Baku (2031)
+Dry, 30°C
+======================================================================
+
+--- STARTING GRID ---
+Pos Driver                    Team                    Time        Gap
+----------------------------------------------------------------------
+  1  Kimi Antonelli           Audi                   1:42.406   +0.000
+  2  Max Verstappen           Red Bull Racing        1:42.866   +0.460
+  3  Oliver Bearman           Red Bull Racing        1:42.904   +0.498
+  4  Oscar Piastri            Ferrari                1:42.978   +0.572
+  5  Carlos Sainz             Williams Racing        1:43.328   +0.922
+  6  Yuki Tsunoda             Mercedes               1:43.464   +1.058
+  7  Charles Leclerc          Ferrari                1:43.514   +1.108
+  8  Esteban Ocon             Aston Martin           1:43.702   +1.296
+  9  George Russell           Williams Racing        1:43.773   +1.367
+ 10  Frederik Vesti           Mercedes               1:43.802   +1.396
+ 11  Arvid Lindblad           Aston Martin           1:45.291   +1.320
+ 12  Theo Pourchaire          McLaren                1:45.348   +1.377
+ 13  Mick Schumacher          Haas F1                1:45.411   +1.440
+ 14  Logan Sargeant           Kick Sauber            1:45.447   +1.476
+ 15  Vittorio Dai             McLaren                1:45.840   +1.869
+ 16  Zane Maloney             Alpine                 1:46.371   +2.400
+ 17  Liam Lawson              Haas F1                1:45.813   +1.386
+ 18  Franco Colapinto         Alpine                 1:45.984   +1.557
+ 19  Lance Stroll             VCARB                  1:46.008   +1.581
+ 20  Isack Hadjar             VCARB                  1:46.194   +1.767
+ 21  Doriane Pin              Audi                   1:46.296   +1.869
+ 22  Pierre Gasly             Kick Sauber            1:46.542   +2.115
+
+--- SPRINT RESULTS ---
+Pos Driver                    Team                    Pts  Start→Finish  Fastest     Status
+----------------------------------------------------------------------
+  1  Kimi Antonelli           Audi                     8  1→1          1:47.313    Finished
+  2  Oscar Piastri            Ferrari                  7  2→2          1:47.135    Finished
+  3  Theo Pourchaire          McLaren                  6  5→3          1:47.452    Finished
+  4  Yuki Tsunoda             Mercedes                 5  4→4          1:48.189    Finished
+  5  Oliver Bearman           Red Bull Racing          4  3→5          1:46.752    Finished
+  6  Max Verstappen           Red Bull Racing          3  6→6          1:49.202    Finished
+  7  Charles Leclerc          Ferrari                  2  8→7          1:47.298    Finished
+  8  Frederik Vesti           Mercedes                 1  9→8          1:47.166    Finished
+  9  Carlos Sainz             Williams Racing          0  13→9         1:46.553    Finished
+ 10  Doriane Pin              Audi                     0  15→10        1:49.467    Finished
+ 11  Esteban Ocon             Aston Martin             0  7→11         1:48.727    Finished
+ 12  Lance Stroll             VCARB                    0  19→12        1:47.233    Finished
+ 13  Arvid Lindblad           Aston Martin             0  18→13        1:47.008    Finished
+ 14  Isack Hadjar             VCARB                    0  12→14        1:48.130    Finished
+ 15  George Russell           Williams Racing          0  10→15        1:48.763    Finished
+ 16  Mick Schumacher          Haas F1                  0  11→16        1:48.422    Finished
+ 17  Zane Maloney             Alpine                   0  16→17        1:48.306    Finished
+ 18  Pierre Gasly             Kick Sauber              0  21→18        1:48.212    Finished
+ 19  Logan Sargeant           Kick Sauber              0  17→19        1:47.065    Finished
+ 20  Liam Lawson              Haas F1                  0  14→20        1:49.127    Finished
+ 21  Vittorio Dai             McLaren                  0  20→21        1:47.275    Finished
+ 22  Franco Colapinto         Alpine                   0  22→22        1:48.249    Finished
+
+--- RACE RESULTS ---
+Pos Driver                    Team                    Pts  Start→Finish  Fastest     Overtakes Defends Status
+----------------------------------------------------------------------
+  1  Kimi Antonelli           Audi                    25  1→1          1:46.960     6  17  Finished
+  2  Max Verstappen           Red Bull Racing         18  2→2          1:46.653     5  10  Finished
+  3  Yuki Tsunoda             Mercedes                15  6→3          1:46.895    16  24  Finished
+  4  Oliver Bearman           Red Bull Racing         12  3→4          1:47.227    12  13  Finished
+  5  Theo Pourchaire          McLaren                 10  12→5         1:47.613    10   7  Finished
+  6  Charles Leclerc          Ferrari                  8  7→6          1:47.028    12  12  Finished
+  7  Oscar Piastri            Ferrari                  6  4→7          1:47.703    15  12  Finished
+  8  Frederik Vesti           Mercedes                 4  10→8         1:47.355    12  23  Finished
+  9  Carlos Sainz             Williams Racing          2  5→9          1:47.252     9  26  Finished
+ 10  Mick Schumacher          Haas F1                  1  13→10        1:46.797    13  16  Finished
+ 11  Arvid Lindblad           Aston Martin             0  11→11        1:47.425    11  18  Finished
+ 12  Isack Hadjar             VCARB                    0  20→12        1:47.362    20   8  Finished
+ 13  Esteban Ocon             Aston Martin             0  8→13         1:48.738    11   8  Finished
+ 14  Logan Sargeant           Kick Sauber              0  14→14        1:46.614    12  22  Finished
+ 15  Liam Lawson              Haas F1                  0  17→15        1:46.489     8  15  Finished
+ 16  Zane Maloney             Alpine                   0  16→16        1:46.925     9  20  Finished
+ 17  Franco Colapinto         Alpine                   0  18→17        1:49.319    11  22  Finished
+ 18  Pierre Gasly             Kick Sauber              0  22→18        1:47.863     6  10  Finished
+ 19  Vittorio Dai             McLaren                  0  15→19        1:47.880    13  17  Finished
+ 20  Doriane Pin              Audi                     0  21→20        1:47.803    18  27  DNF
+ 21  Lance Stroll             VCARB                    0  19→21        1:50.482    10   7  DNF
+ 22  George Russell           Williams Racing          0  9→22         1:53.301     2   2  DNF
+
+======================================================================
+DRIVER STANDINGS - After Baku
+======================================================================
+#  Driver                    Team                    Pts   Placement Race
+----------------------------------------------------------------------
+ 1  Kimi Antonelli           Audi                     33  -       +25
+ 2  Max Verstappen           Red Bull Racing          21  +4      +18
+ 3  Yuki Tsunoda             Mercedes                 20  +1      +15
+ 4  Theo Pourchaire          McLaren                  16  -1      +10
+ 5  Oliver Bearman           Red Bull Racing          16  -       +12
+ 6  Oscar Piastri            Ferrari                  13  -4      +6
+ 7  Charles Leclerc          Ferrari                  10  -       +8
+ 8  Frederik Vesti           Mercedes                  5  -       +4
+ 9  Carlos Sainz             Williams Racing           2  -       +2
+10  Mick Schumacher          Haas F1                   1  +4      +1
+11  Esteban Ocon             Aston Martin              0  -1      +0
+12  Pierre Gasly             Kick Sauber               0  -1      +0
+13  Lance Stroll             VCARB                     0  -1      +0
+14  George Russell           Williams Racing           0  -1      +0
+15  Liam Lawson              Haas F1                   0  -       +0
+16  Logan Sargeant           Kick Sauber               0  -       +0
+17  Isack Hadjar             VCARB                     0  -       +0
+18  Zane Maloney             Alpine                    0  -       +0
+19  Franco Colapinto         Alpine                    0  -       +0
+20  Arvid Lindblad           Aston Martin              0  -       +0
+21  Vittorio Dai             McLaren                   0  -       +0
+22  Doriane Pin              Audi                      0  -       +0
+
+======================================================================
+CONSTRUCTOR STANDINGS - After Baku
+======================================================================
+#  Team                          Pts   Placement
+----------------------------------------------------------------------
+ 1  Red Bull Racing                37  +2    
+ 2  Audi                           33  -     
+ 3  Mercedes                       25  +2    
+ 4  Ferrari                        23  -3    
+ 5  McLaren                        16  -1    
+ 6  Williams Racing                 2  +1    
+ 7  Haas F1                         1  +1    
+ 8  Alpine                          0  -2    
+ 9  VCARB                           0  -     
+10  Kick Sauber                     0  -     
+11  Aston Martin                    0  -     
+
+======================================================================

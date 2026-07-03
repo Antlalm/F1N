@@ -1,0 +1,103 @@
+======================================================================
+RACE - Jeddah (2031)
+Dry, 31°C
+======================================================================
+
+--- STARTING GRID ---
+Pos Driver                    Team                    Time        Gap
+----------------------------------------------------------------------
+  1  Oscar Piastri            Ferrari                1:26.707   +0.000
+  2  Kimi Antonelli           Audi                   1:26.863   +0.156
+  3  Max Verstappen           Red Bull Racing        1:26.866   +0.159
+  4  Lance Stroll             VCARB                  1:27.095   +0.388
+  5  Oliver Bearman           Red Bull Racing        1:27.102   +0.395
+  6  Doriane Pin              Audi                   1:27.176   +0.469
+  7  George Russell           Williams Racing        1:27.310   +0.603
+  8  Yuki Tsunoda             Mercedes               1:27.498   +0.791
+  9  Franco Colapinto         Alpine                 1:27.638   +0.931
+ 10  Esteban Ocon             Aston Martin           1:28.056   +1.349
+ 11  Theo Pourchaire          McLaren                1:27.545   +0.929
+ 12  Isack Hadjar             VCARB                  1:27.655   +1.039
+ 13  Liam Lawson              Haas F1                1:28.351   +1.735
+ 14  Charles Leclerc          Ferrari                1:28.403   +1.787
+ 15  Zane Maloney             Alpine                 1:28.490   +1.874
+ 16  Pierre Gasly             Kick Sauber            1:28.547   +1.931
+ 17  Logan Sargeant           Kick Sauber            1:28.518   +0.822
+ 18  Carlos Sainz             Williams Racing        1:28.623   +0.927
+ 19  Arvid Lindblad           Aston Martin           1:28.815   +1.119
+ 20  Vittorio Dai             McLaren                1:28.944   +1.248
+ 21  Frederik Vesti           Mercedes               1:28.959   +1.263
+ 22  Mick Schumacher          Haas F1                1:28.698   +1.002
+
+--- RACE RESULTS ---
+Pos Driver                    Team                    Pts  Start→Finish  Fastest     Overtakes Defends Status
+----------------------------------------------------------------------
+  1  Kimi Antonelli           Audi                    25  2→1          1:29.854     8   3  Finished
+  2  Max Verstappen           Red Bull Racing         18  3→2          1:30.287    19  19  Finished
+  3  Oscar Piastri            Ferrari                 15  1→3          1:29.999    11  13  Finished
+  4  Lance Stroll             VCARB                   12  4→4          1:31.125    12  12  Finished
+  5  Yuki Tsunoda             Mercedes                10  8→5          1:30.864    12  25  Finished
+  6  Charles Leclerc          Ferrari                  8  14→6         1:31.653    12   9  Finished
+  7  George Russell           Williams Racing          6  7→7          1:30.928    21  20  Finished
+  8  Frederik Vesti           Mercedes                 4  21→8         1:31.537    17  11  Finished
+  9  Doriane Pin              Audi                     2  6→9          1:32.136    14  20  Finished
+ 10  Oliver Bearman           Red Bull Racing          1  5→10         1:31.654    11  10  Finished
+ 11  Franco Colapinto         Alpine                   0  9→11         1:31.716    14  22  Finished
+ 12  Isack Hadjar             VCARB                    0  12→12        1:32.037     9  11  Finished
+ 13  Zane Maloney             Alpine                   0  15→13        1:32.067    12  22  Finished
+ 14  Vittorio Dai             McLaren                  0  20→14        1:31.728     5  17  Finished
+ 15  Liam Lawson              Haas F1                  0  13→15        1:31.303    12  18  Finished
+ 16  Mick Schumacher          Haas F1                  0  22→16        1:31.608    19  14  Finished
+ 17  Pierre Gasly             Kick Sauber              0  16→17        1:32.377    10  17  Finished
+ 18  Carlos Sainz             Williams Racing          0  18→18        1:31.897     3  12  Finished
+ 19  Esteban Ocon             Aston Martin             0  10→19        1:34.140     6  13  DNF
+ 20  Arvid Lindblad           Aston Martin             0  19→20        1:33.355    11   8  DNF
+ 21  Theo Pourchaire          McLaren                  0  11→21        1:33.567     4  31  DNF
+ 22  Logan Sargeant           Kick Sauber              0  17→22        1:39.260     1   0  DNF
+
+======================================================================
+DRIVER STANDINGS - After Jeddah
+======================================================================
+#  Driver                    Team                    Pts   Placement Race
+----------------------------------------------------------------------
+ 1  Kimi Antonelli           Audi                    108  -       +25
+ 2  Max Verstappen           Red Bull Racing          69  -       +18
+ 3  Oscar Piastri            Ferrari                  58  +1      +15
+ 4  Oliver Bearman           Red Bull Racing          45  -1      +1
+ 5  Yuki Tsunoda             Mercedes                 40  -       +10
+ 6  Charles Leclerc          Ferrari                  28  -       +8
+ 7  George Russell           Williams Racing          24  -       +6
+ 8  Frederik Vesti           Mercedes                 19  +1      +4
+ 9  Theo Pourchaire          McLaren                  16  -1      +0
+10  Lance Stroll             VCARB                    14  +3      +12
+11  Logan Sargeant           Kick Sauber               8  -1      +0
+12  Esteban Ocon             Aston Martin              4  -1      +0
+13  Carlos Sainz             Williams Racing           3  -1      +0
+14  Doriane Pin              Audi                      3  +1      +2
+15  Mick Schumacher          Haas F1                   1  -1      +0
+16  Pierre Gasly             Kick Sauber               0  -       +0
+17  Liam Lawson              Haas F1                   0  -       +0
+18  Isack Hadjar             VCARB                     0  -       +0
+19  Zane Maloney             Alpine                    0  -       +0
+20  Franco Colapinto         Alpine                    0  -       +0
+21  Arvid Lindblad           Aston Martin              0  -       +0
+22  Vittorio Dai             McLaren                   0  -       +0
+
+======================================================================
+CONSTRUCTOR STANDINGS - After Jeddah
+======================================================================
+#  Team                          Pts   Placement
+----------------------------------------------------------------------
+ 1  Red Bull Racing               114  -     
+ 2  Audi                          111  -     
+ 3  Ferrari                        86  -     
+ 4  Mercedes                       59  -     
+ 5  Williams Racing                27  -     
+ 6  McLaren                        16  -     
+ 7  VCARB                          14  +2    
+ 8  Kick Sauber                     8  -1    
+ 9  Aston Martin                    4  -1    
+10  Haas F1                         1  -     
+11  Alpine                          0  -     
+
+======================================================================

@@ -5,6 +5,7 @@ import json, os
 script_dir = os.path.dirname(os.path.abspath(__file__))
 articles = json.load(open(os.path.join(script_dir, 'articles_full.json'), encoding='utf-8'))
 standings = json.load(open(os.path.join(script_dir, 'standings.json'), encoding='utf-8'))
+results = json.load(open(os.path.join(script_dir, 'results.json'), encoding='utf-8'))
 
 # Read optional meta (headline, race)
 meta = {"headline": "Everything Off Track", "race": 12}
@@ -24,7 +25,8 @@ js_lines = [
     f'  "mediaComments": {json.dumps(media_comments, indent=2, ensure_ascii=False)},',
     f'  "pinnedCommentIds": {json.dumps(pinned_comment_ids)},',
     f'  "articles": {json.dumps(articles, indent=2, ensure_ascii=False)},',
-    f'  "standings": {json.dumps(standings, indent=2, ensure_ascii=False)}',
+    f'  "standings": {json.dumps(standings, indent=2, ensure_ascii=False)},',
+    f'  "results": {json.dumps(results, indent=2, ensure_ascii=False)}',
     '};',
     '',
     'const PADDOCK_STORIES = PADDOCK_DATA.articles.map(a => ({',

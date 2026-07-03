@@ -1,0 +1,103 @@
+======================================================================
+RACE - Monza (2031)
+Drizzle, 20°C
+======================================================================
+
+--- STARTING GRID ---
+Pos Driver                    Team                    Time        Gap
+----------------------------------------------------------------------
+  1  Kimi Antonelli           Audi                   1:19.706   +0.000
+  2  Oscar Piastri            Ferrari                1:19.842   +0.136
+  3  Max Verstappen           Red Bull Racing        1:19.895   +0.189
+  4  Mick Schumacher          Haas F1                1:19.972   +0.266
+  5  Charles Leclerc          Ferrari                1:20.016   +0.310
+  6  Oliver Bearman           Red Bull Racing        1:20.103   +0.397
+  7  Lance Stroll             VCARB                  1:20.125   +0.419
+  8  George Russell           Williams Racing        1:20.172   +0.466
+  9  Theo Pourchaire          McLaren                1:20.562   +0.856
+ 10  Isack Hadjar             VCARB                  1:21.652   +1.946
+ 11  Yuki Tsunoda             Mercedes               1:20.370   +0.599
+ 12  Esteban Ocon             Aston Martin           1:20.386   +0.615
+ 13  Frederik Vesti           Mercedes               1:20.402   +0.631
+ 14  Doriane Pin              Audi                   1:20.474   +0.703
+ 15  Carlos Sainz             Williams Racing        1:20.503   +0.732
+ 16  Liam Lawson              Haas F1                1:21.558   +1.787
+ 17  Logan Sargeant           Kick Sauber            1:22.170   +1.218
+ 18  Pierre Gasly             Kick Sauber            1:22.335   +1.383
+ 19  Arvid Lindblad           Aston Martin           1:22.377   +1.425
+ 20  Franco Colapinto         Alpine                 1:22.389   +1.437
+ 21  Vittorio Dai             McLaren                1:22.482   +1.530
+ 22  Zane Maloney             Alpine                 1:22.509   +1.557
+
+--- RACE RESULTS ---
+Pos Driver                    Team                    Pts  Start→Finish  Fastest     Overtakes Defends Status
+----------------------------------------------------------------------
+  1  Kimi Antonelli           Audi                    25  1→1          1:21.989    17  42  Finished
+  2  Max Verstappen           Red Bull Racing         18  3→2          1:21.561    21  18  Finished
+  3  Oscar Piastri            Ferrari                 15  2→3          1:23.251    12  17  Finished
+  4  George Russell           Williams Racing         12  8→4          1:23.771    14  13  Finished
+  5  Oliver Bearman           Red Bull Racing         10  6→5          1:24.391    11  28  Finished
+  6  Logan Sargeant           Kick Sauber              8  17→6         1:23.612    14  10  Finished
+  7  Frederik Vesti           Mercedes                 6  13→7         1:23.565    15  22  Finished
+  8  Esteban Ocon             Aston Martin             4  12→8         1:24.116    16  29  Finished
+  9  Charles Leclerc          Ferrari                  2  5→9          1:22.461    15  22  Finished
+ 10  Carlos Sainz             Williams Racing          1  15→10        1:24.150    17  40  Finished
+ 11  Isack Hadjar             VCARB                    0  10→11        1:22.566    22  20  Finished
+ 12  Franco Colapinto         Alpine                   0  20→12        1:22.712    16  26  Finished
+ 13  Zane Maloney             Alpine                   0  22→13        1:23.222    14  13  Finished
+ 14  Arvid Lindblad           Aston Martin             0  19→14        1:23.570    18  19  Finished
+ 15  Pierre Gasly             Kick Sauber              0  18→15        1:24.198    10   9  Finished
+ 16  Vittorio Dai             McLaren                  0  21→16        1:23.838    17  35  Finished
+ 17  Theo Pourchaire          McLaren                  0  9→17         1:24.140     6  11  Finished
+ 18  Doriane Pin              Audi                     0  14→18        1:23.842    18   8  Finished
+ 19  Yuki Tsunoda             Mercedes                 0  11→19        1:23.714    17  19  Finished
+ 20  Lance Stroll             VCARB                    0  7→20         1:24.498     7  10  Finished
+ 21  Liam Lawson              Haas F1                  0  16→21        1:25.876     6   7  DNF
+ 22  Mick Schumacher          Haas F1                  0  4→22         1:25.916     6  16  DNF
+
+======================================================================
+DRIVER STANDINGS - After Monza
+======================================================================
+#  Driver                    Team                    Pts   Placement Race
+----------------------------------------------------------------------
+ 1  Kimi Antonelli           Audi                     83  -       +25
+ 2  Max Verstappen           Red Bull Racing          51  +1      +18
+ 3  Oliver Bearman           Red Bull Racing          44  -1      +10
+ 4  Oscar Piastri            Ferrari                  43  +1      +15
+ 5  Yuki Tsunoda             Mercedes                 30  -1      +0
+ 6  Charles Leclerc          Ferrari                  20  -       +2
+ 7  George Russell           Williams Racing          18  +2      +12
+ 8  Theo Pourchaire          McLaren                  16  -1      +0
+ 9  Frederik Vesti           Mercedes                 15  -1      +6
+10  Logan Sargeant           Kick Sauber               8  +7      +8
+11  Esteban Ocon             Aston Martin              4  +3      +4
+12  Carlos Sainz             Williams Racing           3  -2      +1
+13  Lance Stroll             VCARB                     2  -2      +0
+14  Mick Schumacher          Haas F1                   1  -2      +0
+15  Doriane Pin              Audi                      1  -2      +0
+16  Pierre Gasly             Kick Sauber               0  -1      +0
+17  Liam Lawson              Haas F1                   0  -1      +0
+18  Isack Hadjar             VCARB                     0  -       +0
+19  Zane Maloney             Alpine                    0  -       +0
+20  Franco Colapinto         Alpine                    0  -       +0
+21  Arvid Lindblad           Aston Martin              0  -       +0
+22  Vittorio Dai             McLaren                   0  -       +0
+
+======================================================================
+CONSTRUCTOR STANDINGS - After Monza
+======================================================================
+#  Team                          Pts   Placement
+----------------------------------------------------------------------
+ 1  Red Bull Racing                95  -     
+ 2  Audi                           84  -     
+ 3  Ferrari                        63  -     
+ 4  Mercedes                       45  -     
+ 5  Williams Racing                21  +1    
+ 6  McLaren                        16  -1    
+ 7  Kick Sauber                     8  +3    
+ 8  Aston Martin                    4  +3    
+ 9  VCARB                           2  -2    
+10  Haas F1                         1  -2    
+11  Alpine                          0  -2    
+
+======================================================================

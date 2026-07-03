@@ -1,0 +1,129 @@
+======================================================================
+RACE - RedBullRing (2031)
+Drizzle, 21°C
+======================================================================
+
+--- STARTING GRID ---
+Pos Driver                    Team                    Time        Gap
+----------------------------------------------------------------------
+  1  Max Verstappen           Red Bull Racing        1:02.686   +0.183
+  2  Oliver Bearman           Red Bull Racing        1:02.699   +0.196
+  3  Oscar Piastri            Ferrari                1:02.706   +0.203
+  4  Kimi Antonelli           Audi                   1:02.874   +0.371
+  5  Frederik Vesti           Mercedes               1:03.005   +0.502
+  6  Yuki Tsunoda             Mercedes               1:03.064   +0.561
+  7  Lance Stroll             VCARB                  1:03.115   +0.612
+  8  Isack Hadjar             VCARB                  1:03.204   +0.701
+  9  Doriane Pin              Audi                   1:03.403   +0.900
+ 10  Esteban Ocon             Aston Martin           1:03.556   +0.822
+ 11  George Russell           Williams Racing        1:03.675   +0.941
+ 12  Mick Schumacher          Haas F1                1:03.695   +0.961
+ 13  Zane Maloney             Alpine                 1:03.741   +1.007
+ 14  Theo Pourchaire          McLaren                1:04.027   +1.293
+ 15  Logan Sargeant           Kick Sauber            1:03.783   +0.699
+ 16  Franco Colapinto         Alpine                 1:03.840   +0.756
+ 17  Liam Lawson              Haas F1                1:03.861   +0.777
+ 18  Vittorio Dai             McLaren                1:03.963   +0.879
+ 19  Pierre Gasly             Kick Sauber            1:04.644   +1.560
+ 20  Arvid Lindblad           Aston Martin           1:05.887   +2.803
+ 21  Charles Leclerc          Ferrari                1:02.503   +0.000
+ 22  Carlos Sainz             Williams Racing        1:03.531   +0.797
+
+--- SPRINT RESULTS ---
+Pos Driver                    Team                    Pts  Start→Finish  Fastest     Status
+----------------------------------------------------------------------
+  1  Oliver Bearman           Red Bull Racing          8  1→1          1:05.929    Finished
+  2  Max Verstappen           Red Bull Racing          7  3→2          1:06.250    Finished
+  3  Charles Leclerc          Ferrari                  6  2→3          1:06.643    Finished
+  4  Oscar Piastri            Ferrari                  5  4→4          1:06.002    Finished
+  5  Yuki Tsunoda             Mercedes                 4  6→5          1:06.707    Finished
+  6  Esteban Ocon             Aston Martin             3  11→6         1:05.789    Finished
+  7  Carlos Sainz             Williams Racing          2  8→7          1:06.424    Finished
+  8  Isack Hadjar             VCARB                    1  7→8          1:06.798    Finished
+  9  Doriane Pin              Audi                     0  18→9         1:07.211    Finished
+ 10  Theo Pourchaire          McLaren                  0  12→10        1:07.235    Finished
+ 11  Logan Sargeant           Kick Sauber              0  17→11        1:06.736    Finished
+ 12  Franco Colapinto         Alpine                   0  15→12        1:07.470    Finished
+ 13  Lance Stroll             VCARB                    0  16→13        1:07.227    Finished
+ 14  Frederik Vesti           Mercedes                 0  10→14        1:06.910    Finished
+ 15  Liam Lawson              Haas F1                  0  20→15        1:07.432    Finished
+ 16  Mick Schumacher          Haas F1                  0  13→16        1:07.013    Finished
+ 17  Pierre Gasly             Kick Sauber              0  22→17        1:08.202    Finished
+ 18  George Russell           Williams Racing          0  9→18         1:06.179    Finished
+ 19  Zane Maloney             Alpine                   0  14→19        1:07.370    Finished
+ 20  Vittorio Dai             McLaren                  0  19→20        1:07.030    Finished
+ 21  Arvid Lindblad           Aston Martin             0  21→21        1:06.932    Finished
+ 22  Kimi Antonelli           Audi                     0  5→22         1:06.407    DNF
+
+--- RACE RESULTS ---
+Pos Driver                    Team                    Pts  Start→Finish  Fastest     Overtakes Defends Status
+----------------------------------------------------------------------
+  1  Max Verstappen           Red Bull Racing         25  1→1          1:05.661     2   6  Finished
+  2  Kimi Antonelli           Audi                    18  4→2          1:05.293     7   9  Finished
+  3  Yuki Tsunoda             Mercedes                15  6→3          1:05.378    10   7  Finished
+  4  Oscar Piastri            Ferrari                 12  3→4          1:05.655     7   5  Finished
+  5  Charles Leclerc          Ferrari                 10  21→5         1:05.968    21   8  Finished
+  6  Lance Stroll             VCARB                    8  7→6          1:06.534     9   9  Finished
+  7  Frederik Vesti           Mercedes                 6  5→7          1:06.527    19  14  Finished
+  8  George Russell           Williams Racing          4  11→8         1:06.019    21  12  Finished
+  9  Theo Pourchaire          McLaren                  2  14→9         1:06.303    14  11  Finished
+ 10  Isack Hadjar             VCARB                    1  8→10         1:06.914    11  16  Finished
+ 11  Esteban Ocon             Aston Martin             0  10→11        1:06.026    19  20  Finished
+ 12  Mick Schumacher          Haas F1                  0  12→12        1:06.430    19   9  Finished
+ 13  Franco Colapinto         Alpine                   0  16→13        1:06.897     7  10  Finished
+ 14  Oliver Bearman           Red Bull Racing          0  2→14         1:06.856     8  10  Finished
+ 15  Pierre Gasly             Kick Sauber              0  19→15        1:07.110    13   7  Finished
+ 16  Carlos Sainz             Williams Racing          0  22→16        1:06.153     9   2  Finished
+ 17  Zane Maloney             Alpine                   0  13→17        1:06.175    14  13  Finished
+ 18  Doriane Pin              Audi                     0  9→18         1:06.965    10  14  Finished
+ 19  Vittorio Dai             McLaren                  0  18→19        1:06.927     7   5  Finished
+ 20  Arvid Lindblad           Aston Martin             0  20→20        1:05.731     6   9  Finished
+ 21  Liam Lawson              Haas F1                  0  17→21        1:06.891     6   2  Finished
+ 22  Logan Sargeant           Kick Sauber              0  15→22        1:07.832     3   3  Finished
+
+======================================================================
+DRIVER STANDINGS - After RedBullRing
+======================================================================
+#  Driver                    Team                    Pts   Placement Race
+----------------------------------------------------------------------
+ 1  Kimi Antonelli           Audi                    245  -       +18
+ 2  Max Verstappen           Red Bull Racing         206  -       +25
+ 3  Oliver Bearman           Red Bull Racing         134  -       +0
+ 4  Oscar Piastri            Ferrari                 128  -       +12
+ 5  Yuki Tsunoda             Mercedes                115  -       +15
+ 6  Charles Leclerc          Ferrari                  92  -       +10
+ 7  Lance Stroll             VCARB                    49  -       +8
+ 8  Frederik Vesti           Mercedes                 42  -       +6
+ 9  Esteban Ocon             Aston Martin             35  -       +0
+10  George Russell           Williams Racing          34  +1      +4
+11  Theo Pourchaire          McLaren                  34  -1      +2
+12  Mick Schumacher          Haas F1                  11  -       +0
+13  Isack Hadjar             VCARB                     9  +1      +1
+14  Logan Sargeant           Kick Sauber               8  -1      +0
+15  Carlos Sainz             Williams Racing           6  -       +0
+16  Doriane Pin              Audi                      5  -       +0
+17  Liam Lawson              Haas F1                   1  -       +0
+18  Pierre Gasly             Kick Sauber               0  -       +0
+19  Zane Maloney             Alpine                    0  -       +0
+20  Franco Colapinto         Alpine                    0  -       +0
+21  Arvid Lindblad           Aston Martin              0  -       +0
+22  Vittorio Dai             McLaren                   0  -       +0
+
+======================================================================
+CONSTRUCTOR STANDINGS - After RedBullRing
+======================================================================
+#  Team                          Pts   Placement
+----------------------------------------------------------------------
+ 1  Red Bull Racing               340  -     
+ 2  Audi                          250  -     
+ 3  Ferrari                       220  -     
+ 4  Mercedes                      157  -     
+ 5  VCARB                          58  -     
+ 6  Williams Racing                40  -     
+ 7  Aston Martin                   35  -     
+ 8  McLaren                        34  -     
+ 9  Haas F1                        12  -     
+10  Kick Sauber                     8  -     
+11  Alpine                          0  -     
+
+======================================================================

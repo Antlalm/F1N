@@ -1,0 +1,129 @@
+======================================================================
+RACE - CircuitOfTheAmericas (2031)
+LightRain, 17°C
+======================================================================
+
+--- STARTING GRID ---
+Pos Driver                    Team                    Time        Gap
+----------------------------------------------------------------------
+  1  Kimi Antonelli           Audi                   1:32.748   +0.000
+  2  Charles Leclerc          Ferrari                1:32.822   +0.074
+  3  Oscar Piastri            Ferrari                1:32.914   +0.166
+  4  Mick Schumacher          Haas F1                1:33.120   +0.372
+  5  Max Verstappen           Red Bull Racing        1:33.164   +0.416
+  6  Yuki Tsunoda             Mercedes               1:33.347   +0.599
+  7  Oliver Bearman           Red Bull Racing        1:33.629   +0.881
+  8  George Russell           Williams Racing        1:33.679   +0.931
+  9  Esteban Ocon             Aston Martin           1:33.701   +0.953
+ 10  Lance Stroll             VCARB                  1:33.763   +1.015
+ 11  Logan Sargeant           Kick Sauber            1:34.104   +0.885
+ 12  Isack Hadjar             VCARB                  1:34.145   +0.926
+ 13  Theo Pourchaire          McLaren                1:34.538   +1.319
+ 14  Doriane Pin              Audi                   1:34.579   +1.360
+ 15  Vittorio Dai             McLaren                1:34.814   +1.595
+ 16  Frederik Vesti           Mercedes               1:35.370   +2.151
+ 17  Franco Colapinto         Alpine                 1:34.497   +1.344
+ 18  Pierre Gasly             Kick Sauber            1:34.560   +1.407
+ 19  Liam Lawson              Haas F1                1:34.602   +1.449
+ 20  Arvid Lindblad           Aston Martin           1:34.455   +1.302
+ 21  Zane Maloney             Alpine                 1:34.629   +1.476
+ 22  Carlos Sainz             Williams Racing        1:34.689   +1.536
+
+--- SPRINT RESULTS ---
+Pos Driver                    Team                    Pts  Start→Finish  Fastest     Status
+----------------------------------------------------------------------
+  1  Kimi Antonelli           Audi                     8  1→1          1:36.000    Finished
+  2  Max Verstappen           Red Bull Racing          7  2→2          1:36.616    Finished
+  3  Charles Leclerc          Ferrari                  6  3→3          1:37.230    Finished
+  4  Lance Stroll             VCARB                    5  9→4          1:37.792    Finished
+  5  Frederik Vesti           Mercedes                 4  10→5         1:37.612    Finished
+  6  Mick Schumacher          Haas F1                  3  11→6         1:37.819    Finished
+  7  Esteban Ocon             Aston Martin             2  5→7          1:38.144    Finished
+  8  Liam Lawson              Haas F1                  1  8→8          1:38.459    Finished
+  9  Oliver Bearman           Red Bull Racing          0  7→9          1:38.795    Finished
+ 10  Theo Pourchaire          McLaren                  0  13→10        1:38.520    Finished
+ 11  Arvid Lindblad           Aston Martin             0  14→11        1:38.242    Finished
+ 12  Carlos Sainz             Williams Racing          0  15→12        1:38.238    Finished
+ 13  Franco Colapinto         Alpine                   0  16→13        1:38.433    Finished
+ 14  Isack Hadjar             VCARB                    0  18→14        1:38.273    Finished
+ 15  Doriane Pin              Audi                     0  17→15        1:38.822    Finished
+ 16  Vittorio Dai             McLaren                  0  20→16        1:38.728    Finished
+ 17  George Russell           Williams Racing          0  12→17        1:38.496    Finished
+ 18  Logan Sargeant           Kick Sauber              0  19→18        1:38.765    Finished
+ 19  Zane Maloney             Alpine                   0  21→19        1:38.532    Finished
+ 20  Pierre Gasly             Kick Sauber              0  22→20        1:38.742    Finished
+ 21  Yuki Tsunoda             Mercedes                 0  4→21         1:38.991    DNF
+ 22  Oscar Piastri            Ferrari                  0  6→22         1:39.052    DNF
+
+--- RACE RESULTS ---
+Pos Driver                    Team                    Pts  Start→Finish  Fastest     Overtakes Defends Status
+----------------------------------------------------------------------
+  1  Kimi Antonelli           Audi                    25  1→1          1:36.679     3   2  Finished
+  2  Oliver Bearman           Red Bull Racing         18  7→2          1:38.032    11   8  Finished
+  3  Yuki Tsunoda             Mercedes                15  6→3          1:38.042     9   5  Finished
+  4  Oscar Piastri            Ferrari                 12  3→4          1:37.852    13   1  Finished
+  5  Frederik Vesti           Mercedes                10  16→5         1:36.750    20   7  Finished
+  6  Max Verstappen           Red Bull Racing          8  5→6          1:39.606    11   2  Finished
+  7  Isack Hadjar             VCARB                    6  12→7         1:38.884     8   2  Finished
+  8  Charles Leclerc          Ferrari                  4  2→8          1:37.592    15   6  Finished
+  9  Doriane Pin              Audi                     2  14→9         1:37.050    22   9  Finished
+ 10  Esteban Ocon             Aston Martin             1  9→10         1:39.507     7   6  Finished
+ 11  Mick Schumacher          Haas F1                  0  4→11         1:37.810    13  11  Finished
+ 12  Theo Pourchaire          McLaren                  0  13→12        1:38.728    14  11  Finished
+ 13  Lance Stroll             VCARB                    0  10→13        1:39.254     8   4  Finished
+ 14  Logan Sargeant           Kick Sauber              0  11→14        1:38.519     9   2  Finished
+ 15  Zane Maloney             Alpine                   0  21→15        1:38.783    14   6  Finished
+ 16  Franco Colapinto         Alpine                   0  17→16        1:39.580     5   6  Finished
+ 17  Arvid Lindblad           Aston Martin             0  20→17        1:37.801     8   5  Finished
+ 18  George Russell           Williams Racing          0  8→18         1:40.405     5  14  Finished
+ 19  Pierre Gasly             Kick Sauber              0  18→19        1:39.206     9   9  Finished
+ 20  Liam Lawson              Haas F1                  0  19→20        1:37.244     9   3  Finished
+ 21  Vittorio Dai             McLaren                  0  15→21        1:39.202     3  17  Finished
+ 22  Carlos Sainz             Williams Racing          0  22→22        1:39.401     5   3  Finished
+
+======================================================================
+DRIVER STANDINGS - After CircuitOfTheAmericas
+======================================================================
+#  Driver                    Team                    Pts   Placement Race
+----------------------------------------------------------------------
+ 1  Kimi Antonelli           Audi                    141  -       +25
+ 2  Max Verstappen           Red Bull Racing          84  -       +8
+ 3  Oscar Piastri            Ferrari                  70  -       +12
+ 4  Oliver Bearman           Red Bull Racing          63  -       +18
+ 5  Yuki Tsunoda             Mercedes                 55  -       +15
+ 6  Charles Leclerc          Ferrari                  38  -       +4
+ 7  Frederik Vesti           Mercedes                 33  +1      +10
+ 8  George Russell           Williams Racing          24  -1      +0
+ 9  Lance Stroll             VCARB                    19  -       +0
+10  Theo Pourchaire          McLaren                  16  -       +0
+11  Logan Sargeant           Kick Sauber               8  -       +0
+12  Esteban Ocon             Aston Martin              7  -       +1
+13  Isack Hadjar             VCARB                     6  +5      +6
+14  Doriane Pin              Audi                      5  +1      +2
+15  Mick Schumacher          Haas F1                   4  -2      +0
+16  Carlos Sainz             Williams Racing           3  -2      +0
+17  Liam Lawson              Haas F1                   1  -1      +0
+18  Pierre Gasly             Kick Sauber               0  -1      +0
+19  Zane Maloney             Alpine                    0  -       +0
+20  Franco Colapinto         Alpine                    0  -       +0
+21  Arvid Lindblad           Aston Martin              0  -       +0
+22  Vittorio Dai             McLaren                   0  -       +0
+
+======================================================================
+CONSTRUCTOR STANDINGS - After CircuitOfTheAmericas
+======================================================================
+#  Team                          Pts   Placement
+----------------------------------------------------------------------
+ 1  Red Bull Racing               147  -     
+ 2  Audi                          146  -     
+ 3  Ferrari                       108  -     
+ 4  Mercedes                       88  -     
+ 5  Williams Racing                27  -     
+ 6  VCARB                          25  -     
+ 7  McLaren                        16  -     
+ 8  Kick Sauber                     8  -     
+ 9  Aston Martin                    7  -     
+10  Haas F1                         5  -     
+11  Alpine                          0  -     
+
+======================================================================

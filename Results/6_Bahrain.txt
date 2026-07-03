@@ -1,0 +1,103 @@
+======================================================================
+RACE - Bahrain (2031)
+Dry, 24°C
+======================================================================
+
+--- STARTING GRID ---
+Pos Driver                    Team                    Time        Gap
+----------------------------------------------------------------------
+  1  Max Verstappen           Red Bull Racing        1:29.328   +0.000
+  2  Oliver Bearman           Red Bull Racing        1:29.417   +0.089
+  3  Charles Leclerc          Ferrari                1:29.665   +0.337
+  4  Yuki Tsunoda             Mercedes               1:29.786   +0.458
+  5  Mick Schumacher          Haas F1                1:29.790   +0.462
+  6  Oscar Piastri            Ferrari                1:30.054   +0.726
+  7  Frederik Vesti           Mercedes               1:30.077   +0.749
+  8  Lance Stroll             VCARB                  1:30.274   +0.946
+  9  Liam Lawson              Haas F1                1:30.072   +1.093
+ 10  Isack Hadjar             VCARB                  1:30.081   +1.102
+ 11  Theo Pourchaire          McLaren                1:30.142   +1.163
+ 12  Arvid Lindblad           Aston Martin           1:30.219   +1.240
+ 13  Carlos Sainz             Williams Racing        1:30.314   +1.335
+ 14  George Russell           Williams Racing        1:30.475   +1.496
+ 15  Franco Colapinto         Alpine                 1:31.788   +1.524
+ 16  Zane Maloney             Alpine                 1:31.854   +1.590
+ 17  Doriane Pin              Audi                   1:31.911   +1.647
+ 18  Vittorio Dai             McLaren                1:31.917   +1.653
+ 19  Logan Sargeant           Kick Sauber            1:31.983   +1.719
+ 20  Pierre Gasly             Kick Sauber            1:32.337   +2.073
+ 21  Kimi Antonelli           Audi                   1:29.688   +0.360
+ 22  Esteban Ocon             Aston Martin           --         --
+
+--- RACE RESULTS ---
+Pos Driver                    Team                    Pts  Start→Finish  Fastest     Overtakes Defends Status
+----------------------------------------------------------------------
+  1  Max Verstappen           Red Bull Racing         25  1→1          1:30.885     7   6  Finished
+  2  Kimi Antonelli           Audi                    18  21→2         1:32.293    23   8  Finished
+  3  Oliver Bearman           Red Bull Racing         15  2→3          1:32.170     5   8  Finished
+  4  Yuki Tsunoda             Mercedes                12  4→4          1:33.086    12   5  Finished
+  5  Theo Pourchaire          McLaren                 10  11→5         1:32.156    19  18  Finished
+  6  Charles Leclerc          Ferrari                  8  3→6          1:31.822    11   4  Finished
+  7  Lance Stroll             VCARB                    6  8→7          1:33.264    13  14  Finished
+  8  Mick Schumacher          Haas F1                  4  5→8          1:32.487    10   4  Finished
+  9  Frederik Vesti           Mercedes                 2  7→9          1:33.176     8  14  Finished
+ 10  Isack Hadjar             VCARB                    1  10→10        1:32.586    19  13  Finished
+ 11  Doriane Pin              Audi                     0  17→11        1:33.641    19  12  Finished
+ 12  Franco Colapinto         Alpine                   0  15→12        1:33.521    12  12  Finished
+ 13  Arvid Lindblad           Aston Martin             0  12→13        1:33.736    13  15  Finished
+ 14  Esteban Ocon             Aston Martin             0  22→14        1:33.240    13   4  Finished
+ 15  Logan Sargeant           Kick Sauber              0  19→15        1:33.877    14   9  Finished
+ 16  Pierre Gasly             Kick Sauber              0  20→16        1:34.403     6  12  Finished
+ 17  Vittorio Dai             McLaren                  0  18→17        1:34.600     7   3  Finished
+ 18  Zane Maloney             Alpine                   0  16→18        1:34.189     9   7  Finished
+ 19  George Russell           Williams Racing          0  14→19        1:35.417     5   5  Finished
+ 20  Liam Lawson              Haas F1                  0  9→20         1:34.877     5   3  Finished
+ 21  Oscar Piastri            Ferrari                  0  6→21         1:35.933    10  12  DNF
+ 22  Carlos Sainz             Williams Racing          0  13→22        1:38.079     1   6  DNF
+
+======================================================================
+DRIVER STANDINGS - After Bahrain
+======================================================================
+#  Driver                    Team                    Pts   Placement Race
+----------------------------------------------------------------------
+ 1  Kimi Antonelli           Audi                    159  -       +18
+ 2  Max Verstappen           Red Bull Racing         109  -       +25
+ 3  Oliver Bearman           Red Bull Racing          78  +1      +15
+ 4  Oscar Piastri            Ferrari                  70  -1      +0
+ 5  Yuki Tsunoda             Mercedes                 67  -       +12
+ 6  Charles Leclerc          Ferrari                  46  -       +8
+ 7  Frederik Vesti           Mercedes                 35  -       +2
+ 8  Theo Pourchaire          McLaren                  26  +2      +10
+ 9  Lance Stroll             VCARB                    25  -       +6
+10  George Russell           Williams Racing          24  -2      +0
+11  Mick Schumacher          Haas F1                   8  +4      +4
+12  Logan Sargeant           Kick Sauber               8  -1      +0
+13  Esteban Ocon             Aston Martin              7  -1      +0
+14  Isack Hadjar             VCARB                     7  -1      +1
+15  Doriane Pin              Audi                      5  -1      +0
+16  Carlos Sainz             Williams Racing           3  -       +0
+17  Liam Lawson              Haas F1                   1  -       +0
+18  Pierre Gasly             Kick Sauber               0  -       +0
+19  Zane Maloney             Alpine                    0  -       +0
+20  Franco Colapinto         Alpine                    0  -       +0
+21  Arvid Lindblad           Aston Martin              0  -       +0
+22  Vittorio Dai             McLaren                   0  -       +0
+
+======================================================================
+CONSTRUCTOR STANDINGS - After Bahrain
+======================================================================
+#  Team                          Pts   Placement
+----------------------------------------------------------------------
+ 1  Red Bull Racing               187  -     
+ 2  Audi                          164  -     
+ 3  Ferrari                       116  -     
+ 4  Mercedes                      102  -     
+ 5  VCARB                          32  +1    
+ 6  Williams Racing                27  -1    
+ 7  McLaren                        26  -     
+ 8  Haas F1                         9  +2    
+ 9  Kick Sauber                     8  -1    
+10  Aston Martin                    7  -1    
+11  Alpine                          0  -     
+
+======================================================================

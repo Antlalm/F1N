@@ -1,0 +1,103 @@
+======================================================================
+RACE - MarinaBay (2031)
+LightRain, 26°C
+======================================================================
+
+--- STARTING GRID ---
+Pos Driver                    Team                    Time        Gap
+----------------------------------------------------------------------
+  1  Kimi Antonelli           Audi                   1:28.063   +0.000
+  2  Charles Leclerc          Ferrari                1:28.250   +0.187
+  3  Oscar Piastri            Ferrari                1:28.303   +0.240
+  4  Max Verstappen           Red Bull Racing        1:28.528   +0.465
+  5  Yuki Tsunoda             Mercedes               1:28.651   +0.588
+  6  Oliver Bearman           Red Bull Racing        1:28.755   +0.692
+  7  Doriane Pin              Audi                   1:28.910   +0.847
+  8  Theo Pourchaire          McLaren                1:28.953   +0.890
+  9  Lance Stroll             VCARB                  1:28.973   +0.910
+ 10  Carlos Sainz             Williams Racing        1:29.106   +1.043
+ 11  George Russell           Williams Racing        1:29.214   +1.210
+ 12  Isack Hadjar             VCARB                  1:29.317   +1.313
+ 13  Mick Schumacher          Haas F1                1:29.347   +1.343
+ 14  Arvid Lindblad           Aston Martin           1:29.706   +1.702
+ 15  Frederik Vesti           Mercedes               1:29.711   +1.707
+ 16  Logan Sargeant           Kick Sauber            1:30.258   +2.254
+ 17  Liam Lawson              Haas F1                1:30.951   +1.419
+ 18  Esteban Ocon             Aston Martin           1:30.963   +1.431
+ 19  Vittorio Dai             McLaren                1:31.050   +1.518
+ 20  Franco Colapinto         Alpine                 1:31.293   +1.761
+ 21  Zane Maloney             Alpine                 1:31.533   +2.001
+ 22  Pierre Gasly             Kick Sauber            1:31.719   +2.187
+
+--- RACE RESULTS ---
+Pos Driver                    Team                    Pts  Start→Finish  Fastest     Overtakes Defends Status
+----------------------------------------------------------------------
+  1  Kimi Antonelli           Audi                    25  1→1          1:30.985     2   2  Finished
+  2  Oliver Bearman           Red Bull Racing         18  6→2          1:33.891    10  11  Finished
+  3  Oscar Piastri            Ferrari                 15  3→3          1:32.741     6   3  Finished
+  4  Max Verstappen           Red Bull Racing         12  4→4          1:34.096     4  10  Finished
+  5  Yuki Tsunoda             Mercedes                10  5→5          1:33.480     4  11  Finished
+  6  Charles Leclerc          Ferrari                  8  2→6          1:33.489     3   4  Finished
+  7  George Russell           Williams Racing          6  11→7         1:34.388    10  10  Finished
+  8  Frederik Vesti           Mercedes                 4  15→8         1:34.074    14   5  Finished
+  9  Lance Stroll             VCARB                    2  9→9          1:35.126     6   3  Finished
+ 10  Doriane Pin              Audi                     1  7→10         1:33.099    13  14  Finished
+ 11  Mick Schumacher          Haas F1                  0  13→11        1:34.962     6   9  Finished
+ 12  Isack Hadjar             VCARB                    0  12→12        1:34.067    10  13  Finished
+ 13  Logan Sargeant           Kick Sauber              0  16→13        1:35.136     5  20  Finished
+ 14  Franco Colapinto         Alpine                   0  20→14        1:35.137    11  10  Finished
+ 15  Esteban Ocon             Aston Martin             0  18→15        1:34.036    12   2  Finished
+ 16  Vittorio Dai             McLaren                  0  19→16        1:35.141     9  31  Finished
+ 17  Zane Maloney             Alpine                   0  21→17        1:34.720     6  18  Finished
+ 18  Liam Lawson              Haas F1                  0  17→18        1:35.096     9  24  Finished
+ 19  Carlos Sainz             Williams Racing          0  10→19        1:33.010    11  17  Finished
+ 20  Pierre Gasly             Kick Sauber              0  22→20        1:35.497     4   9  Finished
+ 21  Arvid Lindblad           Aston Martin             0  14→21        1:35.150     5  19  Finished
+ 22  Theo Pourchaire          McLaren                  0  8→22         1:36.527     2  10  Finished
+
+======================================================================
+DRIVER STANDINGS - After MarinaBay
+======================================================================
+#  Driver                    Team                    Pts   Placement Race
+----------------------------------------------------------------------
+ 1  Kimi Antonelli           Audi                     58  -       +25
+ 2  Oliver Bearman           Red Bull Racing          34  +3      +18
+ 3  Max Verstappen           Red Bull Racing          33  -1      +12
+ 4  Yuki Tsunoda             Mercedes                 30  -1      +10
+ 5  Oscar Piastri            Ferrari                  28  +1      +15
+ 6  Charles Leclerc          Ferrari                  18  +1      +8
+ 7  Theo Pourchaire          McLaren                  16  -3      +0
+ 8  Frederik Vesti           Mercedes                  9  -       +4
+ 9  George Russell           Williams Racing           6  +5      +6
+10  Carlos Sainz             Williams Racing           2  -1      +0
+11  Lance Stroll             VCARB                     2  +2      +2
+12  Mick Schumacher          Haas F1                   1  -2      +0
+13  Doriane Pin              Audi                      1  +9      +1
+14  Esteban Ocon             Aston Martin              0  -3      +0
+15  Pierre Gasly             Kick Sauber               0  -3      +0
+16  Liam Lawson              Haas F1                   0  -1      +0
+17  Logan Sargeant           Kick Sauber               0  -1      +0
+18  Isack Hadjar             VCARB                     0  -1      +0
+19  Zane Maloney             Alpine                    0  -1      +0
+20  Franco Colapinto         Alpine                    0  -1      +0
+21  Arvid Lindblad           Aston Martin              0  -1      +0
+22  Vittorio Dai             McLaren                   0  -1      +0
+
+======================================================================
+CONSTRUCTOR STANDINGS - After MarinaBay
+======================================================================
+#  Team                          Pts   Placement
+----------------------------------------------------------------------
+ 1  Red Bull Racing                67  -     
+ 2  Audi                           59  -     
+ 3  Ferrari                        46  +1    
+ 4  Mercedes                       39  -1    
+ 5  McLaren                        16  -     
+ 6  Williams Racing                 8  -     
+ 7  VCARB                           2  +2    
+ 8  Haas F1                         1  -1    
+ 9  Alpine                          0  -1    
+10  Kick Sauber                     0  -     
+11  Aston Martin                    0  -     
+
+======================================================================
