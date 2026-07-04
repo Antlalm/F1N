@@ -4,63 +4,63 @@
       "num": 376,
       "name": "Kimi Antonelli",
       "team": "Audi",
-      "points": 295,
+      "points": 313,
       "color": "#808080"
     },
     {
       "num": 10,
       "name": "Max Verstappen",
       "team": "Red Bull Racing",
-      "points": 242,
+      "points": 257,
       "color": "#3671C6"
     },
     {
       "num": 142,
       "name": "Oliver Bearman",
       "team": "Red Bull Racing",
-      "points": 216,
+      "points": 220,
       "color": "#3671C6"
     },
     {
       "num": 102,
       "name": "Oscar Piastri",
       "team": "Ferrari",
-      "points": 162,
+      "points": 187,
       "color": "#E8002D"
     },
     {
       "num": 81,
       "name": "Yuki Tsunoda",
       "team": "Mercedes",
-      "points": 138,
+      "points": 148,
       "color": "#27F4D2"
     },
     {
       "num": 2,
       "name": "Charles Leclerc",
       "team": "Ferrari",
-      "points": 143,
+      "points": 151,
       "color": "#E8002D"
     },
     {
       "num": 18,
       "name": "Lance Stroll",
       "team": "VCARB",
-      "points": 69,
+      "points": 81,
       "color": "#6692FF"
     },
     {
       "num": 107,
       "name": "Frederik Vesti",
       "team": "Mercedes",
-      "points": 52,
+      "points": 54,
       "color": "#27F4D2"
     },
     {
       "num": 23,
       "name": "George Russell",
       "team": "Williams Racing",
-      "points": 56,
+      "points": 62,
       "color": "#64C4FF"
     },
     {
@@ -137,7 +137,7 @@
       "num": 248,
       "name": "Franco Colapinto",
       "team": "Alpine",
-      "points": 1,
+      "points": 2,
       "color": "#0093CC"
     },
     {
@@ -158,32 +158,32 @@
   "constructors": [
     {
       "name": "Red Bull Racing",
-      "points": 458,
+      "points": 477,
       "color": "#3671C6"
     },
     {
       "name": "Audi",
-      "points": 300,
+      "points": 318,
       "color": "#808080"
     },
     {
       "name": "Ferrari",
-      "points": 305,
+      "points": 338,
       "color": "#E8002D"
     },
     {
       "name": "Mercedes",
-      "points": 190,
+      "points": 202,
       "color": "#27F4D2"
     },
     {
       "name": "VCARB",
-      "points": 81,
+      "points": 93,
       "color": "#6692FF"
     },
     {
       "name": "Williams Racing",
-      "points": 63,
+      "points": 69,
       "color": "#64C4FF"
     },
     {
@@ -208,7 +208,7 @@
     },
     {
       "name": "Alpine",
-      "points": 1,
+      "points": 2,
       "color": "#0093CC"
     }
   ]

@@ -489,12 +489,17 @@
     font-weight:700; font-size:18px; text-transform:uppercase;
     letter-spacing:0.3px; flex-shrink:0;
   }
-  .result-podium{ display:flex; align-items:center; gap:14px; margin-left:auto; }
+  .result-podium{ display:flex; align-items:flex-start; gap:18px; margin-left:auto; margin-right:5px; }
   .result-winner{
     font-family:'Barlow Condensed',sans-serif;
     font-weight:800; font-size:18px; color:var(--text); line-height:1.4;
+    width:120px;
   }
-  .result-p2, .result-p3{ font-size:11px; color:var(--text-dim); line-height:1.4; text-align:right; }
+  .result-winner-team{
+    display:block; font-weight:600; font-size:10px; color:var(--text-dim); letter-spacing:0.3px;
+  }
+  .result-places{ width:140px; }
+  .result-p2, .result-p3{ font-size:11px; color:var(--text-dim); line-height:1.4; text-align:left; }
   .result-expand{
     background: var(--bg-elevated);
     border: 1px solid var(--line); border-top:none;
@@ -1381,6 +1386,7 @@
     list.innerHTML = resultsData.map(r => {
       const race = r.raceResults && r.raceResults[0];
       const w = race ? race.driver : '';
+      const wt = race ? race.team : '';
       const p2 = r.raceResults && r.raceResults[1] ? r.raceResults[1].driver : '';
       const p3 = r.raceResults && r.raceResults[2] ? r.raceResults[2].driver : '';
       const isOpen = expandedRound === r.round;
@@ -1390,8 +1396,8 @@
           ${flagHTML(r.country)}
           <div class="result-country">${r.country}</div>
           <div class="result-podium">
-            <div class="result-winner">${escapeHTML(w)}</div>
-            <div><div class="result-p2">P2 ${escapeHTML(p2)}</div>
+            <div class="result-winner">${escapeHTML(w)}<span class="result-winner-team">${escapeHTML(wt)}</span></div>
+            <div class="result-places"><div class="result-p2">P2 ${escapeHTML(p2)}</div>
             <div class="result-p3">P3 ${escapeHTML(p3)}</div></div>
           </div>
         </div>
