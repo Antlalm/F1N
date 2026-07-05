@@ -7100,5 +7100,59 @@
         "status": "DNF"
       }
     ]
+  },
+  {
+    "round": 15,
+    "country": "Australia",
+    "flag": "🇦🇺",
+    "weather": "Drizzle, 20°C",
+    "startingGrid": [
+      { "pos": 1, "driver": "Max Verstappen", "team": "Red Bull Racing", "time": "1:22.849", "gap": "+0.000" },
+      { "pos": 2, "driver": "Charles Leclerc", "team": "Ferrari", "time": "1:22.998", "gap": "+0.149" },
+      { "pos": 3, "driver": "Oliver Bearman", "team": "Red Bull Racing", "time": "1:23.216", "gap": "+0.367" },
+      { "pos": 4, "driver": "George Russell", "team": "Williams Racing", "time": "1:23.315", "gap": "+0.466" },
+      { "pos": 5, "driver": "Kimi Antonelli", "team": "Audi", "time": "1:23.355", "gap": "+0.506" },
+      { "pos": 6, "driver": "Oscar Piastri", "team": "Ferrari", "time": "1:23.374", "gap": "+0.525" },
+      { "pos": 7, "driver": "Theo Pourchaire", "team": "McLaren", "time": "1:23.434", "gap": "+0.585" },
+      { "pos": 8, "driver": "Frederik Vesti", "team": "Mercedes", "time": "1:23.449", "gap": "+0.600" },
+      { "pos": 9, "driver": "Esteban Ocon", "team": "Aston Martin", "time": "1:23.457", "gap": "+0.608" },
+      { "pos": 10, "driver": "Isack Hadjar", "team": "VCARB", "time": "1:24.115", "gap": "+1.266" },
+      { "pos": 11, "driver": "Lance Stroll", "team": "VCARB", "time": "1:27.099", "gap": "+0.507" },
+      { "pos": 12, "driver": "Zane Maloney", "team": "Alpine", "time": "1:27.494", "gap": "+0.902" },
+      { "pos": 13, "driver": "Mick Schumacher", "team": "Haas F1", "time": "1:27.508", "gap": "+0.916" },
+      { "pos": 14, "driver": "Logan Sargeant", "team": "Kick Sauber", "time": "1:27.594", "gap": "+1.002" },
+      { "pos": 15, "driver": "Liam Lawson", "team": "Haas F1", "time": "1:27.837", "gap": "+1.245" },
+      { "pos": 16, "driver": "Carlos Sainz", "team": "Williams Racing", "time": "1:33.645", "gap": "+8.835" },
+      { "pos": 17, "driver": "Yuki Tsunoda", "team": "Mercedes", "time": "1:33.828", "gap": "+9.018" },
+      { "pos": 18, "driver": "Arvid Lindblad", "team": "Aston Martin", "time": "1:33.951", "gap": "+9.141" },
+      { "pos": 19, "driver": "Franco Colapinto", "team": "Alpine", "time": "1:34.137", "gap": "+9.327" },
+      { "pos": 20, "driver": "Vittorio Dai", "team": "McLaren", "time": "1:34.170", "gap": "+9.360" },
+      { "pos": 21, "driver": "Pierre Gasly", "team": "Kick Sauber", "time": "1:34.668", "gap": "+9.858" },
+      { "pos": 22, "driver": "Doriane Pin", "team": "Audi", "time": "1:27.834", "gap": "+1.242" }
+    ],
+    "raceResults": [
+      { "pos": 1, "driver": "Max Verstappen", "team": "Red Bull Racing", "pts": 25, "start": 1, "finish": 1, "fastest": "1:18.332", "overtakes": 8, "defends": 10, "status": "Finished" },
+      { "pos": 2, "driver": "Charles Leclerc", "team": "Ferrari", "pts": 18, "start": 2, "finish": 2, "fastest": "1:18.506", "overtakes": 10, "defends": 15, "status": "Finished" },
+      { "pos": 3, "driver": "Oscar Piastri", "team": "Ferrari", "pts": 15, "start": 6, "finish": 3, "fastest": "1:18.919", "overtakes": 6, "defends": 18, "status": "Finished" },
+      { "pos": 4, "driver": "Theo Pourchaire", "team": "McLaren", "pts": 12, "start": 7, "finish": 4, "fastest": "1:19.045", "overtakes": 8, "defends": 16, "status": "Finished" },
+      { "pos": 5, "driver": "Oliver Bearman", "team": "Red Bull Racing", "pts": 10, "start": 3, "finish": 5, "fastest": "1:19.007", "overtakes": 11, "defends": 16, "status": "Finished" },
+      { "pos": 6, "driver": "Kimi Antonelli", "team": "Audi", "pts": 8, "start": 5, "finish": 6, "fastest": "1:19.026", "overtakes": 17, "defends": 22, "status": "Finished" },
+      { "pos": 7, "driver": "Yuki Tsunoda", "team": "Mercedes", "pts": 6, "start": 17, "finish": 7, "fastest": "1:19.998", "overtakes": 11, "defends": 27, "status": "Finished" },
+      { "pos": 8, "driver": "Logan Sargeant", "team": "Kick Sauber", "pts": 4, "start": 14, "finish": 8, "fastest": "1:18.987", "overtakes": 10, "defends": 11, "status": "Finished" },
+      { "pos": 9, "driver": "George Russell", "team": "Williams Racing", "pts": 2, "start": 4, "finish": 9, "fastest": "1:19.448", "overtakes": 16, "defends": 23, "status": "Finished" },
+      { "pos": 10, "driver": "Esteban Ocon", "team": "Aston Martin", "pts": 1, "start": 9, "finish": 10, "fastest": "1:19.164", "overtakes": 13, "defends": 10, "status": "Finished" },
+      { "pos": 11, "driver": "Isack Hadjar", "team": "VCARB", "pts": 0, "start": 10, "finish": 11, "fastest": "1:19.863", "overtakes": 8, "defends": 19, "status": "Finished" },
+      { "pos": 12, "driver": "Lance Stroll", "team": "VCARB", "pts": 0, "start": 11, "finish": 12, "fastest": "1:20.391", "overtakes": 12, "defends": 17, "status": "Finished" },
+      { "pos": 13, "driver": "Zane Maloney", "team": "Alpine", "pts": 0, "start": 12, "finish": 13, "fastest": "1:20.418", "overtakes": 11, "defends": 26, "status": "Finished" },
+      { "pos": 14, "driver": "Mick Schumacher", "team": "Haas F1", "pts": 0, "start": 13, "finish": 14, "fastest": "1:20.170", "overtakes": 13, "defends": 22, "status": "Finished" },
+      { "pos": 15, "driver": "Frederik Vesti", "team": "Mercedes", "pts": 0, "start": 8, "finish": 15, "fastest": "1:21.338", "overtakes": 11, "defends": 39, "status": "Finished" },
+      { "pos": 16, "driver": "Franco Colapinto", "team": "Alpine", "pts": 0, "start": 19, "finish": 16, "fastest": "1:21.006", "overtakes": 13, "defends": 12, "status": "Finished" },
+      { "pos": 17, "driver": "Carlos Sainz", "team": "Williams Racing", "pts": 0, "start": 16, "finish": 17, "fastest": "1:21.176", "overtakes": 17, "defends": 38, "status": "Finished" },
+      { "pos": 18, "driver": "Liam Lawson", "team": "Haas F1", "pts": 0, "start": 15, "finish": 18, "fastest": "1:20.976", "overtakes": 9, "defends": 10, "status": "Finished" },
+      { "pos": 19, "driver": "Arvid Lindblad", "team": "Aston Martin", "pts": 0, "start": 18, "finish": 19, "fastest": "1:21.181", "overtakes": 19, "defends": 30, "status": "Finished" },
+      { "pos": 20, "driver": "Pierre Gasly", "team": "Kick Sauber", "pts": 0, "start": 21, "finish": 20, "fastest": "1:20.515", "overtakes": 15, "defends": 14, "status": "Finished" },
+      { "pos": 21, "driver": "Vittorio Dai", "team": "McLaren", "pts": 0, "start": 20, "finish": 21, "fastest": "1:22.472", "overtakes": 1, "defends": 8, "status": "Finished" },
+      { "pos": 22, "driver": "Doriane Pin", "team": "Audi", "pts": 0, "start": 22, "finish": 22, "fastest": "1:22.113", "overtakes": 2, "defends": 1, "status": "DNF" }
+    ]
   }
 ]

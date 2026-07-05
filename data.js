@@ -1,8 +1,164 @@
 // PADDOCK News - Auto-generated data bundle from save35.sav + reporter profiles
 const PADDOCK_DATA = {
-  "headline": "SpaFrancorchamps Grand Prix: Race Results and Reaction",
-  "race": 14,
+  "headline": "AlbertPark Grand Prix: Race Results and Reaction",
+  "race": 15,
   "mediaComments": [
+  {
+    "name": "Underdog Watch",
+    "handle": "@midfield_hero",
+    "badge": "DEFENDER",
+    "color": "#6692FF",
+    "text": "The midfield battle at AlbertPark was incredible. Some drivers extracting way more than their cars deserve.",
+    "round": 15,
+    "id": 32,
+    "likes": 515,
+    "replies": 43,
+    "shares": 138
+  },
+  {
+    "name": "Racing Rumor",
+    "handle": "@paddock_whisper",
+    "badge": "RUMOUR",
+    "color": "#ffa726",
+    "text": "<span class=\"rumour\">Rumour:</span> Heard interesting paddock talk about a potential driver move after the AlbertPark weekend. Nothing confirmed yet.",
+    "round": 15,
+    "id": 33,
+    "likes": 415,
+    "replies": 39,
+    "shares": 55
+  },
+  {
+    "name": "Data Nerd",
+    "handle": "@telemetry_talk",
+    "badge": "DATA",
+    "color": "#9a9ea5",
+    "text": "Looking at the telemetry from AlbertPark — Max Verstappen's consistency across stints was the difference.",
+    "round": 15,
+    "id": 34,
+    "likes": 394,
+    "replies": 28,
+    "shares": 188
+  },
+  {
+    "name": "Pit Wall Pete",
+    "handle": "@strategyguru",
+    "badge": "ANALYST",
+    "color": "#9a9ea5",
+    "text": "The strategy calls at AlbertPark were fascinating. Max Verstappen's team played it perfectly.",
+    "round": 15,
+    "id": 35,
+    "likes": 106,
+    "replies": 37,
+    "shares": 133
+  },
+  {
+    "name": "Flag to Flag",
+    "handle": "@racerecap",
+    "badge": "FAN",
+    "color": "#3671C6",
+    "text": "What a race at AlbertPark! Max Verstappen completely dominated. The championship is heating up.",
+    "round": 15,
+    "id": 36,
+    "likes": 30,
+    "replies": 15,
+    "shares": 146
+  },
+  {
+    "name": "Conspiracy Carl",
+    "handle": "@tinfoil_helmet",
+    "badge": "CONSPIRACY",
+    "color": "#ffa726",
+    "text": "<span class=\"rumour\">Hot take:</span> Something doesn't add up with Max Verstappen's pace at AlbertPark. The FIA should look at that car.",
+    "round": 15,
+    "id": 37,
+    "likes": 87,
+    "replies": 1,
+    "shares": 81
+  },
+  {
+    "name": "Tifosi Heart",
+    "handle": "@rosso_cuore",
+    "badge": "TIFOSI",
+    "color": "#E8002D",
+    "text": "Ferrari showing real pace at AlbertPark. If this continues, the constructors' fight is alive. FORZA!",
+    "round": 15,
+    "id": 38,
+    "likes": 327,
+    "replies": 50,
+    "shares": 158
+  },
+  {
+    "name": "Tifosi Flame",
+    "handle": "@scuderia_soul",
+    "badge": "TIFOSI",
+    "color": "#E8002D",
+    "text": "Ferrari close at AlbertPark! Not pole but the race pace could tell a different story.",
+    "round": 15,
+    "id": 26,
+    "likes": 301,
+    "replies": 49,
+    "shares": 165
+  },
+  {
+    "name": "Grid Guy",
+    "handle": "@qualifying_king",
+    "badge": "FAN",
+    "color": "#3671C6",
+    "text": "Wow, Max Verstappen on pole at AlbertPark! That lap was unreal. The grid is set for a thriller.",
+    "round": 15,
+    "id": 27,
+    "likes": 381,
+    "replies": 14,
+    "shares": 41
+  },
+  {
+    "name": "Skeptic Steve",
+    "handle": "@reality_check",
+    "badge": "PURIST",
+    "color": "#9a9ea5",
+    "text": "Qualifying at AlbertPark was entertaining but race pace is what matters. Some cars eat tyres on Sunday.",
+    "round": 15,
+    "id": 28,
+    "likes": 894,
+    "replies": 22,
+    "shares": 83
+  },
+  {
+    "name": "Team Player",
+    "handle": "@constructor_focus",
+    "badge": "FAN",
+    "color": "#808080",
+    "text": "Solid showing from the midfield at AlbertPark. The gap to the front is closing.",
+    "round": 15,
+    "id": 29,
+    "likes": 309,
+    "replies": 11,
+    "shares": 70
+  },
+  {
+    "name": "Stat Station",
+    "handle": "@numbers_game",
+    "badge": "DATA",
+    "color": "#9a9ea5",
+    "text": "Stat: the top 3 at AlbertPark were separated by just 0.2s. The field is as tight as it's been all season.",
+    "round": 15,
+    "id": 30,
+    "likes": 500,
+    "replies": 46,
+    "shares": 162
+  },
+  {
+    "name": "Paddock Leaks",
+    "handle": "@grid_gossip",
+    "badge": "RUMOUR",
+    "color": "#ffa726",
+    "text": "<span class=\"rumour\">Rumour:</span> Word is Max Verstappen's team found a setup tweak overnight. Other teams already questioning it.",
+    "round": 15,
+    "id": 31,
+    "likes": 849,
+    "replies": 47,
+    "shares": 127
+  },
   {
     "name": "Racing Rumor",
     "handle": "@paddock_whisper",
@@ -26,162 +182,6 @@ const PADDOCK_DATA = {
     "likes": 33,
     "replies": 21,
     "shares": 36
-  },
-  {
-    "name": "Data Nerd",
-    "handle": "@telemetry_talk",
-    "badge": "DATA",
-    "color": "#9a9ea5",
-    "text": "Looking at the telemetry from SpaFrancorchamps — Kimi Antonelli's consistency across stints was the difference.",
-    "round": 14,
-    "id": 23,
-    "likes": 63,
-    "replies": 49,
-    "shares": 163
-  },
-  {
-    "name": "Underdog Watch",
-    "handle": "@midfield_hero",
-    "badge": "DEFENDER",
-    "color": "#6692FF",
-    "text": "The midfield battle at SpaFrancorchamps was incredible. Some drivers extracting way more than their cars deserve.",
-    "round": 14,
-    "id": 24,
-    "likes": 772,
-    "replies": 32,
-    "shares": 90
-  },
-  {
-    "name": "Tifosi Heart",
-    "handle": "@rosso_cuore",
-    "badge": "TIFOSI",
-    "color": "#E8002D",
-    "text": "Ferrari showing real pace at SpaFrancorchamps. If this continues, the constructors' fight is alive. FORZA!",
-    "round": 14,
-    "id": 25,
-    "likes": 297,
-    "replies": 14,
-    "shares": 72
-  },
-  {
-    "name": "Stat Station",
-    "handle": "@numbers_game",
-    "badge": "DATA",
-    "color": "#9a9ea5",
-    "text": "Stat: the top 3 at SpaFrancorchamps were separated by just 0.2s. The field is as tight as it's been all season.",
-    "round": 14,
-    "id": 15,
-    "likes": 766,
-    "replies": 34,
-    "shares": 19
-  },
-  {
-    "name": "Skeptic Steve",
-    "handle": "@reality_check",
-    "badge": "PURIST",
-    "color": "#9a9ea5",
-    "text": "Qualifying at SpaFrancorchamps was entertaining but race pace is what matters. Some cars eat tyres on Sunday.",
-    "round": 14,
-    "id": 16,
-    "likes": 987,
-    "replies": 33,
-    "shares": 164
-  },
-  {
-    "name": "Tifosi Flame",
-    "handle": "@scuderia_soul",
-    "badge": "TIFOSI",
-    "color": "#E8002D",
-    "text": "Ferrari close at SpaFrancorchamps! Not pole but the race pace could tell a different story.",
-    "round": 14,
-    "id": 17,
-    "likes": 614,
-    "replies": 40,
-    "shares": 2
-  },
-  {
-    "name": "Grid Guy",
-    "handle": "@qualifying_king",
-    "badge": "FAN",
-    "color": "#3671C6",
-    "text": "Wow, Kimi Antonelli on pole at SpaFrancorchamps! That lap was unreal. The grid is set for a thriller.",
-    "round": 14,
-    "id": 18,
-    "likes": 257,
-    "replies": 50,
-    "shares": 98
-  },
-  {
-    "name": "Team Player",
-    "handle": "@constructor_focus",
-    "badge": "FAN",
-    "color": "#808080",
-    "text": "Solid showing from the midfield at SpaFrancorchamps. The gap to the front is closing.",
-    "round": 14,
-    "id": 19,
-    "likes": 225,
-    "replies": 12,
-    "shares": 37
-  },
-  {
-    "name": "Sector Sam",
-    "handle": "@sector_times",
-    "badge": "ANALYST",
-    "color": "#9a9ea5",
-    "text": "Kimi Antonelli's sector work at SpaFrancorchamps was phenomenal. That middle sector was where pole was won.",
-    "round": 14,
-    "id": 20,
-    "likes": 828,
-    "replies": 9,
-    "shares": 83
-  },
-  {
-    "name": "Bearman Bandwagon",
-    "handle": "@ollie_win",
-    "badge": "FAN",
-    "color": "#3671C6",
-    "round": 14,
-    "text": "OLLIE BEARMAN WINS FROM P7! 15 OVERTAKES! First win of the season and he absolutely dominated Max in a straight fight. Red Bull 1-2 at Imola. The championship is now a three-way fight and Bearman has the momentum.",
-    "id": 14,
-    "likes": 654,
-    "replies": 7,
-    "shares": 6
-  },
-  {
-    "name": "Russell's Pain",
-    "handle": "@paddock_pete",
-    "badge": "FAN",
-    "color": "#00594F",
-    "round": 14,
-    "text": "Pole to P6. The Williams race pace just isn't there. Russell needed that win for Williams' story but the FW47 in the wet was a completely different car. Still, a pole and 8 points is a good weekend by Williams standards. Just hurts when you start first.",
-    "id": 13,
-    "likes": 759,
-    "replies": 17,
-    "shares": 62
-  },
-  {
-    "name": "Sargeant Sadness",
-    "handle": "@sauber_fan_4life",
-    "badge": "FAN",
-    "color": "#66BB6A",
-    "round": 14,
-    "text": "P8 to P22. I knew the race would be tough but finishing LAST after that qualifying is brutal. The lap 1 damage killed any chance. Sauber needs to figure out why their race pace is so much worse than qualifying. This team breaks my heart.",
-    "id": 12,
-    "likes": 228,
-    "replies": 8,
-    "shares": 188
-  },
-  {
-    "name": "Stroll Star",
-    "handle": "@lance_charge",
-    "badge": "FAN",
-    "color": "#6692FF",
-    "round": 14,
-    "text": "Stroll P15 to P7 and nobody is talking about it! Eight positions gained, 6 points, and he made Piastri's Ferrari look like a backmarker at Tamburello. Most underrated driver on the grid. VCARB is building something.",
-    "id": 11,
-    "likes": 104,
-    "replies": 43,
-    "shares": 189
   }
 ],
   "pinnedCommentIds": [],
@@ -944,6 +944,116 @@ const PADDOCK_DATA = {
     "content": "The narrative of the 2031 championship has been a one-man show for most of the season. Kimi Antonelli has led the standings since race one, and the question has always been: who can stop him? After Spa, the answer might be his former Audi teammate. Oscar Piastri's victory — his first of the season — cuts Antonelli's championship lead from 53 points to 56... wait, a 56-point lead is larger. Antonelli actually extended his lead because Verstappen (P3) outscored Bearman (P8), and Piastri's gain over Antonelli was only 7 points. The maths is simple: Antonelli leaves Belgium with 313 points, Verstappen with 257, Bearman with 220, and Piastri with 187. The champion leads by 56. What Spa proved, however, is that Ferrari now has the pace to win on merit. Piastri's pass on Antonelli was not a fluke or a gift — it was earned. If Ferrari can replicate this form at upcoming circuits like Monza and Suzuka, the constructors' battle becomes very interesting: Red Bull lead with 477, Ferrari are second with 338, and Audi third with 318. The midfield, meanwhile, continues to deliver compelling stories. Lance Stroll's fourth place for VCARB is the Canadian's best result of the season and moves the team to 93 points in fifth. Franco Colapinto's tenth point for Alpine keeps them in touch with Haas. With ten races remaining, the championship has suddenly become a lot more interesting.",
     "reporterQuote": "The paddock forgets that Esteban Ocon is a proven race winner.",
     "image": "Images/Standings Watch/Generic/Screenshot 2026-07-01 133248.png"
+  },
+  {
+    "section": "Latest",
+    "tag": "Qualifying Report",
+    "title": "Verstappen Strikes First in Melbourne: Red Bull Ace Takes Pole at Albert Park",
+    "source": "DIETER VANCE, Apex International",
+    "reporter": "DIETER VANCE",
+    "publication": "Apex International",
+    "content": "Max Verstappen delivered a statement lap at Albert Park on Saturday, claiming pole position for the Australian Grand Prix with a stunning 1:22.849 — his fourth pole of the 2031 season and a warning to the paddock that the four-time champion is far from finished. The Red Bull driver beat Charles Leclerc's Ferrari by 0.149 seconds, with teammate Oliver Bearman completing an all-Red Bull front-row lockout in third. \"The car came alive in Q3,\" Verstappen said after the session. \"We've been chasing setup all weekend, but when it counted, we found the sweet spot. This track rewards commitment, and I had full confidence in the car.\" Verstappen's lap was built on a dominant middle sector, where he carried incredible speed through the fast sweeps of turns 6 through 9. The Dutchman gained three tenths on Leclerc in that section alone — a margin that proved decisive. For Red Bull, it was a return to form after a mixed run of races where Audi and Ferrari had taken turns at the front. \"We needed this,\" Christian Horner admitted. \"Max has been driving brilliantly all year, but the results haven't always reflected it. This pole is justice.\" Leclerc, who recovered from a disastrous Q1 that saw him 14th after a braking issue, called his front-row start \"a miracle\" and vowed to fight for the win on Sunday. George Russell was an excellent fourth for Williams, while championship leader Kimi Antonelli could only manage fifth — his worst qualifying result of the season.",
+    "reporterQuote": "Antonelli is a phenomenal talent, yes, but let's not pretend he didn't inherit a spaceship.",
+    "image": "Images/Latest/Generic/On track (1).png"
+  },
+  {
+    "section": "Analysis",
+    "tag": "Qualifying Deep Dive",
+    "title": "Albert Park Sector Analysis: How Verstappen Carved Out Pole",
+    "source": "SARAH JENKINS, Pit Wall Analytics",
+    "reporter": "SARAH JENKINS",
+    "publication": "Pit Wall Analytics",
+    "content": "The timing screens from Albert Park qualifying tell a clear story: Max Verstappen won this pole in the middle sector, and he won it with pure car control. While Charles Leclerc was faster in sector one by 0.05 seconds and sector three by 0.02 seconds, Verstappen's advantage in sector two — the high-speed sweeps through turns 6 to 9 — was a staggering 0.22 seconds. Telemetry data shows Verstappen carried 6 km/h more through the flat-out kink at turn 7, a corner where the Red Bull has struggled at previous rounds. The team made a setup change overnight, softening the rear anti-roll bar by two clicks, which allowed Verstappen to rotate the car more aggressively without losing rear traction. \"The balance was perfect,\" Verstappen explained. \"I could feel exactly where the limit was, and I could push right up to it every lap.\" Leclerc's recovery from Q1 (where he was 14th after locking up at turn 3) was remarkable in its own right. He improved by over a full second between Q1 and Q3, showing the Ferrari's race pace potential. But on a single lap, Verstappen was untouchable. The data also reveals a fascinating story further down the grid: George Russell's fourth place was built on sector-three dominance, where his Williams was quicker than any car on the grid. Kimi Antonelli, who starts fifth, was held back by understeer in the middle sector and could not extract the Audi's peak performance through the high-speed corners that define Albert Park.",
+    "reporterQuote": "F1 is an engineering championship decided by drivers, not the other way around.",
+    "image": "Images/Analysis/Generic/car front wing (1).jpg"
+  },
+  {
+    "section": "Interviews",
+    "tag": "Pole Reaction",
+    "title": "Leclerc's Q1 Nightmare to Front Row: 'I Thought We Were Out'",
+    "source": "MIMI TAKAHASHI, Paddock Insider",
+    "reporter": "MIMI TAKAHASHI",
+    "publication": "Paddock Insider",
+    "content": "Charles Leclerc sat in the Ferrari garage after Q1 with his head in his hands. His first flying lap had been ruined by a lock-up at turn 3, and his second was compromised by traffic. With one minute remaining, he was 14th — staring elimination in the face. \"I honestly thought we were out,\" Leclerc admitted after qualifying. \"I made a mistake, and in qualifying at Albert Park, if you make one mistake, the track bites you. I sat in the garage thinking about what I'd tell the team.\" But Leclerc's final lap of Q1 was a masterpiece. He found a gap in traffic, put together a near-perfect sector one, and dragged the Ferrari into Q2 by three hundredths of a second. From there, the comeback was relentless. In Q2, he was second. In Q3, he split the Red Bulls with a 1:22.998 — good enough for the front row. \"I don't know how I did it,\" he said with a grin. \"The car was there all along, I think. I just needed to get out of my own way.\" His teammate Oscar Piastri will start sixth, while the Ferrari pit wall admitted they were \"relieved\" to have Leclerc on the front row given the Q1 scare. \"That was the drive of a champion,\" Fred Vasseur said. \"Not because he set the fastest time — but because he refused to accept defeat.\"",
+    "reporterQuote": "Oscar! Kimi! I brought you both a cake to celebrate your 49 shared 1-2 finishes.",
+    "image": "Images/Interviews/Ferrari/PiastriInterview (1).png"
+  },
+  {
+    "section": "Behind The Scenes",
+    "tag": "Garage Report",
+    "title": "Inside Red Bull's Overnight Setup Change That Unlocked Pole",
+    "source": "JAX VANDERBILT, Paddock Insider",
+    "reporter": "JAX VANDERBILT",
+    "publication": "Paddock Insider",
+    "content": "Friday practice at Albert Park had been a struggle for Red Bull. Max Verstappen was fourth in FP1 and sixth in FP2, complaining of rear instability through the high-speed sector two. The car that had dominated Spa two weeks ago seemed to have lost its way. \"We went back to the factory data on Thursday night,\" Red Bull chief engineer Paul Monaghan revealed. \"We compared the telemetry from Albert Park 2030 with what we were seeing on Friday. There was a clear discrepancy in the rear suspension behaviour.\" The solution came at 11:47 PM local time, when Monaghan and his team decided to soften the rear anti-roll bar by two clicks and adjust the rear wing angle by half a degree. It was a small change — but it transformed the car. The moment Verstappen drove out of the garage for Q1 on Saturday, the data dashboards in the Red Bull garage lit up. His sector-two times were immediately two tenths faster than anything he'd done on Friday. \"You could see it in his driving,\" Monaghan said. \"He was attacking the corners again. That's the Max we know.\" The overnight fix is the latest example of Red Bull's ability to turn a weekend around. With Verstappen on pole and Bearman third, the constructors' leaders are perfectly positioned to extend their advantage on Sunday.",
+    "reporterQuote": "Max, mate, four world championships, 85 wins, incredible...",
+    "image": "Images/Behind The Scenes/RedBull/Factory (1).png"
+  },
+  {
+    "section": "Standings Watch",
+    "tag": "Championship Check",
+    "title": "Verstappen's Pole Statement: Title Fight Far From Over",
+    "source": "PIERRE DUBOIS, Le Sport Automobile",
+    "reporter": "PIERRE DUBOIS",
+    "publication": "Le Sport Automobile",
+    "content": "Kimi Antonelli starts fifth for the Australian Grand Prix — his worst qualifying position of the 2031 season — and while a 56-point championship lead means he can afford the occasional off-day, the narrative around this title fight is shifting. Max Verstappen's pole at Albert Park is his fourth of the season and a clear signal that the four-time world champion is not content to settle for second-best. With three wins to Antonelli's seven, Verstappen needs a run of victories to close the gap — and Albert Park, a circuit where he has won three times in his career, is the perfect place to start. \"The championship isn't over,\" Verstappen said firmly. \"There are still plenty of races left, and if we can keep performing like this, we can make things very interesting.\" The constructors' battle also sees Red Bull in a commanding position: starting first and third, they have the chance to extend their 139-point lead over Ferrari. For Antonelli, the weekend is not a disaster — the Audi has shown strong race pace on Friday's long runs — but it is a reminder that even dominant champions have off-weekends. How he responds on Sunday will define the next phase of this championship.",
+    "reporterQuote": "The paddock forgets that Esteban Ocon is a proven race winner.",
+    "image": "Images/Standings Watch/Generic/Screenshot 2026-07-01 133309.png"
+  },
+  {
+    "section": "Latest",
+    "tag": "Race Report",
+    "title": "Verstappen Conquers Albert Park: Dominant Win Closes Championship Gap",
+    "source": "DIETER VANCE, Apex International",
+    "reporter": "DIETER VANCE",
+    "publication": "Apex International",
+    "content": "Max Verstappen delivered a masterclass in wet-weather management at Albert Park, converting pole position into a commanding victory that cuts Kimi Antonelli's championship lead to 39 points. The Red Bull driver controlled the race from the front, navigating treacherous damp conditions in the opening laps before pulling away from Charles Leclerc's Ferrari to win by 4.2 seconds. \"This is exactly what we needed,\" Verstappen said, spraying champagne on the podium. \"The start was tricky — there was a lot of standing water on the racing line — but once the track dried, the car was incredible.\" Verstappen's fourth win of the season was built on a flawless start that kept him ahead of Leclerc through the first corner, followed by a series of fastest laps that stretched his lead to over three seconds by lap 10. Leclerc finished second after a gritty drive that included 10 overtakes and 15 defensive moves, while Oscar Piastri completed the podium with a charge from sixth on the grid — passing Oliver Bearman with a bold move through turns 9 and 10 on lap 28. \"The car had great race pace,\" Piastri said. \"We probably had the speed to challenge for the win, but track position is everything at Albert Park.\" Theo Pourchaire scored a brilliant fourth for McLaren — his best result of the season — while Oliver Bearman struggled to fifth after starting third. Antonelli had a quiet afternoon, rising from fifth to sixth with 17 overtakes but unable to challenge the cars ahead, while Logan Sargeant scored Kick Sauber's first points of the season with a superb eighth place.",
+    "reporterQuote": "Antonelli is a phenomenal talent, yes, but let's not pretend he didn't inherit a spaceship.",
+    "image": "Images/Latest/Generic/On track (1).png"
+  },
+  {
+    "section": "Analysis",
+    "tag": "Race Analysis",
+    "title": "Albert Park Decoded: How Verstappen Controlled the Race from the Front",
+    "source": "SARAH JENKINS, Pit Wall Analytics",
+    "reporter": "SARAH JENKINS",
+    "publication": "Pit Wall Analytics",
+    "content": "The story of the Australian Grand Prix was written in the first three laps. Max Verstappen's start was crucial — a textbook launch that kept him ahead of Charles Leclerc into turn 1 — but it was his tyre management in the damp conditions that followed that defined the race. Telemetry data shows Verstappen was two-tenths slower than Leclerc through sectors one and two on lap 2, but he was preserving his intermediate tyres through the wet patches. By lap 7, as the racing line dried, Verstappen's patience paid off: he set the fastest lap of the race so far, a 1:19.932, pulling 1.2 seconds clear of Leclerc in a single tour. \"The key was not pushing too hard too early,\" Verstappen explained. \"I could see the dry line forming. I just had to wait for it.\" His sector-two advantage through the fast sweeps was decisive — he carried an average of 4 km/h more through turns 6-9 than any other driver in the first stint. Further down the field, Yuki Tsunoda's charge from 17th to 7th was the standout performance. The Mercedes driver made 11 overtakes and 27 defensive moves, with his race engineer describing his pace through the middle sector as \"exceptional.\" Logan Sargeant's eighth place for Kick Sauber was built on consistency — his lap time variance was the lowest of any driver in the top ten.",
+    "reporterQuote": "F1 is an engineering championship decided by drivers, not the other way around.",
+    "image": "Images/Analysis/Generic/car front wing (1).jpg"
+  },
+  {
+    "section": "Interviews",
+    "tag": "Driver Interview",
+    "title": "Tsunoda's Melbourne Masterclass: From P17 to P7 in a Single Stint",
+    "source": "\"CHLOE\" CHLO MARTINEZ, Paddock Insider",
+    "reporter": "CHLOE \"CHLO\" MARTINEZ",
+    "publication": "Paddock Insider",
+    "content": "Yuki Tsunoda had arguably the worst starting position of any driver in the top ten — 17th on the grid after a disastrous Q1 that saw him eliminated in 18th. But by the time the chequered flag fell at Albert Park, the Mercedes driver had carved through the field to seventh place, delivering a performance that even his harshest critics had to applaud. \"I was so angry after qualifying,\" Tsunoda admitted. \"I sat in my driver room for an hour just thinking about what went wrong. But I knew the race pace was there. I just had to prove it.\" Prove it he did. Tsunoda gained six positions in the first three laps alone, using the damp conditions to exploit the Mercedes' superior traction out of the slow corners. By lap 15, he was already in the top ten. \"The car was amazing in the wet patches,\" he said. \"I could feel exactly where the grip was, and I just kept attacking.\" His battle with George Russell on lap 24 was the highlight — a clean, wheel-to-wheel fight through turns 3 and 4 that had the Mercedes pit wall holding its breath. \"Yuki drove like a man possessed today,\" Toto Wolff said. \"That was the kind of drive that wins you championships. Not today, but one day.\" Tsunoda's result moves him to 154 points, solidifying his hold on sixth in the standings.",
+    "reporterQuote": "Can we talk about Kimi Antonelli? 69 wins at 24 years old!",
+    "image": "Images/Interviews/Generic/interview (1).png"
+  },
+  {
+    "section": "Behind The Scenes",
+    "tag": "Garage Report",
+    "title": "Sargeant's Redemption: Inside Kick Sauber's First Points of 2031",
+    "source": "ENZO MARCHETTI, Paddock Insider",
+    "reporter": "ENZO MARCHETTI",
+    "publication": "Paddock Insider",
+    "content": "When Logan Sargeant crossed the line in eighth place at Albert Park, the Kick Sauber garage erupted with a noise that had not been heard all season. The Swiss team's first points of 2031 had been a long time coming — 15 races of near-misses, mechanical failures, and agonisingly close finishes that had left the team rooted to the bottom of the constructors' championship. \"I can't describe what this means,\" Sargeant said, his voice cracking with emotion. \"The team has worked so hard. We've had so many races where we deserved points and didn't get them. Today, everything came together.\" The American driver's race was a study in patience and tyre management. Starting 14th, he avoided the chaos of the opening laps and settled into a rhythm that his race engineer described as \"the most consistent stint of his career.\" His lap times in the middle of the race — a string of 1:19.0s — were as fast as the leaders, and his pass on Esteban Ocon for ninth on lap 36 was executed with the confidence of a driver who knew his car was faster. \"We've been telling Logan that the points would come if he kept delivering performances like this,\" team principal Alessandro Alunni Bravi said. \"Today was proof that patience and hard work are rewarded in this sport.\" The result moves Sauber level with Haas on 12 points in the constructors' championship — a battle that could define the team's season.",
+    "reporterQuote": "Oscar Piastri did not just change teams in 2029; he accepted a holy crusade.",
+    "image": "Images/Behind The Scenes/Generic/garage (1).png"
+  },
+  {
+    "section": "Standings Watch",
+    "tag": "Championship Check",
+    "title": "Verstappen Cuts the Gap: Championship Fight Intensifies After Melbourne",
+    "source": "PIERRE DUBOIS, Le Sport Automobile",
+    "reporter": "PIERRE DUBOIS",
+    "publication": "Le Sport Automobile",
+    "content": "The numbers after the Australian Grand Prix tell a fascinating story. Kimi Antonelli still leads the championship with 321 points, but Max Verstappen's dominant win at Albert Park has cut the gap from 56 points to 39 — the smallest it has been since round five. Verstappen's fourth win of the season is a reminder that the four-time world champion is not going quietly. \"We're building momentum,\" he said after the race. \"The car is getting better, and I'm driving as well as I ever have.\" The constructors' championship is even tighter at the top: Red Bull now lead with 512 points, Ferrari are second with 371, and Audi third with 326. Red Bull's 1-5 finish (Verstappen P1, Bearman P5) delivered 35 points — a crucial haul that extends their lead over Ferrari to 141 points. For Antonelli, P6 was his worst finish since round two, but the Italian's 17 overtakes showed his determination to salvage damage. \"Not every weekend can be perfect,\" he said philosophically. \"We didn't have the pace today, but we limited the damage. Next week is another chance.\" The midfield continues to produce compelling narratives. Theo Pourchaire's fourth place for McLaren moves the Woking team to seventh in the constructors', while Logan Sargeant's eighth for Kick Sauber opens up a new front in the battle at the back.",
+    "reporterQuote": "The paddock forgets that Esteban Ocon is a proven race winner.",
+    "image": "Images/Standings Watch/Generic/Screenshot 2026-07-01 133309.png"
   }
 ],
   "standings": {
@@ -952,42 +1062,42 @@ const PADDOCK_DATA = {
       "num": 376,
       "name": "Kimi Antonelli",
       "team": "Audi",
-      "points": 313,
+      "points": 321,
       "color": "#808080"
     },
     {
       "num": 10,
       "name": "Max Verstappen",
       "team": "Red Bull Racing",
-      "points": 257,
+      "points": 282,
       "color": "#3671C6"
     },
     {
       "num": 142,
       "name": "Oliver Bearman",
       "team": "Red Bull Racing",
-      "points": 220,
+      "points": 230,
       "color": "#3671C6"
     },
     {
       "num": 102,
       "name": "Oscar Piastri",
       "team": "Ferrari",
-      "points": 187,
+      "points": 202,
       "color": "#E8002D"
     },
     {
       "num": 81,
       "name": "Yuki Tsunoda",
       "team": "Mercedes",
-      "points": 148,
+      "points": 154,
       "color": "#27F4D2"
     },
     {
       "num": 2,
       "name": "Charles Leclerc",
       "team": "Ferrari",
-      "points": 151,
+      "points": 169,
       "color": "#E8002D"
     },
     {
@@ -1008,21 +1118,21 @@ const PADDOCK_DATA = {
       "num": 23,
       "name": "George Russell",
       "team": "Williams Racing",
-      "points": 62,
+      "points": 64,
       "color": "#64C4FF"
     },
     {
       "num": 14,
       "name": "Esteban Ocon",
       "team": "Aston Martin",
-      "points": 35,
+      "points": 36,
       "color": "#229971"
     },
     {
       "num": 87,
       "name": "Theo Pourchaire",
       "team": "McLaren",
-      "points": 39,
+      "points": 51,
       "color": "#FF8000"
     },
     {
@@ -1043,7 +1153,7 @@ const PADDOCK_DATA = {
       "num": 116,
       "name": "Logan Sargeant",
       "team": "Kick Sauber",
-      "points": 8,
+      "points": 12,
       "color": "#66BB6A"
     },
     {
@@ -1106,22 +1216,22 @@ const PADDOCK_DATA = {
   "constructors": [
     {
       "name": "Red Bull Racing",
-      "points": 477,
+      "points": 512,
       "color": "#3671C6"
     },
     {
       "name": "Audi",
-      "points": 318,
+      "points": 326,
       "color": "#808080"
     },
     {
       "name": "Ferrari",
-      "points": 338,
+      "points": 371,
       "color": "#E8002D"
     },
     {
       "name": "Mercedes",
-      "points": 202,
+      "points": 208,
       "color": "#27F4D2"
     },
     {
@@ -1131,17 +1241,17 @@ const PADDOCK_DATA = {
     },
     {
       "name": "Williams Racing",
-      "points": 69,
+      "points": 71,
       "color": "#64C4FF"
     },
     {
       "name": "Aston Martin",
-      "points": 35,
+      "points": 36,
       "color": "#229971"
     },
     {
       "name": "McLaren",
-      "points": 39,
+      "points": 51,
       "color": "#FF8000"
     },
     {
@@ -1151,7 +1261,7 @@ const PADDOCK_DATA = {
     },
     {
       "name": "Kick Sauber",
-      "points": 8,
+      "points": 12,
       "color": "#66BB6A"
     },
     {
@@ -8263,137 +8373,565 @@ const PADDOCK_DATA = {
         "status": "DNF"
       }
     ]
+  },
+  {
+    "round": 15,
+    "country": "Australia",
+    "flag": "🇦🇺",
+    "weather": "Drizzle, 20°C",
+    "startingGrid": [
+      {
+        "pos": 1,
+        "driver": "Max Verstappen",
+        "team": "Red Bull Racing",
+        "time": "1:22.849",
+        "gap": "+0.000"
+      },
+      {
+        "pos": 2,
+        "driver": "Charles Leclerc",
+        "team": "Ferrari",
+        "time": "1:22.998",
+        "gap": "+0.149"
+      },
+      {
+        "pos": 3,
+        "driver": "Oliver Bearman",
+        "team": "Red Bull Racing",
+        "time": "1:23.216",
+        "gap": "+0.367"
+      },
+      {
+        "pos": 4,
+        "driver": "George Russell",
+        "team": "Williams Racing",
+        "time": "1:23.315",
+        "gap": "+0.466"
+      },
+      {
+        "pos": 5,
+        "driver": "Kimi Antonelli",
+        "team": "Audi",
+        "time": "1:23.355",
+        "gap": "+0.506"
+      },
+      {
+        "pos": 6,
+        "driver": "Oscar Piastri",
+        "team": "Ferrari",
+        "time": "1:23.374",
+        "gap": "+0.525"
+      },
+      {
+        "pos": 7,
+        "driver": "Theo Pourchaire",
+        "team": "McLaren",
+        "time": "1:23.434",
+        "gap": "+0.585"
+      },
+      {
+        "pos": 8,
+        "driver": "Frederik Vesti",
+        "team": "Mercedes",
+        "time": "1:23.449",
+        "gap": "+0.600"
+      },
+      {
+        "pos": 9,
+        "driver": "Esteban Ocon",
+        "team": "Aston Martin",
+        "time": "1:23.457",
+        "gap": "+0.608"
+      },
+      {
+        "pos": 10,
+        "driver": "Isack Hadjar",
+        "team": "VCARB",
+        "time": "1:24.115",
+        "gap": "+1.266"
+      },
+      {
+        "pos": 11,
+        "driver": "Lance Stroll",
+        "team": "VCARB",
+        "time": "1:27.099",
+        "gap": "+0.507"
+      },
+      {
+        "pos": 12,
+        "driver": "Zane Maloney",
+        "team": "Alpine",
+        "time": "1:27.494",
+        "gap": "+0.902"
+      },
+      {
+        "pos": 13,
+        "driver": "Mick Schumacher",
+        "team": "Haas F1",
+        "time": "1:27.508",
+        "gap": "+0.916"
+      },
+      {
+        "pos": 14,
+        "driver": "Logan Sargeant",
+        "team": "Kick Sauber",
+        "time": "1:27.594",
+        "gap": "+1.002"
+      },
+      {
+        "pos": 15,
+        "driver": "Liam Lawson",
+        "team": "Haas F1",
+        "time": "1:27.837",
+        "gap": "+1.245"
+      },
+      {
+        "pos": 16,
+        "driver": "Carlos Sainz",
+        "team": "Williams Racing",
+        "time": "1:33.645",
+        "gap": "+8.835"
+      },
+      {
+        "pos": 17,
+        "driver": "Yuki Tsunoda",
+        "team": "Mercedes",
+        "time": "1:33.828",
+        "gap": "+9.018"
+      },
+      {
+        "pos": 18,
+        "driver": "Arvid Lindblad",
+        "team": "Aston Martin",
+        "time": "1:33.951",
+        "gap": "+9.141"
+      },
+      {
+        "pos": 19,
+        "driver": "Franco Colapinto",
+        "team": "Alpine",
+        "time": "1:34.137",
+        "gap": "+9.327"
+      },
+      {
+        "pos": 20,
+        "driver": "Vittorio Dai",
+        "team": "McLaren",
+        "time": "1:34.170",
+        "gap": "+9.360"
+      },
+      {
+        "pos": 21,
+        "driver": "Pierre Gasly",
+        "team": "Kick Sauber",
+        "time": "1:34.668",
+        "gap": "+9.858"
+      },
+      {
+        "pos": 22,
+        "driver": "Doriane Pin",
+        "team": "Audi",
+        "time": "1:27.834",
+        "gap": "+1.242"
+      }
+    ],
+    "raceResults": [
+      {
+        "pos": 1,
+        "driver": "Max Verstappen",
+        "team": "Red Bull Racing",
+        "pts": 25,
+        "start": 1,
+        "finish": 1,
+        "fastest": "1:18.332",
+        "overtakes": 8,
+        "defends": 10,
+        "status": "Finished"
+      },
+      {
+        "pos": 2,
+        "driver": "Charles Leclerc",
+        "team": "Ferrari",
+        "pts": 18,
+        "start": 2,
+        "finish": 2,
+        "fastest": "1:18.506",
+        "overtakes": 10,
+        "defends": 15,
+        "status": "Finished"
+      },
+      {
+        "pos": 3,
+        "driver": "Oscar Piastri",
+        "team": "Ferrari",
+        "pts": 15,
+        "start": 6,
+        "finish": 3,
+        "fastest": "1:18.919",
+        "overtakes": 6,
+        "defends": 18,
+        "status": "Finished"
+      },
+      {
+        "pos": 4,
+        "driver": "Theo Pourchaire",
+        "team": "McLaren",
+        "pts": 12,
+        "start": 7,
+        "finish": 4,
+        "fastest": "1:19.045",
+        "overtakes": 8,
+        "defends": 16,
+        "status": "Finished"
+      },
+      {
+        "pos": 5,
+        "driver": "Oliver Bearman",
+        "team": "Red Bull Racing",
+        "pts": 10,
+        "start": 3,
+        "finish": 5,
+        "fastest": "1:19.007",
+        "overtakes": 11,
+        "defends": 16,
+        "status": "Finished"
+      },
+      {
+        "pos": 6,
+        "driver": "Kimi Antonelli",
+        "team": "Audi",
+        "pts": 8,
+        "start": 5,
+        "finish": 6,
+        "fastest": "1:19.026",
+        "overtakes": 17,
+        "defends": 22,
+        "status": "Finished"
+      },
+      {
+        "pos": 7,
+        "driver": "Yuki Tsunoda",
+        "team": "Mercedes",
+        "pts": 6,
+        "start": 17,
+        "finish": 7,
+        "fastest": "1:19.998",
+        "overtakes": 11,
+        "defends": 27,
+        "status": "Finished"
+      },
+      {
+        "pos": 8,
+        "driver": "Logan Sargeant",
+        "team": "Kick Sauber",
+        "pts": 4,
+        "start": 14,
+        "finish": 8,
+        "fastest": "1:18.987",
+        "overtakes": 10,
+        "defends": 11,
+        "status": "Finished"
+      },
+      {
+        "pos": 9,
+        "driver": "George Russell",
+        "team": "Williams Racing",
+        "pts": 2,
+        "start": 4,
+        "finish": 9,
+        "fastest": "1:19.448",
+        "overtakes": 16,
+        "defends": 23,
+        "status": "Finished"
+      },
+      {
+        "pos": 10,
+        "driver": "Esteban Ocon",
+        "team": "Aston Martin",
+        "pts": 1,
+        "start": 9,
+        "finish": 10,
+        "fastest": "1:19.164",
+        "overtakes": 13,
+        "defends": 10,
+        "status": "Finished"
+      },
+      {
+        "pos": 11,
+        "driver": "Isack Hadjar",
+        "team": "VCARB",
+        "pts": 0,
+        "start": 10,
+        "finish": 11,
+        "fastest": "1:19.863",
+        "overtakes": 8,
+        "defends": 19,
+        "status": "Finished"
+      },
+      {
+        "pos": 12,
+        "driver": "Lance Stroll",
+        "team": "VCARB",
+        "pts": 0,
+        "start": 11,
+        "finish": 12,
+        "fastest": "1:20.391",
+        "overtakes": 12,
+        "defends": 17,
+        "status": "Finished"
+      },
+      {
+        "pos": 13,
+        "driver": "Zane Maloney",
+        "team": "Alpine",
+        "pts": 0,
+        "start": 12,
+        "finish": 13,
+        "fastest": "1:20.418",
+        "overtakes": 11,
+        "defends": 26,
+        "status": "Finished"
+      },
+      {
+        "pos": 14,
+        "driver": "Mick Schumacher",
+        "team": "Haas F1",
+        "pts": 0,
+        "start": 13,
+        "finish": 14,
+        "fastest": "1:20.170",
+        "overtakes": 13,
+        "defends": 22,
+        "status": "Finished"
+      },
+      {
+        "pos": 15,
+        "driver": "Frederik Vesti",
+        "team": "Mercedes",
+        "pts": 0,
+        "start": 8,
+        "finish": 15,
+        "fastest": "1:21.338",
+        "overtakes": 11,
+        "defends": 39,
+        "status": "Finished"
+      },
+      {
+        "pos": 16,
+        "driver": "Franco Colapinto",
+        "team": "Alpine",
+        "pts": 0,
+        "start": 19,
+        "finish": 16,
+        "fastest": "1:21.006",
+        "overtakes": 13,
+        "defends": 12,
+        "status": "Finished"
+      },
+      {
+        "pos": 17,
+        "driver": "Carlos Sainz",
+        "team": "Williams Racing",
+        "pts": 0,
+        "start": 16,
+        "finish": 17,
+        "fastest": "1:21.176",
+        "overtakes": 17,
+        "defends": 38,
+        "status": "Finished"
+      },
+      {
+        "pos": 18,
+        "driver": "Liam Lawson",
+        "team": "Haas F1",
+        "pts": 0,
+        "start": 15,
+        "finish": 18,
+        "fastest": "1:20.976",
+        "overtakes": 9,
+        "defends": 10,
+        "status": "Finished"
+      },
+      {
+        "pos": 19,
+        "driver": "Arvid Lindblad",
+        "team": "Aston Martin",
+        "pts": 0,
+        "start": 18,
+        "finish": 19,
+        "fastest": "1:21.181",
+        "overtakes": 19,
+        "defends": 30,
+        "status": "Finished"
+      },
+      {
+        "pos": 20,
+        "driver": "Pierre Gasly",
+        "team": "Kick Sauber",
+        "pts": 0,
+        "start": 21,
+        "finish": 20,
+        "fastest": "1:20.515",
+        "overtakes": 15,
+        "defends": 14,
+        "status": "Finished"
+      },
+      {
+        "pos": 21,
+        "driver": "Vittorio Dai",
+        "team": "McLaren",
+        "pts": 0,
+        "start": 20,
+        "finish": 21,
+        "fastest": "1:22.472",
+        "overtakes": 1,
+        "defends": 8,
+        "status": "Finished"
+      },
+      {
+        "pos": 22,
+        "driver": "Doriane Pin",
+        "team": "Audi",
+        "pts": 0,
+        "start": 22,
+        "finish": 22,
+        "fastest": "1:22.113",
+        "overtakes": 2,
+        "defends": 1,
+        "status": "DNF"
+      }
+    ]
   }
 ],
   "driverStats": {
   "Kimi Antonelli": {
-    "races": 182,
+    "races": 183,
     "wins": 69,
     "podiums": 129,
     "poles": 30
   },
   "Max Verstappen": {
-    "races": 346,
-    "wins": 85,
-    "podiums": 175,
-    "poles": 82
+    "races": 347,
+    "wins": 86,
+    "podiums": 176,
+    "poles": 83
   },
   "Oliver Bearman": {
-    "races": 62,
+    "races": 63,
     "wins": 4,
     "podiums": 8,
     "poles": 2
   },
   "Oscar Piastri": {
-    "races": 204,
+    "races": 205,
     "wins": 53,
-    "podiums": 120,
+    "podiums": 121,
     "poles": 54
   },
   "Yuki Tsunoda": {
-    "races": 200,
+    "races": 201,
     "wins": 3,
     "podiums": 27,
     "poles": 3
   },
   "Charles Leclerc": {
-    "races": 286,
+    "races": 287,
     "wins": 8,
-    "podiums": 62,
+    "podiums": 63,
     "poles": 31
   },
   "Lance Stroll": {
-    "races": 304,
+    "races": 305,
     "wins": 1,
     "podiums": 9,
     "poles": 2
   },
   "Frederik Vesti": {
-    "races": 110,
+    "races": 111,
     "wins": 0,
     "podiums": 0,
     "poles": 0
   },
   "George Russell": {
-    "races": 240,
+    "races": 241,
     "wins": 3,
     "podiums": 24,
     "poles": 3
   },
   "Esteban Ocon": {
-    "races": 293,
+    "races": 294,
     "wins": 2,
     "podiums": 13,
     "poles": 0
   },
   "Theo Pourchaire": {
-    "races": 158,
+    "races": 159,
     "wins": 1,
     "podiums": 17,
     "poles": 6
   },
   "Mick Schumacher": {
-    "races": 225,
+    "races": 226,
     "wins": 0,
     "podiums": 0,
     "poles": 0
   },
   "Isack Hadjar": {
-    "races": 86,
+    "races": 87,
     "wins": 0,
     "podiums": 0,
     "poles": 0
   },
   "Logan Sargeant": {
-    "races": 182,
+    "races": 183,
     "wins": 0,
     "podiums": 0,
     "poles": 0
   },
   "Carlos Sainz": {
-    "races": 344,
+    "races": 345,
     "wins": 7,
     "podiums": 50,
     "poles": 18
   },
   "Doriane Pin": {
-    "races": 14,
+    "races": 15,
     "wins": 0,
     "podiums": 0,
     "poles": 0
   },
   "Liam Lawson": {
-    "races": 110,
+    "races": 111,
     "wins": 0,
     "podiums": 1,
     "poles": 0
   },
   "Pierre Gasly": {
-    "races": 290,
+    "races": 291,
     "wins": 1,
     "podiums": 7,
     "poles": 0
   },
   "Zane Maloney": {
-    "races": 38,
+    "races": 39,
     "wins": 0,
     "podiums": 0,
     "poles": 0
   },
   "Franco Colapinto": {
-    "races": 62,
+    "races": 63,
     "wins": 0,
     "podiums": 0,
     "poles": 0
   },
   "Arvid Lindblad": {
-    "races": 62,
+    "races": 63,
     "wins": 0,
     "podiums": 0,
     "poles": 0
   },
   "Vittorio Dai": {
-    "races": 14,
+    "races": 15,
     "wins": 0,
     "podiums": 0,
     "poles": 0

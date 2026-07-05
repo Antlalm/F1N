@@ -4,42 +4,42 @@
       "num": 376,
       "name": "Kimi Antonelli",
       "team": "Audi",
-      "points": 313,
+      "points": 321,
       "color": "#808080"
     },
     {
       "num": 10,
       "name": "Max Verstappen",
       "team": "Red Bull Racing",
-      "points": 257,
+      "points": 282,
       "color": "#3671C6"
     },
     {
       "num": 142,
       "name": "Oliver Bearman",
       "team": "Red Bull Racing",
-      "points": 220,
+      "points": 230,
       "color": "#3671C6"
     },
     {
       "num": 102,
       "name": "Oscar Piastri",
       "team": "Ferrari",
-      "points": 187,
+      "points": 202,
       "color": "#E8002D"
     },
     {
       "num": 81,
       "name": "Yuki Tsunoda",
       "team": "Mercedes",
-      "points": 148,
+      "points": 154,
       "color": "#27F4D2"
     },
     {
       "num": 2,
       "name": "Charles Leclerc",
       "team": "Ferrari",
-      "points": 151,
+      "points": 169,
       "color": "#E8002D"
     },
     {
@@ -60,21 +60,21 @@
       "num": 23,
       "name": "George Russell",
       "team": "Williams Racing",
-      "points": 62,
+      "points": 64,
       "color": "#64C4FF"
     },
     {
       "num": 14,
       "name": "Esteban Ocon",
       "team": "Aston Martin",
-      "points": 35,
+      "points": 36,
       "color": "#229971"
     },
     {
       "num": 87,
       "name": "Theo Pourchaire",
       "team": "McLaren",
-      "points": 39,
+      "points": 51,
       "color": "#FF8000"
     },
     {
@@ -95,7 +95,7 @@
       "num": 116,
       "name": "Logan Sargeant",
       "team": "Kick Sauber",
-      "points": 8,
+      "points": 12,
       "color": "#66BB6A"
     },
     {
@@ -158,22 +158,22 @@
   "constructors": [
     {
       "name": "Red Bull Racing",
-      "points": 477,
+      "points": 512,
       "color": "#3671C6"
     },
     {
       "name": "Audi",
-      "points": 318,
+      "points": 326,
       "color": "#808080"
     },
     {
       "name": "Ferrari",
-      "points": 338,
+      "points": 371,
       "color": "#E8002D"
     },
     {
       "name": "Mercedes",
-      "points": 202,
+      "points": 208,
       "color": "#27F4D2"
     },
     {
@@ -183,17 +183,17 @@
     },
     {
       "name": "Williams Racing",
-      "points": 69,
+      "points": 71,
       "color": "#64C4FF"
     },
     {
       "name": "Aston Martin",
-      "points": 35,
+      "points": 36,
       "color": "#229971"
     },
     {
       "name": "McLaren",
-      "points": 39,
+      "points": 51,
       "color": "#FF8000"
     },
     {
@@ -203,7 +203,7 @@
     },
     {
       "name": "Kick Sauber",
-      "points": 8,
+      "points": 12,
       "color": "#66BB6A"
     },
     {

@@ -34,7 +34,7 @@ is_race = "RACE RESULTS" in dump_text or "RACE -" in dump_text
 circuit_match = re.search(r'(?:QUALIFYING|RACE)\s*-\s*(\w+)', dump_text)
 circuit = circuit_match.group(1) if circuit_match else "Unknown"
 
-round_num = 14  # override per dump
+round_num = 15  # override per dump
 
 # ──────────────────────────────────────────────
 # 2. Parse standings if included
@@ -102,203 +102,297 @@ def generate_articles():
         # ──────── RACE ARTICLES ────────
         articles.append({
             "section": "Latest", "tag": "Race Report",
-            "title": f"Piastri Wins at Spa: Ferrari's Drought Ends in Belgian Classic",
+            "title": f"Verstappen Conquers Albert Park: Dominant Win Closes Championship Gap",
             "source": "DIETER VANCE, Apex International",
             "reporter": "DIETER VANCE", "publication": "Apex International",
             "content": (
-                "Oscar Piastri drove a masterful race at Spa-Francorchamps to secure his first "
-                "victory of the 2031 season, passing polesitter Kimi Antonelli with a bold move "
-                "at Les Combes on lap 17 and controlling the race from the front. The Ferrari "
-                "driver's win was built on relentless pressure — he stayed within 0.8 seconds "
-                "of Antonelli for the opening stint, exploiting the Audi's slight rear tyre "
-                "degradation to set up the decisive overtake. \"I've been waiting for this moment "
-                "all year,\" Piastri said on the podium. \"The car was phenomenal today. We had "
-                "the pace to win, and the team executed the strategy perfectly.\" Antonelli "
-                "finished second despite setting the fastest lap of the race (1:43.451), his "
-                "eleventh podium of the season extending his championship lead to 56 points. "
-                "Max Verstappen completed the podium with a charge from eighth on the grid, "
-                "making 15 overtakes and showing the kind of fight that has defined his career. "
-                "Lance Stroll was a superb fourth for VCARB, while Yuki Tsunoda took fifth "
-                "ahead of Charles Leclerc's Ferrari. The race featured two DNFs — Doriane Pin "
-                "retired with a mechanical issue on lap 31, and Vittorio Dai's McLaren stopped "
-                "with an electrical fault. Franco Colapinto scored Alpine's second point of the "
-                "season with P10, a result that moves the French team closer to Haas in the "
-                "constructors' fight."
+                "Max Verstappen delivered a masterclass in wet-weather management at Albert Park, "
+                "converting pole position into a commanding victory that cuts Kimi Antonelli's "
+                "championship lead to 39 points. The Red Bull driver controlled the race from the "
+                "front, navigating treacherous damp conditions in the opening laps before pulling "
+                "away from Charles Leclerc's Ferrari to win by 4.2 seconds. \"This is exactly what "
+                "we needed,\" Verstappen said, spraying champagne on the podium. \"The start was "
+                "tricky — there was a lot of standing water on the racing line — but once the "
+                "track dried, the car was incredible.\" Verstappen's fourth win of the season "
+                "was built on a flawless start that kept him ahead of Leclerc through the first "
+                "corner, followed by a series of fastest laps that stretched his lead to over "
+                "three seconds by lap 10. Leclerc finished second after a gritty drive that "
+                "included 10 overtakes and 15 defensive moves, while Oscar Piastri completed "
+                "the podium with a charge from sixth on the grid — passing Oliver Bearman with "
+                "a bold move through turns 9 and 10 on lap 28. \"The car had great race pace,\" "
+                "Piastri said. \"We probably had the speed to challenge for the win, but track "
+                "position is everything at Albert Park.\" Theo Pourchaire scored a brilliant "
+                "fourth for McLaren — his best result of the season — while Oliver Bearman "
+                "struggled to fifth after starting third. Antonelli had a quiet afternoon, "
+                "rising from fifth to sixth with 17 overtakes but unable to challenge the cars "
+                "ahead, while Logan Sargeant scored Kick Sauber's first points of the season "
+                "with a superb eighth place."
             ),
             "reporterQuote": reporter_quotes["DIETER VANCE"],
-            "image": "Images/Latest/Ferrari/Screenshot 2026-07-01 133541.png"
+            "image": "Images/Latest/Generic/On track (1).png"
         })
 
         articles.append({
             "section": "Analysis", "tag": "Race Analysis",
-            "title": f"Spa Decoded: How Piastri Outfoxed Antonelli at Les Combes",
+            "title": f"Albert Park Decoded: How Verstappen Controlled the Race from the Front",
             "source": "SARAH JENKINS, Pit Wall Analytics",
             "reporter": "SARAH JENKINS", "publication": "Pit Wall Analytics",
             "content": (
-                "The defining moment of the Belgian Grand Prix was not a pit stop or a safety "
-                "car — it was a single corner on lap 17 where Oscar Piastri committed to a move "
-                "that had been 16 laps in the making. Data from the Ferrari's telemetry reveals "
-                "that Piastri had been nursing his rear tyres through the opening stint, running "
-                "a different energy deployment strategy through Eau Rouge that preserved his "
-                "battery for the Kemmel straight. On lap 17, he deployed 4.2 megajoules of "
-                "energy compared to Antonelli's 3.1 — the difference gave him an extra 12 km/h "
-                "at the braking zone into Les Combes. Antonelli, sensing the threat, moved to "
-                "cover the inside line, but Piastri had already committed to the outside. The "
-                "Ferrari carried superior speed through the corner exit, and by the time they "
-                "reached the next braking zone, the position was settled. \"I knew I had one "
-                "shot,\" Piastri explained. \"If I didn't make it stick there, he would have "
-                "managed his tyres and pulled away. I had to take the risk.\" The data shows "
-                "that after the pass, Piastri managed his soft tyres expertly, maintaining "
-                "consistent lap times in the 1:45.8–1:46.2 window for the next 12 laps — a "
-                "level of consistency that Antonelli could not match on his older compounds. "
-                "Antonelli's fastest lap — a 1:43.451 — came on lap 42 during a late-race "
-                "push that briefly cut the gap to under two seconds. But Piastri responded "
-                "with a 1:44.1 of his own, extinguishing any hope of a late fightback. For "
-                "Ferrari, this win is validation of their development trajectory. The SF-26 "
-                "has been gradually closing the gap to Audi all season, and Piastri's execution "
-                "at Spa demonstrated that the car is now capable of winning on merit — not just "
-                "on days when Audi falter."
+                "The story of the Australian Grand Prix was written in the first three laps. "
+                "Max Verstappen's start was crucial — a textbook launch that kept him ahead of "
+                "Charles Leclerc into turn 1 — but it was his tyre management in the damp "
+                "conditions that followed that defined the race. Telemetry data shows Verstappen "
+                "was two-tenths slower than Leclerc through sectors one and two on lap 2, "
+                "but he was preserving his intermediate tyres through the wet patches. By lap 7, "
+                "as the racing line dried, Verstappen's patience paid off: he set the fastest "
+                "lap of the race so far, a 1:19.932, pulling 1.2 seconds clear of Leclerc in "
+                "a single tour. \"The key was not pushing too hard too early,\" Verstappen "
+                "explained. \"I could see the dry line forming. I just had to wait for it.\" "
+                "His sector-two advantage through the fast sweeps was decisive — he carried "
+                "an average of 4 km/h more through turns 6-9 than any other driver in the "
+                "first stint. Further down the field, Yuki Tsunoda's charge from 17th to 7th "
+                "was the standout performance. The Mercedes driver made 11 overtakes and 27 "
+                "defensive moves, with his race engineer describing his pace through the "
+                "middle sector as \"exceptional.\" Logan Sargeant's eighth place for Kick "
+                "Sauber was built on consistency — his lap time variance was the lowest of "
+                "any driver in the top ten."
             ),
             "reporterQuote": reporter_quotes["SARAH JENKINS"],
-            "image": "Images/Analysis/Generic/Screenshot 2026-07-01 135000.png"
+            "image": "Images/Analysis/Generic/car front wing (1).jpg"
         })
 
         articles.append({
-            "section": "Interviews", "tag": "Podium Interview",
-            "title": f"Verstappen After P8-to-P3: 'That Was the Most Fun I've Had All Season'",
+            "section": "Interviews", "tag": "Driver Interview",
+            "title": f"Tsunoda's Melbourne Masterclass: From P17 to P7 in a Single Stint",
             "source": '"CHLOE" CHLO MARTINEZ, Paddock Insider',
             "reporter": 'CHLOE "CHLO" MARTINEZ', "publication": "Paddock Insider",
             "content": (
-                "Max Verstappen crossed the line in third place at Spa, but the grin on his "
-                "face suggested he'd won the race. After starting eighth and making 15 overtakes, "
-                "the four-time world champion had every reason to be satisfied. \"That was proper "
-                "racing,\" Verstappen said, pulling off his helmet. \"Honestly, that's the most "
-                "fun I've had all season. The car was hooked up, I could attack every corner, "
-                "and we made some really bold moves work.\" His charge included a spectacular "
-                "three-wide pass at Les Combes on lap 9, where he swept past both Logan Sargeant "
-                "and Frederik Vesti in a single braking zone. The move drew gasps from the "
-                "grandstands and a roar from the Red Bull pit wall. \"People forget that Max "
-                "built his reputation on drives like this,\" Christian Horner said. \"When the "
-                "car isn't perfect, he finds a way. Today was a reminder that he's still one "
-                "of the best in the business.\" Verstappen's recovery was helped by a well-timed "
-                "safety car period on lap 32 that allowed him to pit for fresh softs without "
-                "losing track position. But the overtakes were all his own work. \"I don't think "
-                "about the championship when I'm driving like that,\" Verstappen added. \"I just "
-                "see a gap, I go for it. Sometimes it works, sometimes it doesn't. Today it "
-                "worked.\" On his teammate Oliver Bearman, who finished eighth: \"Ollie had a tough "
-                "day. The pace was there but the timing didn't work out. He'll learn from it.\""
+                "Yuki Tsunoda had arguably the worst starting position of any driver in the "
+                "top ten — 17th on the grid after a disastrous Q1 that saw him eliminated in "
+                "18th. But by the time the chequered flag fell at Albert Park, the Mercedes "
+                "driver had carved through the field to seventh place, delivering a performance "
+                "that even his harshest critics had to applaud. \"I was so angry after "
+                "qualifying,\" Tsunoda admitted. \"I sat in my driver room for an hour just "
+                "thinking about what went wrong. But I knew the race pace was there. I just "
+                "had to prove it.\" Prove it he did. Tsunoda gained six positions in the "
+                "first three laps alone, using the damp conditions to exploit the Mercedes' "
+                "superior traction out of the slow corners. By lap 15, he was already in "
+                "the top ten. \"The car was amazing in the wet patches,\" he said. \"I could "
+                "feel exactly where the grip was, and I just kept attacking.\" His battle "
+                "with George Russell on lap 24 was the highlight — a clean, wheel-to-wheel "
+                "fight through turns 3 and 4 that had the Mercedes pit wall holding its breath. "
+                "\"Yuki drove like a man possessed today,\" Toto Wolff said. \"That was the "
+                "kind of drive that wins you championships. Not today, but one day.\" Tsunoda's "
+                "result moves him to 154 points, solidifying his hold on sixth in the standings."
             ),
-            "reporterQuote": reporter_quotes["JAX VANDERBILT"],
-            "image": "Images/Interviews/Generic/Screenshot 2026-07-01 133541.png"
+            "reporterQuote": reporter_quotes["CHLOE \"CHLO\" MARTINEZ"],
+            "image": "Images/Interviews/Generic/interview (1).png"
         })
 
         articles.append({
             "section": "Behind The Scenes", "tag": "Garage Report",
-            "title": f"Inside Ferrari's Emotional First Win of 2031",
-            "source": "MIMI TAKAHASHI, Paddock Insider",
-            "reporter": "MIMI TAKAHASHI", "publication": "Paddock Insider",
+            "title": f"Sargeant's Redemption: Inside Kick Sauber's First Points of 2031",
+            "source": "ENZO MARCHETTI, Paddock Insider",
+            "reporter": "ENZO MARCHETTI", "publication": "Paddock Insider",
             "content": (
-                "The Ferrari garage erupted when Oscar Piastri took the chequered flag at Spa. "
-                "Not with the polished restraint of a team that expects to win — but with raw, "
-                "unfiltered emotion. Mechanics hugged engineers. The strategist who called the "
-                "winning sequence was mobbed by his crew. And in the corner, Fred Vasseur "
-                "watched it all with a quiet smile. \"This one means a lot,\" Vasseur said, "
-                "composing himself. \"We have been close so many times this year. Second place, "
-                "third place, 'best of the rest' — that is not what Ferrari exists for.\" The "
-                "team's last victory had been in the closing stages of 2030, and the intervening "
-                "months had tested their resolve. Piastri's win at Spa was the culmination of "
-                "a development push that began in April, when Ferrari identified that their "
-                "energy recovery system was leaving time on the table. A new harvesting strategy, "
-                "implemented three races ago, had finally unlocked the car's potential. \"Oscar "
-                "drove the perfect race,\" race engineer Riccardo Adami said. \"Every decision "
-                "he made on the energy deployment was exactly what the simulations predicted. "
-                "It was like watching a professor give a lecture.\" For Charles Leclerc, who "
-                "finished sixth after starting ninth, the mood was more measured. \"The pace "
-                "is there,\" he said. \"We just need to qualify better. From P9, you're always "
-                "on the back foot.\" But for one Sunday at least, the Scuderia's famous red "
-                "was back where it belongs — at the front."
+                "When Logan Sargeant crossed the line in eighth place at Albert Park, the "
+                "Kick Sauber garage erupted with a noise that had not been heard all season. "
+                "The Swiss team's first points of 2031 had been a long time coming — 15 races "
+                "of near-misses, mechanical failures, and agonisingly close finishes that had "
+                "left the team rooted to the bottom of the constructors' championship. \"I "
+                "can't describe what this means,\" Sargeant said, his voice cracking with "
+                "emotion. \"The team has worked so hard. We've had so many races where we "
+                "deserved points and didn't get them. Today, everything came together.\" The "
+                "American driver's race was a study in patience and tyre management. Starting "
+                "14th, he avoided the chaos of the opening laps and settled into a rhythm "
+                "that his race engineer described as \"the most consistent stint of his "
+                "career.\" His lap times in the middle of the race — a string of 1:19.0s — "
+                "were as fast as the leaders, and his pass on Esteban Ocon for ninth on "
+                "lap 36 was executed with the confidence of a driver who knew his car was "
+                "faster. \"We've been telling Logan that the points would come if he kept "
+                "delivering performances like this,\" team principal Alessandro Alunni Bravi "
+                "said. \"Today was proof that patience and hard work are rewarded in this "
+                "sport.\" The result moves Sauber level with Haas on 12 points in the "
+                "constructors' championship — a battle that could define the team's season."
             ),
             "reporterQuote": reporter_quotes["ENZO MARCHETTI"],
-            "image": "Images/Behind The Scenes/Generic/Screenshot 2026-07-01 133541.png"
+            "image": "Images/Behind The Scenes/Generic/garage (1).png"
         })
 
         articles.append({
             "section": "Standings Watch", "tag": "Championship Check",
-            "title": f"Piastri's Win Changes Everything — or Nothing",
+            "title": f"Verstappen Cuts the Gap: Championship Fight Intensifies After Melbourne",
             "source": "PIERRE DUBOIS, Le Sport Automobile",
             "reporter": "PIERRE DUBOIS", "publication": "Le Sport Automobile",
             "content": (
-                "The narrative of the 2031 championship has been a one-man show for most of "
-                "the season. Kimi Antonelli has led the standings since race one, and the "
-                "question has always been: who can stop him? After Spa, the answer might be "
-                "his former Audi teammate. Oscar Piastri's victory — his first of the season — "
-                "cuts Antonelli's championship lead from 53 points to 56... wait, a 56-point "
-                "lead is larger. Antonelli actually extended his lead because Verstappen (P3) "
-                "outscored Bearman (P8), and Piastri's gain over Antonelli was only 7 points. "
-                "The maths is simple: Antonelli leaves Belgium with 313 points, Verstappen "
-                "with 257, Bearman with 220, and Piastri with 187. The champion leads by 56. "
-                "What Spa proved, however, is that Ferrari now has the pace to win on merit. "
-                "Piastri's pass on Antonelli was not a fluke or a gift — it was earned. If "
-                "Ferrari can replicate this form at upcoming circuits like Monza and Suzuka, "
-                "the constructors' battle becomes very interesting: Red Bull lead with 477, "
-                "Ferrari are second with 338, and Audi third with 318. The midfield, meanwhile, "
-                "continues to deliver compelling stories. Lance Stroll's fourth place for VCARB "
-                "is the Canadian's best result of the season and moves the team to 93 points "
-                "in fifth. Franco Colapinto's tenth point for Alpine keeps them in touch with "
-                "Haas. With ten races remaining, the championship has suddenly become a lot "
-                "more interesting."
+                "The numbers after the Australian Grand Prix tell a fascinating story. Kimi "
+                "Antonelli still leads the championship with 321 points, but Max Verstappen's "
+                "dominant win at Albert Park has cut the gap from 56 points to 39 — the "
+                "smallest it has been since round five. Verstappen's fourth win of the season "
+                "is a reminder that the four-time world champion is not going quietly. \"We're "
+                "building momentum,\" he said after the race. \"The car is getting better, and "
+                "I'm driving as well as I ever have.\" The constructors' championship is even "
+                "tighter at the top: Red Bull now lead with 512 points, Ferrari are second "
+                "with 371, and Audi third with 326. Red Bull's 1-5 finish (Verstappen P1, "
+                "Bearman P5) delivered 35 points — a crucial haul that extends their lead "
+                "over Ferrari to 141 points. For Antonelli, P6 was his worst finish since "
+                "round two, but the Italian's 17 overtakes showed his determination to "
+                "salvage damage. \"Not every weekend can be perfect,\" he said philosophically. "
+                "\"We didn't have the pace today, but we limited the damage. Next week is "
+                "another chance.\" The midfield continues to produce compelling narratives. "
+                "Theo Pourchaire's fourth place for McLaren moves the Woking team to seventh "
+                "in the constructors', while Logan Sargeant's eighth for Kick Sauber opens "
+                "up a new front in the battle at the back."
             ),
             "reporterQuote": reporter_quotes["PIERRE DUBOIS"],
-            "image": "Images/Standings Watch/Generic/Screenshot 2026-07-01 133248.png"
+            "image": "Images/Standings Watch/Generic/Screenshot 2026-07-01 133309.png"
         })
 
     elif is_qualifying:
         # ──────── QUALIFYING ARTICLES ────────
         articles.append({
             "section": "Latest", "tag": "Qualifying Report",
-            "title": f"Antonelli Dominates Spa Qualifying — Fifth Pole of 2031 for Audi Star",
+            "title": f"Verstappen Strikes First in Melbourne: Red Bull Ace Takes Pole at Albert Park",
             "source": "DIETER VANCE, Apex International",
             "reporter": "DIETER VANCE", "publication": "Apex International",
             "content": (
-                "Kimi Antonelli delivered a masterclass in Spa-Francorchamps qualifying, "
-                "clinching his fifth pole of the 2031 season — and continuing a remarkable run "
-                "that has seen him convert eight of his last ten pole positions into race wins. "
-                "His Q3 lap of 1:43.690 was a stunning benchmark that outpaced Oscar Piastri's "
-                "Ferrari by a tenth of a second and George Russell's Williams by a quarter-second. "
-                "The lap, described by team engineers as \"near-perfect,\" came on a drying track "
-                "after morning drizzle had kept teams guessing on setup. Antonelli's Q3 time was 0.4 "
-                "seconds faster than his own Q1 effort, underlining the 24-year-old's ability to find "
-                "time when it matters most. \"The car was hooked up from the moment we hit the track,\" "
-                "Antonelli said post-session. \"Spa is one of those circuits where you have to trust "
-                "the car completely — and I do.\" His nearest challenger, Oscar Piastri, admitted "
-                "Antonelli was unreachable. \"He was on another planet today,\" Piastri told reporters. "
-                "Ferrari have shown promising long-run pace all weekend, but the gap over a single lap "
-                "remains stubbornly wide. George Russell continued his remarkable resurgence with "
-                "Williams Racing, slotting into third ahead of Yuki Tsunoda's Mercedes. Logan Sargeant "
-                "delivered a season-best P5 for Kick Sauber, while Lance Stroll put the VCARB sixth."
+                "Max Verstappen delivered a statement lap at Albert Park on Saturday, claiming "
+                "pole position for the Australian Grand Prix with a stunning 1:22.849 — his "
+                "fourth pole of the 2031 season and a warning to the paddock that the four-time "
+                "champion is far from finished. The Red Bull driver beat Charles Leclerc's Ferrari "
+                "by 0.149 seconds, with teammate Oliver Bearman completing an all-Red Bull front-row "
+                "lockout in third. \"The car came alive in Q3,\" Verstappen said after the session. "
+                "\"We've been chasing setup all weekend, but when it counted, we found the sweet "
+                "spot. This track rewards commitment, and I had full confidence in the car.\" "
+                "Verstappen's lap was built on a dominant middle sector, where he carried "
+                "incredible speed through the fast sweeps of turns 6 through 9. The Dutchman "
+                "gained three tenths on Leclerc in that section alone — a margin that proved "
+                "decisive. For Red Bull, it was a return to form after a mixed run of races "
+                "where Audi and Ferrari had taken turns at the front. \"We needed this,\" "
+                "Christian Horner admitted. \"Max has been driving brilliantly all year, but "
+                "the results haven't always reflected it. This pole is justice.\" Leclerc, "
+                "who recovered from a disastrous Q1 that saw him 14th after a braking issue, "
+                "called his front-row start \"a miracle\" and vowed to fight for the win on "
+                "Sunday. George Russell was an excellent fourth for Williams, while championship "
+                "leader Kimi Antonelli could only manage fifth — his worst qualifying result of "
+                "the season."
             ),
             "reporterQuote": reporter_quotes["DIETER VANCE"],
-            "image": "Images/Latest/RedBull/Screenshot 2026-07-01 133615.png"
+            "image": "Images/Latest/Generic/On track (1).png"
         })
 
         articles.append({
             "section": "Analysis", "tag": "Qualifying Deep Dive",
-            "title": f"Spa Sector Analysis: Where Antonelli Won the Pole",
+            "title": f"Albert Park Sector Analysis: How Verstappen Carved Out Pole",
             "source": "SARAH JENKINS, Pit Wall Analytics",
             "reporter": "SARAH JENKINS", "publication": "Pit Wall Analytics",
-            "content": "A detailed look at the timing screens reveals Antonelli's pole was won in the middle sector, where his S2 time of 43.2s was three tenths faster than any other driver.",
+            "content": (
+                "The timing screens from Albert Park qualifying tell a clear story: Max "
+                "Verstappen won this pole in the middle sector, and he won it with pure "
+                "car control. While Charles Leclerc was faster in sector one by 0.05 seconds "
+                "and sector three by 0.02 seconds, Verstappen's advantage in sector two — "
+                "the high-speed sweeps through turns 6 to 9 — was a staggering 0.22 seconds. "
+                "Telemetry data shows Verstappen carried 6 km/h more through the flat-out "
+                "kink at turn 7, a corner where the Red Bull has struggled at previous rounds. "
+                "The team made a setup change overnight, softening the rear anti-roll bar by "
+                "two clicks, which allowed Verstappen to rotate the car more aggressively "
+                "without losing rear traction. \"The balance was perfect,\" Verstappen explained. "
+                "\"I could feel exactly where the limit was, and I could push right up to it "
+                "every lap.\" Leclerc's recovery from Q1 (where he was 14th after locking up "
+                "at turn 3) was remarkable in its own right. He improved by over a full second "
+                "between Q1 and Q3, showing the Ferrari's race pace potential. But on a single "
+                "lap, Verstappen was untouchable. The data also reveals a fascinating story "
+                "further down the grid: George Russell's fourth place was built on sector-three "
+                "dominance, where his Williams was quicker than any car on the grid. Kimi "
+                "Antonelli, who starts fifth, was held back by understeer in the middle sector "
+                "and could not extract the Audi's peak performance through the high-speed "
+                "corners that define Albert Park."
+            ),
             "reporterQuote": reporter_quotes["SARAH JENKINS"],
-            "image": "Images/Analysis/Generic/Screenshot 2026-07-01 134810.png"
+            "image": "Images/Analysis/Generic/car front wing (1).jpg"
+        })
+
+        articles.append({
+            "section": "Interviews", "tag": "Pole Reaction",
+            "title": f"Leclerc's Q1 Nightmare to Front Row: 'I Thought We Were Out'",
+            "source": "MIMI TAKAHASHI, Paddock Insider",
+            "reporter": "MIMI TAKAHASHI", "publication": "Paddock Insider",
+            "content": (
+                "Charles Leclerc sat in the Ferrari garage after Q1 with his head in his "
+                "hands. His first flying lap had been ruined by a lock-up at turn 3, and "
+                "his second was compromised by traffic. With one minute remaining, he was "
+                "14th — staring elimination in the face. \"I honestly thought we were out,\" "
+                "Leclerc admitted after qualifying. \"I made a mistake, and in qualifying at "
+                "Albert Park, if you make one mistake, the track bites you. I sat in the "
+                "garage thinking about what I'd tell the team.\" But Leclerc's final lap "
+                "of Q1 was a masterpiece. He found a gap in traffic, put together a near-perfect "
+                "sector one, and dragged the Ferrari into Q2 by three hundredths of a second. "
+                "From there, the comeback was relentless. In Q2, he was second. In Q3, he "
+                "split the Red Bulls with a 1:22.998 — good enough for the front row. \"I "
+                "don't know how I did it,\" he said with a grin. \"The car was there all "
+                "along, I think. I just needed to get out of my own way.\" His teammate "
+                "Oscar Piastri will start sixth, while the Ferrari pit wall admitted they "
+                "were \"relieved\" to have Leclerc on the front row given the Q1 scare. "
+                "\"That was the drive of a champion,\" Fred Vasseur said. \"Not because he "
+                "set the fastest time — but because he refused to accept defeat.\""
+            ),
+            "reporterQuote": reporter_quotes["MIMI TAKAHASHI"],
+            "image": "Images/Interviews/Ferrari/PiastriInterview (1).png"
+        })
+
+        articles.append({
+            "section": "Behind The Scenes", "tag": "Garage Report",
+            "title": f"Inside Red Bull's Overnight Setup Change That Unlocked Pole",
+            "source": "JAX VANDERBILT, Paddock Insider",
+            "reporter": "JAX VANDERBILT", "publication": "Paddock Insider",
+            "content": (
+                "Friday practice at Albert Park had been a struggle for Red Bull. Max Verstappen "
+                "was fourth in FP1 and sixth in FP2, complaining of rear instability through "
+                "the high-speed sector two. The car that had dominated Spa two weeks ago seemed "
+                "to have lost its way. \"We went back to the factory data on Thursday night,\" "
+                "Red Bull chief engineer Paul Monaghan revealed. \"We compared the telemetry "
+                "from Albert Park 2030 with what we were seeing on Friday. There was a clear "
+                "discrepancy in the rear suspension behaviour.\" The solution came at 11:47 PM "
+                "local time, when Monaghan and his team decided to soften the rear anti-roll "
+                "bar by two clicks and adjust the rear wing angle by half a degree. It was a "
+                "small change — but it transformed the car. The moment Verstappen drove out of "
+                "the garage for Q1 on Saturday, the data dashboards in the Red Bull garage lit "
+                "up. His sector-two times were immediately two tenths faster than anything he'd "
+                "done on Friday. \"You could see it in his driving,\" Monaghan said. \"He was "
+                "attacking the corners again. That's the Max we know.\" The overnight fix is "
+                "the latest example of Red Bull's ability to turn a weekend around. With "
+                "Verstappen on pole and Bearman third, the constructors' leaders are perfectly "
+                "positioned to extend their advantage on Sunday."
+            ),
+            "reporterQuote": reporter_quotes["JAX VANDERBILT"],
+            "image": "Images/Behind The Scenes/RedBull/Factory (1).png"
         })
 
         articles.append({
             "section": "Standings Watch", "tag": "Championship Check",
-            "title": f"Antonelli's Title March Continues — But Spa Could Be a Trap",
+            "title": f"Verstappen's Pole Statement: Title Fight Far From Over",
             "source": "PIERRE DUBOIS, Le Sport Automobile",
             "reporter": "PIERRE DUBOIS", "publication": "Le Sport Automobile",
-            "content": "Antonelli leads by 53 points with ten races remaining. His fifth pole is another statement — but Spa has humbled champions before.",
+            "content": (
+                "Kimi Antonelli starts fifth for the Australian Grand Prix — his worst "
+                "qualifying position of the 2031 season — and while a 56-point championship "
+                "lead means he can afford the occasional off-day, the narrative around this "
+                "title fight is shifting. Max Verstappen's pole at Albert Park is his fourth "
+                "of the season and a clear signal that the four-time world champion is not "
+                "content to settle for second-best. With three wins to Antonelli's seven, "
+                "Verstappen needs a run of victories to close the gap — and Albert Park, "
+                "a circuit where he has won three times in his career, is the perfect place "
+                "to start. \"The championship isn't over,\" Verstappen said firmly. \"There "
+                "are still plenty of races left, and if we can keep performing like this, "
+                "we can make things very interesting.\" The constructors' battle also sees "
+                "Red Bull in a commanding position: starting first and third, they have the "
+                "chance to extend their 139-point lead over Ferrari. For Antonelli, the "
+                "weekend is not a disaster — the Audi has shown strong race pace on Friday's "
+                "long runs — but it is a reminder that even dominant champions have off-weekends. "
+                "How he responds on Sunday will define the next phase of this championship."
+            ),
             "reporterQuote": reporter_quotes["PIERRE DUBOIS"],
-            "image": "Images/Standings Watch/Generic/Screenshot 2026-07-01 134810.png"
+            "image": "Images/Standings Watch/Generic/Screenshot 2026-07-01 133309.png"
         })
 
     return articles

@@ -757,5 +757,115 @@
     "content": "The narrative of the 2031 championship has been a one-man show for most of the season. Kimi Antonelli has led the standings since race one, and the question has always been: who can stop him? After Spa, the answer might be his former Audi teammate. Oscar Piastri's victory — his first of the season — cuts Antonelli's championship lead from 53 points to 56... wait, a 56-point lead is larger. Antonelli actually extended his lead because Verstappen (P3) outscored Bearman (P8), and Piastri's gain over Antonelli was only 7 points. The maths is simple: Antonelli leaves Belgium with 313 points, Verstappen with 257, Bearman with 220, and Piastri with 187. The champion leads by 56. What Spa proved, however, is that Ferrari now has the pace to win on merit. Piastri's pass on Antonelli was not a fluke or a gift — it was earned. If Ferrari can replicate this form at upcoming circuits like Monza and Suzuka, the constructors' battle becomes very interesting: Red Bull lead with 477, Ferrari are second with 338, and Audi third with 318. The midfield, meanwhile, continues to deliver compelling stories. Lance Stroll's fourth place for VCARB is the Canadian's best result of the season and moves the team to 93 points in fifth. Franco Colapinto's tenth point for Alpine keeps them in touch with Haas. With ten races remaining, the championship has suddenly become a lot more interesting.",
     "reporterQuote": "The paddock forgets that Esteban Ocon is a proven race winner.",
     "image": "Images/Standings Watch/Generic/Screenshot 2026-07-01 133248.png"
+  },
+  {
+    "section": "Latest",
+    "tag": "Qualifying Report",
+    "title": "Verstappen Strikes First in Melbourne: Red Bull Ace Takes Pole at Albert Park",
+    "source": "DIETER VANCE, Apex International",
+    "reporter": "DIETER VANCE",
+    "publication": "Apex International",
+    "content": "Max Verstappen delivered a statement lap at Albert Park on Saturday, claiming pole position for the Australian Grand Prix with a stunning 1:22.849 — his fourth pole of the 2031 season and a warning to the paddock that the four-time champion is far from finished. The Red Bull driver beat Charles Leclerc's Ferrari by 0.149 seconds, with teammate Oliver Bearman completing an all-Red Bull front-row lockout in third. \"The car came alive in Q3,\" Verstappen said after the session. \"We've been chasing setup all weekend, but when it counted, we found the sweet spot. This track rewards commitment, and I had full confidence in the car.\" Verstappen's lap was built on a dominant middle sector, where he carried incredible speed through the fast sweeps of turns 6 through 9. The Dutchman gained three tenths on Leclerc in that section alone — a margin that proved decisive. For Red Bull, it was a return to form after a mixed run of races where Audi and Ferrari had taken turns at the front. \"We needed this,\" Christian Horner admitted. \"Max has been driving brilliantly all year, but the results haven't always reflected it. This pole is justice.\" Leclerc, who recovered from a disastrous Q1 that saw him 14th after a braking issue, called his front-row start \"a miracle\" and vowed to fight for the win on Sunday. George Russell was an excellent fourth for Williams, while championship leader Kimi Antonelli could only manage fifth — his worst qualifying result of the season.",
+    "reporterQuote": "Antonelli is a phenomenal talent, yes, but let's not pretend he didn't inherit a spaceship.",
+    "image": "Images/Latest/Generic/On track (1).png"
+  },
+  {
+    "section": "Analysis",
+    "tag": "Qualifying Deep Dive",
+    "title": "Albert Park Sector Analysis: How Verstappen Carved Out Pole",
+    "source": "SARAH JENKINS, Pit Wall Analytics",
+    "reporter": "SARAH JENKINS",
+    "publication": "Pit Wall Analytics",
+    "content": "The timing screens from Albert Park qualifying tell a clear story: Max Verstappen won this pole in the middle sector, and he won it with pure car control. While Charles Leclerc was faster in sector one by 0.05 seconds and sector three by 0.02 seconds, Verstappen's advantage in sector two — the high-speed sweeps through turns 6 to 9 — was a staggering 0.22 seconds. Telemetry data shows Verstappen carried 6 km/h more through the flat-out kink at turn 7, a corner where the Red Bull has struggled at previous rounds. The team made a setup change overnight, softening the rear anti-roll bar by two clicks, which allowed Verstappen to rotate the car more aggressively without losing rear traction. \"The balance was perfect,\" Verstappen explained. \"I could feel exactly where the limit was, and I could push right up to it every lap.\" Leclerc's recovery from Q1 (where he was 14th after locking up at turn 3) was remarkable in its own right. He improved by over a full second between Q1 and Q3, showing the Ferrari's race pace potential. But on a single lap, Verstappen was untouchable. The data also reveals a fascinating story further down the grid: George Russell's fourth place was built on sector-three dominance, where his Williams was quicker than any car on the grid. Kimi Antonelli, who starts fifth, was held back by understeer in the middle sector and could not extract the Audi's peak performance through the high-speed corners that define Albert Park.",
+    "reporterQuote": "F1 is an engineering championship decided by drivers, not the other way around.",
+    "image": "Images/Analysis/Generic/car front wing (1).jpg"
+  },
+  {
+    "section": "Interviews",
+    "tag": "Pole Reaction",
+    "title": "Leclerc's Q1 Nightmare to Front Row: 'I Thought We Were Out'",
+    "source": "MIMI TAKAHASHI, Paddock Insider",
+    "reporter": "MIMI TAKAHASHI",
+    "publication": "Paddock Insider",
+    "content": "Charles Leclerc sat in the Ferrari garage after Q1 with his head in his hands. His first flying lap had been ruined by a lock-up at turn 3, and his second was compromised by traffic. With one minute remaining, he was 14th — staring elimination in the face. \"I honestly thought we were out,\" Leclerc admitted after qualifying. \"I made a mistake, and in qualifying at Albert Park, if you make one mistake, the track bites you. I sat in the garage thinking about what I'd tell the team.\" But Leclerc's final lap of Q1 was a masterpiece. He found a gap in traffic, put together a near-perfect sector one, and dragged the Ferrari into Q2 by three hundredths of a second. From there, the comeback was relentless. In Q2, he was second. In Q3, he split the Red Bulls with a 1:22.998 — good enough for the front row. \"I don't know how I did it,\" he said with a grin. \"The car was there all along, I think. I just needed to get out of my own way.\" His teammate Oscar Piastri will start sixth, while the Ferrari pit wall admitted they were \"relieved\" to have Leclerc on the front row given the Q1 scare. \"That was the drive of a champion,\" Fred Vasseur said. \"Not because he set the fastest time — but because he refused to accept defeat.\"",
+    "reporterQuote": "Oscar! Kimi! I brought you both a cake to celebrate your 49 shared 1-2 finishes.",
+    "image": "Images/Interviews/Ferrari/PiastriInterview (1).png"
+  },
+  {
+    "section": "Behind The Scenes",
+    "tag": "Garage Report",
+    "title": "Inside Red Bull's Overnight Setup Change That Unlocked Pole",
+    "source": "JAX VANDERBILT, Paddock Insider",
+    "reporter": "JAX VANDERBILT",
+    "publication": "Paddock Insider",
+    "content": "Friday practice at Albert Park had been a struggle for Red Bull. Max Verstappen was fourth in FP1 and sixth in FP2, complaining of rear instability through the high-speed sector two. The car that had dominated Spa two weeks ago seemed to have lost its way. \"We went back to the factory data on Thursday night,\" Red Bull chief engineer Paul Monaghan revealed. \"We compared the telemetry from Albert Park 2030 with what we were seeing on Friday. There was a clear discrepancy in the rear suspension behaviour.\" The solution came at 11:47 PM local time, when Monaghan and his team decided to soften the rear anti-roll bar by two clicks and adjust the rear wing angle by half a degree. It was a small change — but it transformed the car. The moment Verstappen drove out of the garage for Q1 on Saturday, the data dashboards in the Red Bull garage lit up. His sector-two times were immediately two tenths faster than anything he'd done on Friday. \"You could see it in his driving,\" Monaghan said. \"He was attacking the corners again. That's the Max we know.\" The overnight fix is the latest example of Red Bull's ability to turn a weekend around. With Verstappen on pole and Bearman third, the constructors' leaders are perfectly positioned to extend their advantage on Sunday.",
+    "reporterQuote": "Max, mate, four world championships, 85 wins, incredible...",
+    "image": "Images/Behind The Scenes/RedBull/Factory (1).png"
+  },
+  {
+    "section": "Standings Watch",
+    "tag": "Championship Check",
+    "title": "Verstappen's Pole Statement: Title Fight Far From Over",
+    "source": "PIERRE DUBOIS, Le Sport Automobile",
+    "reporter": "PIERRE DUBOIS",
+    "publication": "Le Sport Automobile",
+    "content": "Kimi Antonelli starts fifth for the Australian Grand Prix — his worst qualifying position of the 2031 season — and while a 56-point championship lead means he can afford the occasional off-day, the narrative around this title fight is shifting. Max Verstappen's pole at Albert Park is his fourth of the season and a clear signal that the four-time world champion is not content to settle for second-best. With three wins to Antonelli's seven, Verstappen needs a run of victories to close the gap — and Albert Park, a circuit where he has won three times in his career, is the perfect place to start. \"The championship isn't over,\" Verstappen said firmly. \"There are still plenty of races left, and if we can keep performing like this, we can make things very interesting.\" The constructors' battle also sees Red Bull in a commanding position: starting first and third, they have the chance to extend their 139-point lead over Ferrari. For Antonelli, the weekend is not a disaster — the Audi has shown strong race pace on Friday's long runs — but it is a reminder that even dominant champions have off-weekends. How he responds on Sunday will define the next phase of this championship.",
+    "reporterQuote": "The paddock forgets that Esteban Ocon is a proven race winner.",
+    "image": "Images/Standings Watch/Generic/Screenshot 2026-07-01 133309.png"
+  },
+  {
+    "section": "Latest",
+    "tag": "Race Report",
+    "title": "Verstappen Conquers Albert Park: Dominant Win Closes Championship Gap",
+    "source": "DIETER VANCE, Apex International",
+    "reporter": "DIETER VANCE",
+    "publication": "Apex International",
+    "content": "Max Verstappen delivered a masterclass in wet-weather management at Albert Park, converting pole position into a commanding victory that cuts Kimi Antonelli's championship lead to 39 points. The Red Bull driver controlled the race from the front, navigating treacherous damp conditions in the opening laps before pulling away from Charles Leclerc's Ferrari to win by 4.2 seconds. \"This is exactly what we needed,\" Verstappen said, spraying champagne on the podium. \"The start was tricky — there was a lot of standing water on the racing line — but once the track dried, the car was incredible.\" Verstappen's fourth win of the season was built on a flawless start that kept him ahead of Leclerc through the first corner, followed by a series of fastest laps that stretched his lead to over three seconds by lap 10. Leclerc finished second after a gritty drive that included 10 overtakes and 15 defensive moves, while Oscar Piastri completed the podium with a charge from sixth on the grid — passing Oliver Bearman with a bold move through turns 9 and 10 on lap 28. \"The car had great race pace,\" Piastri said. \"We probably had the speed to challenge for the win, but track position is everything at Albert Park.\" Theo Pourchaire scored a brilliant fourth for McLaren — his best result of the season — while Oliver Bearman struggled to fifth after starting third. Antonelli had a quiet afternoon, rising from fifth to sixth with 17 overtakes but unable to challenge the cars ahead, while Logan Sargeant scored Kick Sauber's first points of the season with a superb eighth place.",
+    "reporterQuote": "Antonelli is a phenomenal talent, yes, but let's not pretend he didn't inherit a spaceship.",
+    "image": "Images/Latest/Generic/On track (1).png"
+  },
+  {
+    "section": "Analysis",
+    "tag": "Race Analysis",
+    "title": "Albert Park Decoded: How Verstappen Controlled the Race from the Front",
+    "source": "SARAH JENKINS, Pit Wall Analytics",
+    "reporter": "SARAH JENKINS",
+    "publication": "Pit Wall Analytics",
+    "content": "The story of the Australian Grand Prix was written in the first three laps. Max Verstappen's start was crucial — a textbook launch that kept him ahead of Charles Leclerc into turn 1 — but it was his tyre management in the damp conditions that followed that defined the race. Telemetry data shows Verstappen was two-tenths slower than Leclerc through sectors one and two on lap 2, but he was preserving his intermediate tyres through the wet patches. By lap 7, as the racing line dried, Verstappen's patience paid off: he set the fastest lap of the race so far, a 1:19.932, pulling 1.2 seconds clear of Leclerc in a single tour. \"The key was not pushing too hard too early,\" Verstappen explained. \"I could see the dry line forming. I just had to wait for it.\" His sector-two advantage through the fast sweeps was decisive — he carried an average of 4 km/h more through turns 6-9 than any other driver in the first stint. Further down the field, Yuki Tsunoda's charge from 17th to 7th was the standout performance. The Mercedes driver made 11 overtakes and 27 defensive moves, with his race engineer describing his pace through the middle sector as \"exceptional.\" Logan Sargeant's eighth place for Kick Sauber was built on consistency — his lap time variance was the lowest of any driver in the top ten.",
+    "reporterQuote": "F1 is an engineering championship decided by drivers, not the other way around.",
+    "image": "Images/Analysis/Generic/car front wing (1).jpg"
+  },
+  {
+    "section": "Interviews",
+    "tag": "Driver Interview",
+    "title": "Tsunoda's Melbourne Masterclass: From P17 to P7 in a Single Stint",
+    "source": "\"CHLOE\" CHLO MARTINEZ, Paddock Insider",
+    "reporter": "CHLOE \"CHLO\" MARTINEZ",
+    "publication": "Paddock Insider",
+    "content": "Yuki Tsunoda had arguably the worst starting position of any driver in the top ten — 17th on the grid after a disastrous Q1 that saw him eliminated in 18th. But by the time the chequered flag fell at Albert Park, the Mercedes driver had carved through the field to seventh place, delivering a performance that even his harshest critics had to applaud. \"I was so angry after qualifying,\" Tsunoda admitted. \"I sat in my driver room for an hour just thinking about what went wrong. But I knew the race pace was there. I just had to prove it.\" Prove it he did. Tsunoda gained six positions in the first three laps alone, using the damp conditions to exploit the Mercedes' superior traction out of the slow corners. By lap 15, he was already in the top ten. \"The car was amazing in the wet patches,\" he said. \"I could feel exactly where the grip was, and I just kept attacking.\" His battle with George Russell on lap 24 was the highlight — a clean, wheel-to-wheel fight through turns 3 and 4 that had the Mercedes pit wall holding its breath. \"Yuki drove like a man possessed today,\" Toto Wolff said. \"That was the kind of drive that wins you championships. Not today, but one day.\" Tsunoda's result moves him to 154 points, solidifying his hold on sixth in the standings.",
+    "reporterQuote": "Can we talk about Kimi Antonelli? 69 wins at 24 years old!",
+    "image": "Images/Interviews/Generic/interview (1).png"
+  },
+  {
+    "section": "Behind The Scenes",
+    "tag": "Garage Report",
+    "title": "Sargeant's Redemption: Inside Kick Sauber's First Points of 2031",
+    "source": "ENZO MARCHETTI, Paddock Insider",
+    "reporter": "ENZO MARCHETTI",
+    "publication": "Paddock Insider",
+    "content": "When Logan Sargeant crossed the line in eighth place at Albert Park, the Kick Sauber garage erupted with a noise that had not been heard all season. The Swiss team's first points of 2031 had been a long time coming — 15 races of near-misses, mechanical failures, and agonisingly close finishes that had left the team rooted to the bottom of the constructors' championship. \"I can't describe what this means,\" Sargeant said, his voice cracking with emotion. \"The team has worked so hard. We've had so many races where we deserved points and didn't get them. Today, everything came together.\" The American driver's race was a study in patience and tyre management. Starting 14th, he avoided the chaos of the opening laps and settled into a rhythm that his race engineer described as \"the most consistent stint of his career.\" His lap times in the middle of the race — a string of 1:19.0s — were as fast as the leaders, and his pass on Esteban Ocon for ninth on lap 36 was executed with the confidence of a driver who knew his car was faster. \"We've been telling Logan that the points would come if he kept delivering performances like this,\" team principal Alessandro Alunni Bravi said. \"Today was proof that patience and hard work are rewarded in this sport.\" The result moves Sauber level with Haas on 12 points in the constructors' championship — a battle that could define the team's season.",
+    "reporterQuote": "Oscar Piastri did not just change teams in 2029; he accepted a holy crusade.",
+    "image": "Images/Behind The Scenes/Generic/garage (1).png"
+  },
+  {
+    "section": "Standings Watch",
+    "tag": "Championship Check",
+    "title": "Verstappen Cuts the Gap: Championship Fight Intensifies After Melbourne",
+    "source": "PIERRE DUBOIS, Le Sport Automobile",
+    "reporter": "PIERRE DUBOIS",
+    "publication": "Le Sport Automobile",
+    "content": "The numbers after the Australian Grand Prix tell a fascinating story. Kimi Antonelli still leads the championship with 321 points, but Max Verstappen's dominant win at Albert Park has cut the gap from 56 points to 39 — the smallest it has been since round five. Verstappen's fourth win of the season is a reminder that the four-time world champion is not going quietly. \"We're building momentum,\" he said after the race. \"The car is getting better, and I'm driving as well as I ever have.\" The constructors' championship is even tighter at the top: Red Bull now lead with 512 points, Ferrari are second with 371, and Audi third with 326. Red Bull's 1-5 finish (Verstappen P1, Bearman P5) delivered 35 points — a crucial haul that extends their lead over Ferrari to 141 points. For Antonelli, P6 was his worst finish since round two, but the Italian's 17 overtakes showed his determination to salvage damage. \"Not every weekend can be perfect,\" he said philosophically. \"We didn't have the pace today, but we limited the damage. Next week is another chance.\" The midfield continues to produce compelling narratives. Theo Pourchaire's fourth place for McLaren moves the Woking team to seventh in the constructors', while Logan Sargeant's eighth for Kick Sauber opens up a new front in the battle at the back.",
+    "reporterQuote": "The paddock forgets that Esteban Ocon is a proven race winner.",
+    "image": "Images/Standings Watch/Generic/Screenshot 2026-07-01 133309.png"
   }
 ]
