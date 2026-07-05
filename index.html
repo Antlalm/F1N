@@ -746,7 +746,9 @@
   }
   .history-champ-year{ font-family:'Barlow Condensed',sans-serif; font-weight:800; font-size:16px; color:var(--red); min-width:36px; flex-shrink:0; }
   .history-champ-name{ font-family:'Barlow Condensed',sans-serif; font-weight:700; font-size:14px; color:var(--text); flex:1; }
-  .history-champ-team{ font-size:11px; color:var(--text-dim); }
+  .history-champ-name small{ display:block; font-size:9px; font-weight:600; color:var(--text-dim); letter-spacing:0.5px; }
+  .history-champ-team{ font-size:12px; color:var(--text); }
+  .history-champ-team small{ display:block; font-size:9px; font-weight:600; color:var(--text-dim); letter-spacing:0.5px; }
 
   /* ── Media Feed ── */
   .media-feed{ display:flex; flex-direction:column; gap:10px; }
@@ -1269,42 +1271,32 @@
   function renderArchive(){
     let html = "";
     let total = 0;
-    sectionOrder.forEach(section => {
-      (storyStore[section] || []).forEach(story => {
-        // Find global index for click handler
-        let gIdx = -1;
-        if (PADDOCK_DATA && PADDOCK_DATA.articles) {
-          for (let i = 0; i < PADDOCK_DATA.articles.length; i++) {
-            const a = PADDOCK_DATA.articles[i];
-            if (a.title === story.title && a.section === section) {
-              gIdx = i; break;
+    for (let i = PADDOCK_DATA.articles.length - 1; i >= 0; i--) {
+      const a = PADDOCK_DATA.articles[i];
+      const title = a.title || "Untitled";
+      const section = a.section || "";
+      const tag = a.tag || "";
+      const reporter = a.reporter || a.source || "";
+      const imgPath = a.image ? a.image.replace(/ /g, '%20') : '';
+      html += `
+        <div class="archive-row" onclick="openArticle(PADDOCK_DATA.articles[${i}])">
+          <div class="archive-thumb">
+            ${imgPath
+              ? `<img src="${imgPath}" alt="" loading="lazy">`
+              : `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="M21 15l-5-5L5 21"/></svg>`
             }
-          }
-        }
-        const clickHandler = gIdx >= 0
-          ? `openArticle(PADDOCK_DATA.articles[${gIdx}])`
-          : `ghostClick(event)`;
-        const imgPath = story.image ? story.image.replace(/ /g, '%20') : '';
-        html += `
-          <div class="archive-row" onclick="${clickHandler}">
-            <div class="archive-thumb">
-              ${imgPath
-                ? `<img src="${imgPath}" alt="" loading="lazy">`
-                : `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="M21 15l-5-5L5 21"/></svg>`
-              }
+          </div>
+          <div class="archive-info">
+            <h4>${escapeHTML(title)}</h4>
+            <div class="archive-meta">
+              <span class="sec-tag">${escapeHTML(section)}</span>
+              <span>${escapeHTML(tag)}</span>
+              <span>— ${reporterAvatarHTML(reporter)}${escapeHTML(reporter)}</span>
             </div>
-            <div class="archive-info">
-              <h4>${escapeHTML(story.title || "Untitled")}</h4>
-              <div class="archive-meta">
-                <span class="sec-tag">${escapeHTML(section)}</span>
-                <span>${escapeHTML(story.tag || "")}</span>
-                <span>— ${reporterAvatarHTML(story.reporter)}${escapeHTML(story.reporter || story.source || "")}</span>
-              </div>
-            </div>
-          </div>`;
-        total++;
-      });
-    });
+          </div>
+        </div>`;
+      total++;
+    }
     archiveList.innerHTML = html;
     archiveCount.textContent = `All Stories (${total})`;
   }
@@ -1490,19 +1482,20 @@
         </div>`;
       }).join('');
 
-    champs.innerHTML = [
-      ["2024","Max Verstappen","Red Bull"],
-      ["2025","Oscar Piastri","Audi"],
-      ["2026","Oscar Piastri","Audi"],
-      ["2027","Kimi Antonelli","Audi"],
-      ["2028","Kimi Antonelli","Audi"],
-      ["2029","Kimi Antonelli","Ferrari"],
-      ["2030","Kimi Antonelli","Audi"]
-    ].map(([year, driver, team]) =>
+    const champData = [
+      ["2024","Max Verstappen","Red Bull","Red Bull"],
+      ["2025","Oscar Piastri","Audi","Audi"],
+      ["2026","Oscar Piastri","Audi","Audi"],
+      ["2027","Kimi Antonelli","Audi","Audi"],
+      ["2028","Kimi Antonelli","Audi","Audi"],
+      ["2029","Kimi Antonelli","Ferrari","Ferrari"],
+      ["2030","Kimi Antonelli","Audi","Audi"]
+    ];
+    champs.innerHTML = champData.slice().reverse().map(([year, driver, dTeam, cTeam]) =>
       `<div class="history-champ-row">
         <div class="history-champ-year">${year}</div>
-        <div class="history-champ-name">${driver}</div>
-        <div class="history-champ-team">${team}</div>
+        <div class="history-champ-name"><small>DRIVER</small> ${driver}</div>
+        <div class="history-champ-team"><small>CONSTRUCTOR</small> ${cTeam}</div>
       </div>`
     ).join('');
   }
