@@ -6,13 +6,36 @@ TEAM_KEYWORDS = {
     "red bull": "RedBull", "verstappen": "RedBull", "bearman": "RedBull", "horner": "RedBull",
     "ferrari": "Ferrari", "leclerc": "Ferrari", "piastri": "Ferrari", "vasseur": "Ferrari", "maranello": "Ferrari",
     "audi": "Audi", "antonelli": "Audi", "pin": "Audi", "almeida": "Audi",
+    "mclaren": "McLaren", "pourchaire": "McLaren", "dai": "McLaren",
+    "mercedes": "Mercedes", "tsunoda": "Mercedes", "vesti": "Mercedes",
+    "williams": "Williams", "russell": "Williams", "sainz": "Williams",
+    "aston martin": "AstonMartin", "ocon": "AstonMartin", "lindblad": "AstonMartin",
+    "kick sauber": "KickSauber", "sargeant": "KickSauber", "gasly": "KickSauber",
+    "haas": "Haas", "lawson": "Haas", "schumacher": "Haas",
+    "alpine": "Alpine", "colapinto": "Alpine", "maloney": "Alpine",
+    "vcarb": "VCARB", "stroll": "VCARB", "hadjar": "VCARB",
+    "racing bulls": "VCARB",
 }
 
 DRIVER_KEYWORDS = {
     "antonelli": "Antonelli", "pin": "Pin", "almeida": "Almeida",
     "leclerc": "Leclerc", "piastri": "Piastri", "vasseur": "Vasseur",
     "verstappen": "Verstappen", "bearman": "Bearman", "horner": "Horner",
+    "tsunoda": "Tsunoda", "vesti": "Vesti",
+    "russell": "Russell", "sainz": "Sainz",
+    "pourchaire": "Pourchaire", "dai": "Dai",
+    "ocon": "Ocon", "lindblad": "Lindblad",
+    "sargeant": "Sargeant", "gasly": "Gasly",
+    "lawson": "Lawson", "schumacher": "Schumacher",
+    "colapinto": "Colapinto", "maloney": "Maloney",
+    "stroll": "Stroll", "hadjar": "Hadjar",
 }
+
+# Track used images per session to avoid repeats
+_used_images = set()
+
+def reset_used_images():
+    _used_images.clear()
 
 SECTIONS_WITH_TEAM_SUBFOLDERS = {"Latest", "Behind The Scenes", "Interviews"}
 
@@ -84,6 +107,11 @@ def choose_image(article):
     if not images:
         return None
 
-    chosen = random.choice(images)
+    # Prefer unused images; fall back to any if all used
+    available = [f for f in images if f not in _used_images]
+    if not available:
+        available = images
+    chosen = random.choice(available)
+    _used_images.add(chosen)
     rel = os.path.relpath(target, IMAGES_DIR).replace(os.sep, "/")
     return f"Images/{rel}/{chosen}"

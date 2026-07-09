@@ -4,43 +4,43 @@
       "num": 376,
       "name": "Kimi Antonelli",
       "team": "Audi",
-      "points": 321,
+      "points": 346,
       "color": "#808080"
     },
     {
       "num": 10,
       "name": "Max Verstappen",
       "team": "Red Bull Racing",
-      "points": 282,
+      "points": 297,
       "color": "#3671C6"
     },
     {
-      "num": 142,
+      "num": 27,
       "name": "Oliver Bearman",
       "team": "Red Bull Racing",
       "points": 230,
       "color": "#3671C6"
     },
     {
-      "num": 102,
+      "num": 81,
       "name": "Oscar Piastri",
       "team": "Ferrari",
-      "points": 202,
+      "points": 214,
       "color": "#E8002D"
     },
     {
-      "num": 81,
-      "name": "Yuki Tsunoda",
-      "team": "Mercedes",
-      "points": 154,
-      "color": "#27F4D2"
-    },
-    {
-      "num": 2,
+      "num": 16,
       "name": "Charles Leclerc",
       "team": "Ferrari",
-      "points": 169,
+      "points": 187,
       "color": "#E8002D"
+    },
+    {
+      "num": 22,
+      "name": "Yuki Tsunoda",
+      "team": "Mercedes",
+      "points": 160,
+      "color": "#27F4D2"
     },
     {
       "num": 18,
@@ -50,105 +50,105 @@
       "color": "#6692FF"
     },
     {
-      "num": 107,
-      "name": "Frederik Vesti",
-      "team": "Mercedes",
-      "points": 54,
-      "color": "#27F4D2"
-    },
-    {
-      "num": 23,
+      "num": 63,
       "name": "George Russell",
       "team": "Williams Racing",
       "points": 64,
-      "color": "#64C4FF"
+      "color": "#00A3E0"
     },
     {
-      "num": 14,
-      "name": "Esteban Ocon",
-      "team": "Aston Martin",
-      "points": 36,
-      "color": "#229971"
+      "num": 12,
+      "name": "Frederik Vesti",
+      "team": "Mercedes",
+      "points": 58,
+      "color": "#27F4D2"
     },
     {
-      "num": 87,
+      "num": 7,
       "name": "Theo Pourchaire",
       "team": "McLaren",
       "points": 51,
       "color": "#FF8000"
     },
     {
-      "num": 74,
+      "num": 31,
+      "name": "Esteban Ocon",
+      "team": "Aston Martin",
+      "points": 44,
+      "color": "#006F62"
+    },
+    {
+      "num": 55,
+      "name": "Carlos Sainz",
+      "team": "Williams Racing",
+      "points": 17,
+      "color": "#00A3E0"
+    },
+    {
+      "num": 8,
+      "name": "Isack Hadjar",
+      "team": "VCARB",
+      "points": 13,
+      "color": "#6692FF"
+    },
+    {
+      "num": 47,
       "name": "Mick Schumacher",
       "team": "Haas F1",
       "points": 12,
       "color": "#B6BABD"
     },
     {
-      "num": 144,
-      "name": "Isack Hadjar",
-      "team": "VCARB",
-      "points": 12,
-      "color": "#6692FF"
-    },
-    {
-      "num": 116,
+      "num": 2,
       "name": "Logan Sargeant",
       "team": "Kick Sauber",
       "points": 12,
-      "color": "#66BB6A"
+      "color": "#52E252"
     },
     {
-      "num": 11,
-      "name": "Carlos Sainz",
-      "team": "Williams Racing",
-      "points": 7,
-      "color": "#64C4FF"
-    },
-    {
-      "num": 636,
+      "num": 28,
       "name": "Doriane Pin",
       "team": "Audi",
       "points": 5,
       "color": "#808080"
     },
     {
-      "num": 95,
+      "num": 5,
+      "name": "Pierre Gasly",
+      "team": "Kick Sauber",
+      "points": 2,
+      "color": "#52E252"
+    },
+    {
+      "num": 43,
+      "name": "Franco Colapinto",
+      "team": "Alpine",
+      "points": 2,
+      "color": "#FF87BC"
+    },
+    {
+      "num": 4,
       "name": "Liam Lawson",
       "team": "Haas F1",
       "points": 1,
       "color": "#B6BABD"
     },
     {
-      "num": 15,
-      "name": "Pierre Gasly",
-      "team": "Kick Sauber",
-      "points": 0,
-      "color": "#66BB6A"
-    },
-    {
-      "num": 242,
+      "num": 44,
       "name": "Zane Maloney",
       "team": "Alpine",
       "points": 0,
-      "color": "#0093CC"
+      "color": "#FF87BC"
     },
     {
-      "num": 248,
-      "name": "Franco Colapinto",
-      "team": "Alpine",
-      "points": 2,
-      "color": "#0093CC"
-    },
-    {
-      "num": 373,
+      "num": 14,
       "name": "Arvid Lindblad",
       "team": "Aston Martin",
       "points": 0,
-      "color": "#229971"
+      "color": "#006F62"
     },
     {
-      "num": 551,
+      "num": 11,
       "name": "Vittorio Dai",
       "team": "McLaren",
       "points": 0,
@@ -157,59 +157,70 @@
   ],
   "constructors": [
     {
+      "num": 1,
       "name": "Red Bull Racing",
-      "points": 512,
+      "points": 527,
       "color": "#3671C6"
     },
     {
-      "name": "Audi",
-      "points": 326,
-      "color": "#808080"
-    },
-    {
+      "num": 2,
       "name": "Ferrari",
-      "points": 371,
+      "points": 401,
       "color": "#E8002D"
     },
     {
+      "num": 3,
+      "name": "Audi",
+      "points": 351,
+      "color": "#808080"
+    },
+    {
+      "num": 4,
       "name": "Mercedes",
-      "points": 208,
+      "points": 218,
       "color": "#27F4D2"
     },
     {
+      "num": 5,
       "name": "VCARB",
-      "points": 93,
+      "points": 94,
       "color": "#6692FF"
     },
     {
+      "num": 6,
       "name": "Williams Racing",
-      "points": 71,
-      "color": "#64C4FF"
+      "points": 81,
+      "color": "#00A3E0"
     },
     {
-      "name": "Aston Martin",
-      "points": 36,
-      "color": "#229971"
-    },
-    {
+      "num": 7,
       "name": "McLaren",
       "points": 51,
       "color": "#FF8000"
     },
     {
+      "num": 8,
+      "name": "Aston Martin",
+      "points": 44,
+      "color": "#006F62"
+    },
+    {
+      "num": 9,
+      "name": "Kick Sauber",
+      "points": 14,
+      "color": "#52E252"
+    },
+    {
+      "num": 10,
       "name": "Haas F1",
       "points": 13,
       "color": "#B6BABD"
     },
     {
-      "name": "Kick Sauber",
-      "points": 12,
-      "color": "#66BB6A"
-    },
-    {
+      "num": 11,
       "name": "Alpine",
       "points": 2,
-      "color": "#0093CC"
+      "color": "#FF87BC"
     }
   ]
 }

@@ -3,16 +3,16 @@ DRIVERS
 
 Name: Max Verstappen
 Age: 33
-Races:345
-Wins:85
-Podiums: 174
-Poles: 82
+Races: 348
+Wins: 86
+Podiums: 177
+Poles: 83
 WDCs: 4
 Team: Toro Rosso (2015–2016), Red Bull (2016–Present)
 
 Name: Oliver Bearman
 Age: 26
-Races: 61
+Races: 64
 Wins: 4
 Podiums: 8
 Poles: 2
@@ -21,16 +21,16 @@ Teams: Visa Cash App Red Bull (2029), Red Bull (2030-present)
 
 Name: Kimi Antonelli
 Age: 24
-Races: 181
-Wins: 69
-Podiums: 128
-Poles: 29
+Races: 64
+Wins: 4
+Podiums: 8
+Poles: 2
 WDCs: 4 (2027,2028,2029,2030)
 Teams: Audi (2024-present)
 
 Name: Doriane Pin
 Age: 27
-Races: 13
+Races: 16
 Wins: 0
 Podiums: 0
 Poles: 0
@@ -39,25 +39,25 @@ Teams: Audi (2031-Present)
 
 Name: Oscar Piastri
 Age: 30
-Races: 203
-Wins: 52
-Podiums: 119
-Poles: 54
+Races: 16
+Wins: 0
+Podiums: 0
+Poles: 0
 WDCs: 2 (2025,2026)
 Teams: Mclaren (2023-2024), Audi (2025-2028), Ferrari (2029-present)
 
 Name: Charles Leclerc
 Age: 33
-Races: 285
+Races: 288
 Wins: 8
-Podiums: 62
+Podiums: 64
 Poles: 31
 WDCs: 0
 Teams: Alfa Romeo Sauber (2018), Ferrari (2019–Present)
 
 Name: Carlos Sainz
 Age: 38
-Races: 343
+Races: 346
 Wins: 7
 Podiums: 50
 Poles: 18
@@ -66,25 +66,25 @@ Teams: Toro Rosso (2015–2017), Renault (2017–2018), McLaren (2019–2020), F
 
 Name: George Russell
 Age: 33
-Races: 239
-Wins: 3
-Podiums: 24
-Poles: 3
+Races: 346
+Wins: 7
+Podiums: 50
+Poles: 18
 WDCs: 0
 Teams: Williams (2019-2021), Mercedes (2022-2023), Audi (2024), Williams (2025-2028), Williams (2030-present)
 
 Name: Yuki Tsunoda
 Age: 31
-Races: 199
+Races: 242
 Wins: 3
-Podiums: 27
+Podiums: 24
 Poles: 3
 WDCs: 0
 Teams: AlphaTauri (2021–2023), Racing Bulls (2024), Mercedes (2026-present)
 
 Name: Frederik Vesti
 Age: 29
-Races: 109
+Races: 112
 Wins: 0
 Podiums: 0
 Poles: 0
@@ -93,7 +93,7 @@ Teams: Ferrari (2027-2028), Williams (2029-2030), Mercedes (2031-present)
 
 Name: Esteban Ocon
 Age: 34
-Races: 292
+Races: 295
 Wins: 2
 Podiums: 13
 Poles: 0
@@ -102,7 +102,7 @@ Teams: Manor (2016), Force India (2017–2018), Renault (2020), Alpine (2021–2
 
 Name: Arvid Lindblad
 Age: 23
-Races: 61
+Races: 64
 Wins: 0
 Podiums: 0
 Poles: 0
@@ -111,34 +111,34 @@ Teams: Alpine (2029-2030), Aston Martin (2031-present)
 
 Name: Pierre Gasly
 Age: 35
-Races: 289
-Wins: 1
-Podiums: 7
+Races: 64
+Wins: 0
+Podiums: 0
 Poles: 0
 WDCs: 0
 Teams: Toro Rosso (2017–2018), Red Bull (2019), Toro Rosso (2019), AlphaTauri (2020–2022), Alpine (2023–2028), Stake Sauber (2029-present)
 
 Name: Logan Sargeant
 Age: 30
-Races: 181
-Wins: 0
-Podiums: 0
+Races: 292
+Wins: 1
+Podiums: 7
 Poles: 0
 WDCs: 0
 Teams: Williams (2024), Haas (2025-2028), Stake Sauber (2029-present)
 
 Name: Lance Stroll
 Age: 32
-Races: 303
-Wins: 1
-Podiums: 9
-Poles: 2
+Races: 184
+Wins: 0
+Podiums: 0
+Poles: 0
 WDCs: 0
 Teams: Williams (2017–2018), Racing Point (2019–2020, Aston Martin (2021–2024), Visa Cash App Red Bull (2025-present)
 
 Name: Isack Hadjar
 Age: 26
-Races: 85
+Races: 88
 Wins: 0
 Podiums: 0
 Poles: 0
@@ -147,16 +147,16 @@ Teams: Visa Cash App Red Bull (2028), Mclaren (2029-2030), Visa Cash App Red Bul
 
 Name: Theo Pourchaire
 Age: 27
-Races: 157
-Wins: 1
-Podiums: 17
-Poles: 6
+Races: 88
+Wins: 0
+Podiums: 0
+Poles: 0
 WDCs: 0
 Teams: Mclaren (2025-present)
 
 Name: Vittorio Dai
 Age: 26
-Races: 13
+Races: 16
 Wins: 0
 Podiums: 0
 Poles: 0
@@ -165,25 +165,25 @@ Teams: Mclaren (2031-present)
 
 Name: Liam Lawson
 Age: 29
-Races: 109
+Races: 16
 Wins: 0
-Podiums: 1
+Podiums: 0
 Poles: 0
 WDCs: 0
 Teams: Williams (2026-2029), Haas (2031-present)
 
 Name: Mick Schumacher
 Age: 32
-Races: 224
+Races: 112
 Wins: 0
-Podiums: 0
+Podiums: 1
 Poles: 0
 WDCs: 0
 Teams: Haas F1 Team (2021–2022), Mercedes (2024), Haas (2025-present)
 
 Name: Franco Colapinto
 Age: 28
-Races: 61
+Races: 64
 Wins: 0
 Podiums: 0
 Poles: 0
@@ -192,7 +192,7 @@ Teams: Alpine (2028), Alpine (2030-present)
 
 Name: Zane Maloney
 Age: 27
-Races: 37
+Races: 64
 Wins: 0
 Podiums: 0
 Poles: 0
@@ -208,7 +208,7 @@ Teams: Apline (2029), Apline (2031-present)
 Teams:
 
 Name: Mercedes
-Wins: 128
+Wins: 0
 WCCs: 8
 WDCs: 9
 Debut: 2010

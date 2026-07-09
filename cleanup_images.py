@@ -2,8 +2,9 @@
 """Reassign images — pick correct folder, randomize variant."""
 import json
 from collections import Counter
-from image_helper import choose_image
+from image_helper import choose_image, reset_used_images
 
+reset_used_images()
 path = "articles_full.json"
 articles = json.load(open(path, encoding='utf-8'))
 

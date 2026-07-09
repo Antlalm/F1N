@@ -1,8 +1,140 @@
 // PADDOCK News - Auto-generated data bundle from save35.sav + reporter profiles
 const PADDOCK_DATA = {
-  "headline": "AlbertPark Grand Prix: Race Results and Reaction",
-  "race": 15,
+  "headline": "Vegas Grand Prix: Race Results and Reaction",
+  "race": 16,
   "mediaComments": [
+  {
+    "name": "Pit Wall Pete",
+    "handle": "@strategyguru",
+    "badge": "ANALYST",
+    "color": "#9a9ea5",
+    "text": "The strategy calls at Vegas were fascinating. Yuki Tsunoda's team played it perfectly.",
+    "round": 16,
+    "id": 45,
+    "likes": 489,
+    "replies": 29,
+    "shares": 168
+  },
+  {
+    "name": "Conspiracy Carl",
+    "handle": "@tinfoil_helmet",
+    "badge": "CONSPIRACY",
+    "color": "#ffa726",
+    "text": "<span class=\"rumour\">Hot take:</span> Something doesn't add up with Yuki Tsunoda's pace at Vegas. The FIA should look at that car.",
+    "round": 16,
+    "id": 46,
+    "likes": 629,
+    "replies": 11,
+    "shares": 24
+  },
+  {
+    "name": "Racing Rumor",
+    "handle": "@paddock_whisper",
+    "badge": "RUMOUR",
+    "color": "#ffa726",
+    "text": "<span class=\"rumour\">Rumour:</span> Heard interesting paddock talk about a potential driver move after the Vegas weekend. Nothing confirmed yet.",
+    "round": 16,
+    "id": 47,
+    "likes": 846,
+    "replies": 1,
+    "shares": 117
+  },
+  {
+    "name": "Data Nerd",
+    "handle": "@telemetry_talk",
+    "badge": "DATA",
+    "color": "#9a9ea5",
+    "text": "Looking at the telemetry from Vegas — Yuki Tsunoda's consistency across stints was the difference.",
+    "round": 16,
+    "id": 48,
+    "likes": 834,
+    "replies": 22,
+    "shares": 31
+  },
+  {
+    "name": "Flag to Flag",
+    "handle": "@racerecap",
+    "badge": "FAN",
+    "color": "#3671C6",
+    "text": "What a race at Vegas! Yuki Tsunoda completely dominated. The championship is heating up.",
+    "round": 16,
+    "id": 49,
+    "likes": 708,
+    "replies": 46,
+    "shares": 164
+  },
+  {
+    "name": "Tifosi Flame",
+    "handle": "@scuderia_soul",
+    "badge": "TIFOSI",
+    "color": "#E8002D",
+    "text": "Ferrari close at Vegas! Not pole but the race pace could tell a different story.",
+    "round": 16,
+    "id": 39,
+    "likes": 933,
+    "replies": 0,
+    "shares": 106
+  },
+  {
+    "name": "Stat Station",
+    "handle": "@numbers_game",
+    "badge": "DATA",
+    "color": "#9a9ea5",
+    "text": "Stat: the top 3 at Vegas were separated by just 0.2s. The field is as tight as it's been all season.",
+    "round": 16,
+    "id": 40,
+    "likes": 29,
+    "replies": 11,
+    "shares": 123
+  },
+  {
+    "name": "Skeptic Steve",
+    "handle": "@reality_check",
+    "badge": "PURIST",
+    "color": "#9a9ea5",
+    "text": "Qualifying at Vegas was entertaining but race pace is what matters. Some cars eat tyres on Sunday.",
+    "round": 16,
+    "id": 41,
+    "likes": 512,
+    "replies": 31,
+    "shares": 152
+  },
+  {
+    "name": "Paddock Leaks",
+    "handle": "@grid_gossip",
+    "badge": "RUMOUR",
+    "color": "#ffa726",
+    "text": "<span class=\"rumour\">Rumour:</span> Word is Yuki Tsunoda's team found a setup tweak overnight. Other teams already questioning it.",
+    "round": 16,
+    "id": 42,
+    "likes": 578,
+    "replies": 23,
+    "shares": 60
+  },
+  {
+    "name": "Sector Sam",
+    "handle": "@sector_times",
+    "badge": "ANALYST",
+    "color": "#9a9ea5",
+    "text": "Yuki Tsunoda's sector work at Vegas was phenomenal. That middle sector was where pole was won.",
+    "round": 16,
+    "id": 43,
+    "likes": 56,
+    "replies": 30,
+    "shares": 12
+  },
+  {
+    "name": "Grid Guy",
+    "handle": "@qualifying_king",
+    "badge": "FAN",
+    "color": "#3671C6",
+    "text": "Wow, Yuki Tsunoda on pole at Vegas! That lap was unreal. The grid is set for a thriller.",
+    "round": 16,
+    "id": 44,
+    "likes": 342,
+    "replies": 12,
+    "shares": 92
+  },
   {
     "name": "Underdog Watch",
     "handle": "@midfield_hero",
@@ -50,138 +182,6 @@ const PADDOCK_DATA = {
     "likes": 106,
     "replies": 37,
     "shares": 133
-  },
-  {
-    "name": "Flag to Flag",
-    "handle": "@racerecap",
-    "badge": "FAN",
-    "color": "#3671C6",
-    "text": "What a race at AlbertPark! Max Verstappen completely dominated. The championship is heating up.",
-    "round": 15,
-    "id": 36,
-    "likes": 30,
-    "replies": 15,
-    "shares": 146
-  },
-  {
-    "name": "Conspiracy Carl",
-    "handle": "@tinfoil_helmet",
-    "badge": "CONSPIRACY",
-    "color": "#ffa726",
-    "text": "<span class=\"rumour\">Hot take:</span> Something doesn't add up with Max Verstappen's pace at AlbertPark. The FIA should look at that car.",
-    "round": 15,
-    "id": 37,
-    "likes": 87,
-    "replies": 1,
-    "shares": 81
-  },
-  {
-    "name": "Tifosi Heart",
-    "handle": "@rosso_cuore",
-    "badge": "TIFOSI",
-    "color": "#E8002D",
-    "text": "Ferrari showing real pace at AlbertPark. If this continues, the constructors' fight is alive. FORZA!",
-    "round": 15,
-    "id": 38,
-    "likes": 327,
-    "replies": 50,
-    "shares": 158
-  },
-  {
-    "name": "Tifosi Flame",
-    "handle": "@scuderia_soul",
-    "badge": "TIFOSI",
-    "color": "#E8002D",
-    "text": "Ferrari close at AlbertPark! Not pole but the race pace could tell a different story.",
-    "round": 15,
-    "id": 26,
-    "likes": 301,
-    "replies": 49,
-    "shares": 165
-  },
-  {
-    "name": "Grid Guy",
-    "handle": "@qualifying_king",
-    "badge": "FAN",
-    "color": "#3671C6",
-    "text": "Wow, Max Verstappen on pole at AlbertPark! That lap was unreal. The grid is set for a thriller.",
-    "round": 15,
-    "id": 27,
-    "likes": 381,
-    "replies": 14,
-    "shares": 41
-  },
-  {
-    "name": "Skeptic Steve",
-    "handle": "@reality_check",
-    "badge": "PURIST",
-    "color": "#9a9ea5",
-    "text": "Qualifying at AlbertPark was entertaining but race pace is what matters. Some cars eat tyres on Sunday.",
-    "round": 15,
-    "id": 28,
-    "likes": 894,
-    "replies": 22,
-    "shares": 83
-  },
-  {
-    "name": "Team Player",
-    "handle": "@constructor_focus",
-    "badge": "FAN",
-    "color": "#808080",
-    "text": "Solid showing from the midfield at AlbertPark. The gap to the front is closing.",
-    "round": 15,
-    "id": 29,
-    "likes": 309,
-    "replies": 11,
-    "shares": 70
-  },
-  {
-    "name": "Stat Station",
-    "handle": "@numbers_game",
-    "badge": "DATA",
-    "color": "#9a9ea5",
-    "text": "Stat: the top 3 at AlbertPark were separated by just 0.2s. The field is as tight as it's been all season.",
-    "round": 15,
-    "id": 30,
-    "likes": 500,
-    "replies": 46,
-    "shares": 162
-  },
-  {
-    "name": "Paddock Leaks",
-    "handle": "@grid_gossip",
-    "badge": "RUMOUR",
-    "color": "#ffa726",
-    "text": "<span class=\"rumour\">Rumour:</span> Word is Max Verstappen's team found a setup tweak overnight. Other teams already questioning it.",
-    "round": 15,
-    "id": 31,
-    "likes": 849,
-    "replies": 47,
-    "shares": 127
-  },
-  {
-    "name": "Racing Rumor",
-    "handle": "@paddock_whisper",
-    "badge": "RUMOUR",
-    "color": "#ffa726",
-    "text": "<span class=\"rumour\">Rumour:</span> Heard interesting paddock talk about a potential driver move after the SpaFrancorchamps weekend. Nothing confirmed yet.",
-    "round": 14,
-    "id": 21,
-    "likes": 143,
-    "replies": 11,
-    "shares": 48
-  },
-  {
-    "name": "Pit Wall Pete",
-    "handle": "@strategyguru",
-    "badge": "ANALYST",
-    "color": "#9a9ea5",
-    "text": "The strategy calls at SpaFrancorchamps were fascinating. Kimi Antonelli's team played it perfectly.",
-    "round": 14,
-    "id": 22,
-    "likes": 33,
-    "replies": 21,
-    "shares": 36
   }
 ],
   "pinnedCommentIds": [],
@@ -206,7 +206,7 @@ const PADDOCK_DATA = {
     "publication": "Apex International",
     "content": "Oliver Bearman silenced his critics in spectacular fashion at Interlagos, claiming his first victory of the 2031 season in wet conditions that separated the masters from the pretenders. The 26-year-old British driver, now in his second season at Red Bull Racing, drove a controlled race in changing conditions to hold off Kimi Antonelli in the closing stages.\n\nBearman's win is a significant boost for Red Bull's constructors' championship ambitions, pulling them within striking distance of Audi. For a driver who has often lived in Verstappen's shadow, this was a statement performance that demonstrated his growth into a genuine front-runner.\n\n'This one means a lot,' Bearman said post-race. 'The team gave me a great car, and in those conditions, you just have to trust your instincts.'\n\nThe rain that arrived thirty minutes before the start changed everything. Teams scrambled to adjust strategies, and in the chaos, Bearman found his moment. While Verstappen — starting from pole — opted for the conservative intermediate tyre choice, Bearman's side of the garage rolled the dice on full wets, a gamble that paid off when the rain intensified ten minutes into the race.\n\n'I saw Max struggling with the inters, and I trusted my guys,' Bearman explained. 'They said the rain was going to get heavier, and they were right. Sometimes you have to take risks to win in this sport, and today everything clicked.' By lap 8, Bearman had built a 12-second gap that he managed expertly, pitting at exactly the right moment when the track began to dry.\n\nThe win has broader implications for Red Bull's season. Team principal Christian Horner described it as 'the result we've been waiting for' and pointed to Bearman's growing confidence as a key factor for the second half of the championship. 'Oliver is no longer a rookie finding his feet. He's a Grand Prix winner, and that changes everything about how he approaches a race weekend.'\n\nThe victory was also significant for Bearman's personal development. There has been a quiet evolution in the British driver's approach over the past six months — a growing assertiveness that his team has been keen to nurture. 'Ollie used to defer to Max in every strategy discussion,' a Red Bull engineer revealed. 'Now he's pushing his own ideas, questioning decisions, taking ownership of his races. That's the mindset of a future team leader, not a number two driver.' Bearman's win also closed the gap to Piastri in the championship to just 19 points, setting up a compelling battle for third in the standings as the season heads into its second half.",
     "reporterQuote": "Antonelli is a phenomenal talent, yes, but let's not pretend he didn't inherit \na spaceship[cite: 1]. If you want to see a true masterclass of modern driving, look \nat Piastri dragging that Ferrari into a title fight[cite: 1], or Verstappen still \nextracting wins out of a Red Bull that hasn't been the class of the field in years[cite: 1].",
-    "image": "Images/Latest/RedBull/Car on track (3).jpg"
+    "image": "Images/Latest/RedBull/Car on track (1).webp"
   },
   {
     "section": "Latest",
@@ -217,7 +217,7 @@ const PADDOCK_DATA = {
     "publication": "F1 Grid Unlocked (Digital & Social Media)",
     "content": "When Oscar Piastri left Audi for Ferrari in 2029, many questioned the decision. Four years on, with Piastri sitting fourth in the championship with 140 points, the Australian's move looks shrewd rather than reckless.\n\nFerrari team principal Frederic Vasseur has built the team around Piastri, and the results are showing. While the Scuderia may not have the raw pace of Audi or Red Bull over a single lap, their race-day execution has been exceptional. Piastri's consistency — scoring points in every round this season — has kept him within touching distance of the title fight.\n\nThe real test will come in the second half of the season. If Ferrari can deliver upgrades that close the gap to Audi's benchmarker, Piastri could be a dark horse for the championship.\n\nPiastri's move to Maranello was one of the most talked-about driver transfers of the decade. When he walked away from a dominant Audi outfit in 2028, the paddock was divided: some called it a brave quest for legacy, others questioned his sanity. Today, with 140 points and a podium in every race he's finished, the Australian is making his case.\n\n'I didn't come to Ferrari to be comfortable,' Piastri said in a recent interview. 'I came here to build something. Audi was winning, but I was one of two drivers in a machine that was designed to win. At Ferrari, I'm part of a project — a team that's hungry, that's investing, and that believes in me as its leader.' The statistics support his claim: Piastri has outqualified Leclerc 7-4 this season and has a higher average finishing position.\n\nFerrari's trajectory is undeniable. Since Piastri's arrival, the team has closed the gap to the front by an average of 0.3 seconds per lap, and their development rate over the past eighteen months is the best on the grid. 'Oscar has brought a level of technical feedback that we haven't had since Michael,' one Ferrari engineer admitted. 'He doesn't just tell us the car is understeering — he tells us which corner, which entry speed, and what he thinks the fix should be.'\n\nThe narrative of Piastri's season has been one of gradual progress rather than instant fireworks. He has not won a race yet in 2031 — his last victory came at Abu Dhabi in 2030, driving for Audi — but his consistency has been extraordinary. In an era where DNFs can derail a championship campaign, Piastri has finished every race this season, a reliability record matched only by Antonelli himself. That consistency is the foundation on which championship challenges are built, and if Ferrari can give him a car capable of winning regularly, the Australian will be a genuine title threat in 2032.",
     "reporterQuote": "Can we talk about Kimi Antonelli? 69 wins at 24 years old[cite: 1]! The tech-boomers \nwant to credit the Audi factory[cite: 1], but Kimi is dragging that car to P1 in \n2031[cite: 1]. Also, keep your eyes on Pourchaire[cite: 1]—McLaren is cooking something \nspecial, and he’s the one to deliver it.",
-    "image": "Images/Latest/Ferrari/Car on track (6).jpg"
+    "image": "Images/Latest/Ferrari/Car on track (1).jpg"
   },
   {
     "section": "Latest",
@@ -228,7 +228,7 @@ const PADDOCK_DATA = {
     "publication": "F1 Grid Unlocked (Digital & Social Media)",
     "content": "At the midway point of the 2031 season, here's how every team and driver stacks up:\n\nCHAMPIONSHIP PICTURE:\nKimi Antonelli (Audi) — 260 pts. The benchmark. Four titles already, cruising toward a fifth. His wet-weather mastery and tyre management are unmatched.\n\nMax Verstappen (Red Bull) — 214 pts. Still the king of consistency. 85 career wins, 4 WDCs — the numbers speak for themselves.\n\nOliver Bearman (Red Bull) — 159 pts. Breakthrough season. The Interlagos win was his breakout moment.\n\nOscar Piastri (Ferrari) — 140 pts. Mr. Consistent. Always there, always fast.\n\nYuki Tsunoda (Mercedes) — 115 pts. The surprise package. Mercedes' best hope.\n\nCONSTRUCTORS:\nAudi leads with 373 pts, followed by Ferrari (265) and Red Bull (250). The battle for fourth between Mercedes and VCARB is heating up.\n\nBIGGEST DISAPPOINTMENT:\nCarlos Sainz at Williams. The 38-year-old has managed just 6 points in what looks like a twilight season. McLaren, too, have underperformed — Theo Pourchaire deserves better machinery.\n\nThe midfield battle deserves closer scrutiny. Lance Stroll sits seventh with 55 points, driving the VCARB well above its perceived potential. The Canadian's qualifying head-to-head against teammate Isack Hadjar (9-2) is the most dominant on the grid, and his racecraft — long criticized — has shown genuine improvement. At 32 years old and with 301 Grands Prix under his belt, Stroll is enjoying perhaps his most complete season.\n\nFurther down the order, George Russell's return to Williams has been quietly impressive. The 33-year-old has scored 44 points — more than double his teammate Carlos Sainz — and has been the team's sole source of points in four of the 13 rounds. For Williams, a team mired in data infrastructure problems, Russell's consistency is a rare bright spot in an otherwise difficult season.\n\nAt the back of the grid, Haas and Kick Sauber are locked in a battle for respectability. Mick Schumacher has 12 points to his name, narrowly ahead of Logan Sargeant's 8 for Sauber. But the most alarming story is Alpine: just 1 point from 13 races, a car that has struggledly the slowest in a straight line, and a factory that appears to have lost its direction. For a team with the resources of a manufacturer, this is nothing short of a crisis.\n\nLooking at the numbers from a historical perspective, this 2031 season is shaping up to be one of the most statistically lopsided in recent memory. Antonelli's championship lead of 46 points after 13 races is the largest since 2023, when Max Verstappen held a 52-point advantage at the same stage. The difference is that Verstappen's dominance was built on a car that was clearly the class of the field; Antonelli's advantage is more nuanced, a combination of a very good car and a driver operating at a level that few have reached in the history of the sport.",
     "reporterQuote": "Can we talk about Kimi Antonelli? 69 wins at 24 years old[cite: 1]! The tech-boomers \nwant to credit the Audi factory[cite: 1], but Kimi is dragging that car to P1 in \n2031[cite: 1]. Also, keep your eyes on Pourchaire[cite: 1]—McLaren is cooking something \nspecial, and he’s the one to deliver it.",
-    "image": "Images/Latest/Generic/WinCelebration (4).png"
+    "image": "Images/Latest/Generic/WinCelebration (5).png"
   },
   {
     "section": "Analysis",
@@ -239,7 +239,7 @@ const PADDOCK_DATA = {
     "publication": "The Technical Edge (UK)",
     "content": "A deep dive into the telemetry reveals why Kimi Antonelli is running away with the 2031 championship. The data tells a story of near-perfect execution across every metric.\n\nIn the first 13 races, Antonelli has achieved:\n- 7 wins from 13 starts (63.6% win rate)\n- 11 podiums from 13 races\n- Average finishing position: 1.6\n- Points scored: 260 of a possible 275 (94.5%)\n\nBut the most telling statistic is his performance in dirty air. Unlike many front-runners who struggle when following other cars, Antonelli's lap time degradation when following is just 0.12 seconds — the best on the grid. This allows him to race rather than qualify his way to victory.\n\nCompare this to Verstappen's numbers: 3 wins, 8 podiums, average finish of 3.2. The Dutchman is having an exceptional season by any standard, but Antonelli is operating on another plane entirely.\n\nBreaking down Antonelli's performances circuit by circuit reveals a driver with no discernible weakness. On power-sensitive tracks like Monza and Baku, he won through superior traction exit and tyre management. On high-downforce circuits like Monaco and Hungary, he dominated through qualifying pace and racecraft. There is no track type where Antonelli is below elite level — a rare completeness that separates generational talents from mere champions.\n\nThe telemetry data shows something even more remarkable: Antonelli's consistency within a race weekend. His lap time variation from the start of a stint to the end is just 0.35 seconds — compared to an average of 0.52 seconds for the rest of the field. This means he doesn't just have more pace; he has more usable pace for longer. In the closing stages of races, when others are fighting degredation, Antonelli is still setting personal bests.\n\nPerhaps the most telling number in Antonelli's season is his points-per-race relative to his teammate Doriane Pin. While Pin is a highly rated rookie with a bright future, Antonelli has outscored her 260 to 5 — a 52:1 ratio that underscores just how far ahead of the rest of the Audi camp the four-time champion truly is. This isn't a case of a great car making a good driver look excellent; Antonelli is extracting performance that simply isn't available to his teammate.\n\nLooking at the broader trends, there is a compelling case that Antonelli's 2031 season represents the highest level of driver performance since Ayrton Senna's 1988 campaign. Like Senna that year, Antonelli is comprehensively outperforming a highly rated teammate, winning races that the car has no right to win, and doing it all with a consistency that borders on the machine-like. The statistics are one thing — the visual evidence of a driver operating at the absolute limit of both car and human capability is another, and that is what makes the 2031 season must-watch television for anyone who appreciates greatness in sport.",
     "reporterQuote": "F1 is an engineering championship decided by drivers, not the other way \naround. If you look at the 2027 overlay, Audi's drag-reduction was the real \nchampion[cite: 1]. Antonelli just executed the simulations perfectly[cite: 1].",
-    "image": "Images/Analysis/Generic/Car tire (1).jpg"
+    "image": "Images/Analysis/Generic/sidepod (1).jpg"
   },
   {
     "section": "Analysis",
@@ -250,7 +250,7 @@ const PADDOCK_DATA = {
     "publication": "The Technical Edge (UK)",
     "content": "Formula 1 is an engineering championship decided by drivers, not the other way around — and Audi's mid-season floor upgrade is the perfect case study.\n\nIntroduced at Baku, the new floor concept shifted Audi's aerodynamic balance forward, generating increased front-end grip without sacrificing the rear stability that had been their hallmark. The result? A 0.35-second per lap gain that turned a competitive car into a dominant one.\n\nOver the subsequent four races, Audi scored 103 points to Red Bull's 72 — a swing that has effectively decided the constructors' championship. The upgrade was particularly effective in high-speed corners, where Antonelli has been able to carry 5-7 km/h more through Turns 3, 12, and 15 compared to his rivals.\n\nWhat makes this interesting is that the upgrade didn't come from a radical new philosophy. It was an evolution — refining existing concepts with better execution. That's the hallmark of a championship-winning team: not reinventing the wheel, but perfecting it.\n\nThe upgrade introduced at Baku wasn't just a performance step — it was a philosophical shift. Audi's engineers had identified that the car's rearward aero balance, while providing excellent stability under braking, was limiting corner entry rotation. The new floor shifted the center of pressure forward by 45mm, a subtle change that transformed the car's behavior in slow-to-medium speed corners where championship margins are often decided.\n\nWind tunnel data obtained exclusively by this publication shows that the upgrade was the result of over 4,000 hours of CFD simulation work conducted between January and April. Audi's technical director confirmed that the team had explored 17 different floor concepts before settling on the specification that debuted in Baku. 'The elegance of the solution is its simplicity,' he explained. 'We weren't chasing downforce for its own sake — we were chasing consistency across the operating window.'\n\nThe impact on driver confidence has been equally significant. Antonelli, never short of self-belief, has spoken openly about how the upgrade allowed him to attack corners he previously had to manage. 'Before Baku, I was driving at 95 percent in qualifying because the rear would step out unpredictably. Now I can push to 100 percent and trust that the car will stick.' That extra five percent of commitment translates directly into lap time — roughly 0.15 seconds per lap, which over a race distance becomes an insurmountable advantage.\n\nThe upgrade's impact on Red Bull and Ferrari's development plans cannot be overstated. Both teams had been working on their own mid-season upgrades, targeting specific performance gains that would keep them within striking distance of Audi. The Baku upgrade rendered those plans obsolete overnight. Red Bull has since diverted resources from their 2032 car to develop an emergency counter-upgrade, a decision that compromises their long-term competitiveness for a short-term fix. It is the kind of reactive decision-making that championship-winning teams normally avoid, and it signals that Audi's rivals are feeling the pressure.",
     "reporterQuote": "F1 is an engineering championship decided by drivers, not the other way \naround. If you look at the 2027 overlay, Audi's drag-reduction was the real \nchampion[cite: 1]. Antonelli just executed the simulations perfectly[cite: 1].",
-    "image": "Images/Analysis/Generic/sidepod (2).jpg"
+    "image": "Images/Analysis/Generic/car front wing (2).jpg"
   },
   {
     "section": "Analysis",
@@ -261,7 +261,7 @@ const PADDOCK_DATA = {
     "publication": "The Technical Edge (UK)",
     "content": "Max Verstappen has built his legacy on aggressive driving and Red Bull's high-downforce philosophy. But in 2031, that philosophy is becoming a liability.\n\nRed Bull's RB22 produces exceptional rear grip, allowing Verstappen and Bearman to attack corners with confidence. However, the drag penalty means they're losing 0.15 seconds per lap on the straights compared to Audi. At power-sensitive circuits like Monza and Baku, that disadvantage is magnified.\n\nThe data from Monza tells the story: Antonelli's trap speed was 347 km/h versus Verstappen's 341 km/h. Over an entire race distance of 53 laps, that's nearly 8 seconds of time loss — more than enough to explain the gap.\n\nChristian Horner has acknowledged the issue, hinting at a revised rear wing concept for the second half of the season. Whether that fix arrives in time to challenge Audi remains to be seen.\n\nThe straight-line speed deficit isn't just about drag numbers — it has fundamentally altered how Verstappen has to approach his race weekends. Knowing he will lose time on the straights, Verstappen has been forced to over-drive the corners, carrying more entry speed to maintain momentum. This aggressive style, while spectacular to watch, is harder on tyres and increases the risk of mistakes. At Jeddah, the Dutchman's front-left graining was directly attributable to this corner-entry over-rotation.\n\nRed Bull's wind tunnel data reveals the root cause of the problem: the RB22's rear wing is optimized for downforce at the expense of drag reduction, a legacy of the previous regulatory cycle when high-downforce circuits dominated the calendar. With the 2031 schedule featuring more power-sensitive tracks than ever, the team's aero philosophy has been exposed as a strategic miscalculation.\n\nThe solution isn't straightforward. A new rear wing concept would require recertification through FIA crash tests and would impact the car's entire aerodynamic balance. Horner has hinted that a revised package could arrive for Spa, a circuit that rewards efficiency and where Red Bull's deficit would be most exposed. Whether that timeline is achievable depends on how quickly the team's production facilities in Milton Keynes can pivot from the current design to something fundamentally different.\n\nFor Verstappen, the situation is frustrating but familiar. 'I've been through cycles like this before,' he noted. 'In 2024, Red Bull was behind, and we turned it around. In 2027, we had the same problem and we fixed it mid-season. I trust this team. They've never let me down.' The question is whether that trust is rewarded before Antonelli's championship lead becomes insurmountable.",
     "reporterQuote": "F1 is an engineering championship decided by drivers, not the other way \naround. If you look at the 2027 overlay, Audi's drag-reduction was the real \nchampion[cite: 1]. Antonelli just executed the simulations perfectly[cite: 1].",
-    "image": "Images/Analysis/Generic/sidepod (2).jpg"
+    "image": "Images/Analysis/Generic/car front wing (1).jpg"
   },
   {
     "section": "Analysis",
@@ -272,7 +272,7 @@ const PADDOCK_DATA = {
     "publication": "The Technical Edge (UK)",
     "content": "While everyone focuses on raw pace, the 2031 title race is being decided by tyre management. Our analysis of Pirelli's data across the first 13 rounds reveals a clear hierarchy.\n\nAntonelli leads the field with an average tyre life of 38.2 laps on the soft compound — three laps longer than the field average. This extra longevity has allowed Audi to run aggressive one-stop strategies that rivals simply cannot match.\n\nVerstappen, by contrast, averages 35.1 laps on softs, forcing Red Bull into earlier pit windows and compromising track position. In five of the 13 races, Verstappen has been forced to make an extra stop compared to Antonelli — a deficit from which even a four-time champion cannot recover.\n\nThe solution for Red Bull isn't setup changes; it's fundamental to the car's tire usage characteristics. Until the RB22 is kinder to its rubber, Verstappen will be fighting with one hand tied behind his back.\n\nA detailed analysis of the tyre temperature data tells a compelling story. Antonelli's front-left tyre temperature at corner entry averages 87.3°C — precisely in Pirelli's optimal operating window. Verstappen, by contrast, is regularly seeing 93.1°C, indicating excessive sliding and over-driving. The difference is not in driving talent but in car philosophy: Audi's suspension geometry generates more mechanical grip, reducing reliance on tyre surface temperature for cornering performance.\n\nThe implications for race strategy are profound. At circuits where degradation is high — Shanghai, COTA, Interlagos — Antonelli can run 8 to 10 laps longer on a set of soft tyres than his direct rivals. This flexibility allows Audi to undercut or overcut at will, while Red Bull and Ferrari are locked into rigid two-stop strategies that leave them vulnerable to safety car timing and track position gambles.\n\nPirelli's engineers have noted that the 2031 tyre specifications were designed to favour cars with high mechanical grip — precisely the characteristic that Audi has prioritized. 'The correlation between suspension compliance and tyre life has never been stronger,' one Pirelli engineer admitted. 'Teams that solve the mechanical grip equation are essentially getting free performance over a race distance.'\n\nFor Verstappen to close the gap in the second half of the season, Red Bull must either find a setup breakthrough that reduces sliding or accept that their championship hopes depend on races where degradation is less of a factor — circuits like Monza, Spa, and Silverstone, where high-speed corners and long straights reward raw downforce rather than tyre management.",
     "reporterQuote": "F1 is an engineering championship decided by drivers, not the other way \naround. If you look at the 2027 overlay, Audi's drag-reduction was the real \nchampion[cite: 1]. Antonelli just executed the simulations perfectly[cite: 1].",
-    "image": "Images/Analysis/Generic/car front wing (2).jpg"
+    "image": "Images/Analysis/Generic/Engine (2).jpg"
   },
   {
     "section": "Interviews",
@@ -283,7 +283,7 @@ const PADDOCK_DATA = {
     "publication": "The Paddock Chronicle",
     "content": "Yuki Tsunoda, now 31 and in his sixth season with Mercedes, has emerged as one of the most compelling stories of 2031. Sitting fifth in the championship with 115 points, the Japanese driver has outscored teammate Frederik Vesti by a significant margin.\n\nIn an exclusive interview, Tsunoda reflected on his journey from AlphaTauri debutant to Mercedes team leader.\n\n'When I joined Mercedes in 2026, people thought I was just a seat-filler. Seven years later, I'm still here, and I'm faster than ever. The team believed in me when others didn't, and I want to repay that faith with results.'\n\nOn his driving style evolution: 'I used to be all aggression — late braking, divebombs, the whole package. Now I understand race management. Sometimes the fastest way is the patient way. That's something I learned from watching Lewis Hamilton's old telemetry.'\n\nWhen asked about a potential first win, Tsunoda smiled: 'It's coming. I can feel it. When the opportunity comes, I won't miss it.'\n\nTsunoda's journey has been anything but straightforward. Dropped by AlphaTauri at the end of 2025, he was deemed a 'talent that never quite delivered' by several pundits. Mercedes' decision to sign him as a replacement for an underwhelming Frederik Vesti experiment raised eyebrows. But Tsunoda has proven his doubters wrong with a level of consistency that has surprised even his strongest supporters.\n\n'The turning point came in 2028,' Tsunoda reflected. 'I was at home in Japan during the summer break, and I watched a documentary about Ayrton Senna's move to McLaren. He talked about how he had to rebuild his driving style from scratch. I realized I needed to do the same. I came back in 2029 a different driver — smoother, more patient, more analytical. The results didn't come immediately, but the foundation was there.'\n\nMercedes team principal Toto Wolff has been effusive in his praise. 'Yuki is the driver we thought we were getting when we signed him, but he's become so much more. His feedback is now at the level of a top-tier driver. He understands the car's weaknesses and doesn't just complain about them — he works with the engineers to find solutions. That's the mark of a leader.'\n\nWhen asked about the team's long-term plans, Tsunoda's response was measured but ambitious. 'I want to win with Mercedes. I want to be the first Japanese driver to win a World Championship. That's my goal, and I believe — I know — that this team can give me the car to do it. We're building something here, and I intend to see it through.'",
     "reporterQuote": "The PR departments want you to think Piastri and Antonelli were best friends, \nbut I saw the telemetry from 2027—they loathed losing to each other[cite: 1]. Now look \nat the grid. Carlos Sainz is wasting his twilight years at Williams[cite: 1], while \nMercedes is content fighting for minor points with Tsunoda and Vesti[cite: 1]. The sport \nneeds its teeth back.",
-    "image": "Images/Interviews/Generic/interview (2).png"
+    "image": "Images/Interviews/Generic/interview (3).png"
   },
   {
     "section": "Interviews",
@@ -294,7 +294,7 @@ const PADDOCK_DATA = {
     "publication": "Il Cavallino Quotidiano (Italy)",
     "content": "Ferrari team principal Frederic Vasseur doesn't hide his frustration when asked about second place in the constructors' championship.\n\n'We didn't come to Formula 1 to finish second,' he told me in the Ferrari hospitality unit at Interlagos. 'This team has 17 constructors' championships. The expectation is always to win.'\n\nFerrari trail Red Bull Racing by 153 points with 11 races remaining. Vasseur believes the gap is surmountable.\n\n'The upgrade package we're bringing to Silverstone will be significant. I'm not talking about 0.1 seconds. I'm talking about a step that changes our competitive position. The team in Maranello has been working around the clock.'\n\nOn Oscar Piastri: 'Oscar is everything we hoped for when we signed him. His work ethic, his attention to detail, his raw speed — he's the complete package. The championship will come.'\n\nVasseur's intensity is unmistakable as he discusses the Silverstone upgrade package. 'This isn't a normal update,' he insists, leaning forward. 'We have reconfigured the entire rear suspension geometry. The sidepod inlets have been redesigned. There are over 200 new parts on this car. This is the largest mid-season upgrade in Ferrari's recent history.'\n\nThe scale of the investment raises questions about resource allocation under the cost cap. Ferrari's financial team has been working around the clock to ensure compliance, with Vasseur personally signing off on every part. 'The regulations allow for flexibility within the cap if you're efficient elsewhere. We've found savings in logistics, in travel, in operational efficiency. Every dollar saved has gone into this upgrade.'\n\nOn the topic of Leclerc's role alongside Piastri, Vasseur is diplomatic but clear. 'Charles is a phenomenal driver — 283 races, eight wins, and a loyalty to this team that is rare in modern F1. But Oscar's arrival has raised everyone's game. That's what great teams do: they create an environment where drivers push each other to be better. Charles knows that if he wants to stay at Ferrari, he needs to match what Oscar is doing.'\n\nThe question that lingers: is this enough? Audi's lead in the constructors' championship is substantial, and their development rate shows no signs of slowing. Vasseur's answer is characteristically direct: 'We don't control what Audi does. We control what we do. And what we're doing is building the fastest car we possibly can. If that's enough to catch them, perfect. If not, we'll go again next year. That's Ferrari's DNA — we never stop fighting.'",
     "reporterQuote": "Oscar Piastri did not just change teams in 2029; he accepted a holy crusade[cite: 1]. \nTo watch him battle the robotic Audi machine is to watch art fight a factory[cite: 1]. \nLeclerc has had his time; Maranello belongs to the Australian now[cite: 1].",
-    "image": "Images/Interviews/Ferrari/VasseurInterview (2).jpg"
+    "image": "Images/Interviews/Ferrari/VasseurInterview (3).jpg"
   },
   {
     "section": "Interviews",
@@ -305,7 +305,7 @@ const PADDOCK_DATA = {
     "publication": "The Paddock Chronicle",
     "content": "Oliver Bearman, the 26-year-old British driver now in his second season at Red Bull Racing, is handling the pressure of being Max Verstappen's teammate with remarkable composure.\n\n'People think it's difficult being Max's teammate, but honestly, it's the best learning experience in Formula 1,' Bearman shared. 'Every qualifying lap, every race start, every tyre strategy call — I watch what he does and I learn.'\n\nThe numbers back him up. Bearman has qualified within three-tenths of Verstappen in seven of thirteen races this season, and his 159 points tally puts him third in the championship — ahead of both Ferraris.\n\n'My goal is to be WDC. That's not a secret. But I know I need to keep building. Max didn't win four titles by rushing. He built his career step by step. I'm doing the same.'\n\nThe dynamic between Verstappen and Bearman is one of the most fascinating intra-team relationships on the grid. Unlike the notoriously tense partnerships that have defined Verstappen's career — the explosive collision with Leclerc at Red Bull in 2025, the frosty silence with Piastri at the same team in 2027 — the Bearman relationship is characterized by mutual respect and genuine collaboration.\n\n'Max has been more helpful than I ever expected,' Bearman revealed. 'After qualifying in Monaco, where I outqualified him for the first time, I expected tension. Instead, he came to my side of the garage, looked at my telemetry, and told me exactly where I was gaining time. He said, 'That's a better way through Turn 6. I'm going to try that next time.' That's not what you expect from a four-time world champion.'\n\nVerstappen's willingness to mentor has raised eyebrows among paddock observers who remember his famously combative relationships with previous teammates. 'I've matured,' Verstappen said when asked about the dynamic. 'Ollie is fast, he's respectful, and he pushes me. That's what I need at this stage of my career. I don't need a number two; I need a teammate who makes me better. He does that.'\n\nFor Red Bull's long-term planning, the Verstappen-Bearman partnership represents a rare luxury: two drivers who are both fast and compatible. With Verstappen now 33 and considering his future beyond 2033, Bearman's development into a team leader is happening organically, without the destructive intra-team battles that have historically destabilized top teams.\n\nThe development of Bearman into a genuine front-runner has been one of the most carefully managed driver progressions in recent F1 history. Unlike many young talents who are thrown into top teams and expected to deliver immediately, Red Bull gave Bearman a full season at VCARB in 2029 to learn his craft before promoting him to the senior team in 2030. That patience is now paying dividends, with Bearman not only matching Verstappen on pace but contributing meaningfully to the team's strategic direction.\n\nFor Verstappen, having a competitive teammate has brought its own challenges. 'It's different now,' he admitted. 'I can't afford a bad weekend because Ollie will be there to pick up the pieces. That pressure is actually good for me. It keeps me sharp, keeps me honest. In 2028 and 2029, I had teammates who were a second off the pace, and I got complacent. That's not an option anymore, and I'm a better driver for it.'",
     "reporterQuote": "The PR departments want you to think Piastri and Antonelli were best friends, \nbut I saw the telemetry from 2027—they loathed losing to each other[cite: 1]. Now look \nat the grid. Carlos Sainz is wasting his twilight years at Williams[cite: 1], while \nMercedes is content fighting for minor points with Tsunoda and Vesti[cite: 1]. The sport \nneeds its teeth back.",
-    "image": "Images/Interviews/RedBull/VerstappenInterview (1).jpg"
+    "image": "Images/Interviews/RedBull/VerstappenInterview (2).jpg"
   },
   {
     "section": "Interviews",
@@ -316,7 +316,7 @@ const PADDOCK_DATA = {
     "publication": "Paddock Pass Live (YouTube / Digital Media)",
     "content": "In the cool-down room after his latest victory, Kimi Antonelli was relaxed, confident, and refreshingly honest about his form.\n\n'I'm driving better than I ever have,' the 24-year-old Italian said. 'The car is amazing, the team is incredible, and everything just clicks right now. When you're in this kind of zone, you feel like you can predict what the car will do before it does it.'\n\nOn comparisons to his earlier championships: 'Each one was different. 2027 was about the comeback — 50 points behind and clawing it back. 2028 was about proving it wasn't a fluke. 2029 and 2030 were about dominance. This year? This year feels special because I'm doing things I didn't think were possible.'\n\nHis engineer confirmed the sentiment: 'Kimi's feedback this season has been on another level. He's not just driving the car; he's designing the setup with us. That's the mark of a true champion.'\n\nJax, ever the showman, kicked off the interview by presenting Antonelli with a custom 'Alien of the Week' trophy — a glittering spaceship mounted on a plastic底座. Antonelli, still catching his breath, burst out laughing. 'Where do you find these things?' he asked, turning the trophy over in his hands. 'I have a guy,' Jax replied with a grin. 'He sources only the finest extraterrestrial recognition devices.'\n\nThe relaxed atmosphere continued as Antonelli discussed his mindset during the race. 'There was a moment around lap 30 where I realized I was having fun. Genuinely, properly having fun. In a Formula 1 car, at 330 kilometers per hour, fighting for a championship — and I was smiling inside my helmet. That's when I knew today was going to be a good day.'\n\nOn the topic of Verstappen's recent comments suggesting Antonelli's car was 'clearly the class of the field,' the Italian was characteristically diplomatic. 'Max is entitled to his opinion. But I'd invite him to come and sit in my car for a weekend. Every car has weaknesses, and ours has plenty. The difference might be smaller than he thinks — it might just be that I'm getting the most out of what I have right now.'\n\nAs the interview wound down, Jax couldn't resist one last question. 'Kimi, four championships, 69 wins, 295 points this season — and you're only 24. What do you do for an encore?' Antonelli smiled. 'I haven't thought about that. I'm too busy enjoying the now. But if you'd told me at 18 that I'd be here, living this life, I'd have said you were crazy. So I'm just going to keep driving, keep winning, and see where it takes me.'",
     "reporterQuote": "Max, mate, four world championships, 85 wins, incredible[cite: 1]... but more \nimportantly, your rookie teammate Ollie Bearman wasn't even born when you started \nkarting. Does his presence make your knees hurt?",
-    "image": "Images/Interviews/Audi/AntonelliInterview (1).jpg"
+    "image": "Images/Interviews/Audi/AntonelliInterview (1).png"
   },
   {
     "section": "Behind The Scenes",
@@ -327,7 +327,7 @@ const PADDOCK_DATA = {
     "publication": "Tokyo Turbo / F1 Social TV",
     "content": "Audi's dominance in 2031 didn't happen by accident. Spending a race weekend inside their garage reveals an operation that operates with military precision.\n\nEvery morning at 7:00 AM, the engineering team holds a 30-minute briefing. Data from the previous day's sessions is analyzed, setup changes are debated, and a plan for the day is finalized. There's no shouting, no panic — just methodical problem-solving.\n\nThe attention to detail is staggering. Each wheel nut is torque-checked three times. Every gearbox is subjected to a 45-minute inspection after any installation lap. The brake temperature sensors are calibrated to within 0.1 degrees.\n\n'This is why we win,' one engineer told me. 'Not because of one magic part, but because we do a thousand things slightly better than everyone else. Cumulative advantage.'\n\nIt's hard to argue with the results: 7 wins from 13 races, both cars in the points at every round, and a championship lead that grows with every passing weekend.\n\nThe garage is divided into three distinct zones: the front-end area where suspension and steering are tuned, the rear-end area focusing on power unit and gearbox integration, and the 'clean zone' where the floor and diffuser are handled with the kind of care usually reserved for museum artifacts. Each zone has its own lead engineer, its own tooling, and its own set of protocols that must be followed to the letter.\n\nOne of the most impressive aspects of Audi's operation is their parts tracking system. Every component that goes onto the car — from the wheel nut to the front wing assembly — is scanned by QR code and logged into a digital twin that tracks its usage history, mileage, and performance data. 'If a part fails,' the logistics manager explained, 'we don't just replace it. We trace every component that came from the same production batch, proactively replace them, and adjust our manufacturing process to prevent it happening again.'\n\nThe human element is equally refined. Each mechanic has a specialized role that they train for exclusively — one man handles only the front-right wheel, another only the rear-left, and so on. 'By the time they get to a race weekend,' the crew chief said, 'they've done that single job thousands of times in practice. It becomes muscle memory. When the car comes in for a pit stop, they don't think. They just execute.'\n\nThe results speak for themselves. Audi's average pit stop time in 2031 is 2.12 seconds — the fastest on the grid. Their mechanical reliability rate is 99.7 percent. And their championship lead is a testament to what happens when German engineering precision meets Italian racing passion. 'We're not just building a car,' the technical director concluded. 'We're building a culture. And culture wins championships.'",
     "reporterQuote": "Oscar! Kimi! I brought you both a cake to celebrate your 49 shared 1-2 finishes[cite: 1]. \nOscar, since you moved to Ferrari[cite: 1], you only get the crumbs. Kimi, you have \nto share yours with Doriane now[cite: 1]. No fighting on camera, please!",
-    "image": "Images/Behind The Scenes/Audi/Garage (1).jpg"
+    "image": "Images/Behind The Scenes/Audi/Factory (1).jpg"
   },
   {
     "section": "Behind The Scenes",
@@ -349,7 +349,7 @@ const PADDOCK_DATA = {
     "publication": "Il Cavallino Quotidiano (Italy)",
     "content": "Walking through the gates of Ferrari's Maranello factory is like stepping into a cathedral of speed. But in 2031, there's a new energy — a sense that the sleeping giant is finally awakening.\n\nThe wind tunnel has been running 24/7 since February. The simulator team has logged 50,000 virtual kilometers developing upgrades. The composites department has pioneered a new manufacturing process that reduces component weight by 12% without sacrificing strength.\n\n'There's a different feeling this year,' a senior engineer told me. 'When Piastri joined, he brought a level of detail orientation that elevated everyone. He doesn't just drive the car; he lives it.'\n\nThe result is visible on track. Ferrari have closed the gap to Audi by three-tenths since the start of the season. If the Silverstone upgrade delivers as promised, the second half of 2031 could get very interesting.\n\nWalking through the Gestione Sportiva building, you can feel the change in the air. The hallways that once carried the weight of underachievement now buzz with a quiet confidence. In the design office, CAD screens show the evolution of the Silverstone upgrade package — a rear suspension layout that bears little resemblance to its predecessor. 'We started with a blank sheet of paper,' the head of design told me. 'That's rare in modern F1. Normally you evolve. This time, we revolted.'\n\nThe revolution extends to the simulator, where Piastri has logged over 15,000 virtual kilometers since January. Unlike many drivers who treat simulator work as a chore, Piastri approaches it with the enthusiasm of a gamer. 'He'll stay for two extra hours if we're working on a setup detail,' one simulator engineer said. 'He genuinely enjoys the process of finding performance. That mindset is contagious — the whole team feeds off it.'\n\nFerrari's recruitment drive has been equally aggressive. Thirty-seven new engineers have joined the team since the start of 2030, including key hires from both Audi and Red Bull. The most significant addition is a former Audi head of aerodynamics, who brought with him a radical new approach to front-wing design that is rumored to be the centerpiece of the 2032 car.\n\n'The Silverstone upgrade is important,' a senior team figure admitted, 'but it's not the endgame. We're building for 2032. That's where we believe we can genuinely challenge for both championships. This year is about learning, about building the infrastructure, about giving Oscar and Charles a car that they can develop their skills in. Next year is about winning. Maranello has waited long enough for a return to glory, and the pieces are finally in place.'",
     "reporterQuote": "Oscar Piastri did not just change teams in 2029; he accepted a holy crusade[cite: 1]. \nTo watch him battle the robotic Audi machine is to watch art fight a factory[cite: 1]. \nLeclerc has had his time; Maranello belongs to the Australian now[cite: 1].",
-    "image": "Images/Behind The Scenes/Ferrari/Factory (1).png"
+    "image": "Images/Behind The Scenes/Ferrari/Garage (3).jpg"
   },
   {
     "section": "Behind The Scenes",
@@ -360,7 +360,7 @@ const PADDOCK_DATA = {
     "publication": "Tokyo Turbo / F1 Social TV",
     "content": "The glamour of Formula 1 hides a grueling reality: 24 races across 21 countries, 180,000 kilometers of travel, and countless hours away from home.\n\nI spent a week following the paddock to understand the human cost of life at the pinnacle of motorsport.\n\nFor mechanics, the schedule is punishing. 'We arrive Tuesday morning, build the garage by Wednesday night, work through Thursday practice, race Sunday, pack up Sunday night, and fly to the next one Monday,' one Red Bull mechanic explained between mouthfuls of cold pasta.\n\nFor drivers, it's a different kind of grind. 'People see the private jets and the nice hotels,' one driver told me. 'They don't see the 4 AM gym sessions, the sponsor commitments, the media duties, and the constant pressure to perform.'\n\nYet despite the challenges, there's a camaraderie in the paddock that's hard to describe. 'We're all in this together,' the mechanic added. 'And when you win, it makes every sleepless night worth it.'\n\nI followed one mechanic — let's call him Dave, a 15-year veteran of the paddock — through a typical European triple-header: Spain, Austria, and Silverstone. By the end of the three weeks, he had slept in his own bed for four nights. 'You learn to sleep anywhere,' he told me, nodding toward a pile of shipping containers. 'I once slept in the freight hold of a 747. It's not comfortable, but when you're exhausted, you'll sleep on concrete.'\n\nThe mental toll is often overlooked. A study conducted by the Grand Prix Drivers' Association found that 73 percent of F1 mechanics report symptoms of chronic fatigue, and 41 percent have experienced mental health issues they attribute to the travel schedule. 'The teams are getting better at recognizing the problem,' a team psychologist explained. 'But there's only so much you can do when the calendar demands 24 races across nine months.'\n\nFor the drivers, the pressures are different but equally intense. I spent an evening with Pierre Gasly, now in his twilight season at Kick Sauber, who spoke with surprising honesty about the mental challenges of the sport. 'The loneliness is the hardest part,' he admitted. 'You're surrounded by people all weekend — engineers, media, fans — but at the end of the day, you're the one in the car. You're the one who has to perform. No one can help you once the visor goes down.'\n\nYet despite the hardships, there's a resilience in the paddock that is genuinely inspiring. At 2 AM on the Monday after the Austrian Grand Prix, as the final trucks were being loaded for the journey to Silverstone, I saw a group of mechanics from three different teams sharing a pizza and laughing about the weekend's incidents. 'This life isn't for everyone,' Dave said. 'But for those of us who love it, there's nothing else like it. We complain, we're exhausted, but we wouldn't trade it for the world.'",
     "reporterQuote": "Oscar! Kimi! I brought you both a cake to celebrate your 49 shared 1-2 finishes[cite: 1]. \nOscar, since you moved to Ferrari[cite: 1], you only get the crumbs. Kimi, you have \nto share yours with Doriane now[cite: 1]. No fighting on camera, please!",
-    "image": "Images/Behind The Scenes/Generic/garage (5).png"
+    "image": "Images/Behind The Scenes/Generic/Factory (3).png"
   },
   {
     "section": "Standings Watch",
@@ -371,7 +371,7 @@ const PADDOCK_DATA = {
     "publication": "Équipe Vitesse (France)",
     "content": "With 13 of 24 races completed, the 2031 championship picture is coming into focus. Here's how the grid shapes up at the midpoint:\n\nTOP 5:\n1. Kimi Antonelli (Audi) — 260 pts — Extending his lead methodically. A fifth title looks increasingly likely.\n2. Max Verstappen (Red Bull) — 214 pts — The 33-year-old veteran is driving brilliantly, but the car isn't quite there.\n3. Oliver Bearman (Red Bull) — 159 pts — Breakout season. Interlagos winner. Title contender in waiting.\n4. Oscar Piastri (Ferrari) — 140 pts — Ferrari's hope. Consistent, fast, and due a win.\n5. Yuki Tsunoda (Mercedes) — 115 pts — Career-best season. Deserves a victory before the year ends.\n\nMIDFIELD BATTLES:\nLance Stroll (55) leads the midfield charge ahead of Frederik Vesti (46) and George Russell (44). The fight for best of the rest is tighter than ever.\n\nTEAM STANDINGS:\nAudi (373) leads, with Ferrari (265) as the closest challenger. Red Bull (250) have slipped to third — a surprising position for the reigning champions of 2030.\n\nBeyond the top five, the midfield is delivering some of the most competitive racing in recent memory. The gap between sixth-placed Leclerc (110 points) and twelfth-placed Schumacher (12 points) spans just ten drivers, but the margins between them are razor-thin. Leclerc's season has been defined by inconsistency — podiums in Bahrain, Jeddah, and Monaco offset by anonymous finishes in Spain, Austria, and Baku. The 33-year-old Monégasque needs a strong second half to justify Ferrari's continued faith.\n\nThe veteran brigade is having a mixed season. Esteban Ocon, now 34 and in his seventh year with Aston Martin, has scored 35 solid points — exactly what the team expects from him. Carlos Sainz, by contrast, is enduring a nightmare. The 38-year-old's 6-point tally is his worst since his rookie season in 2015, and whispers of retirement are growing louder. 'I still have the speed,' Sainz insisted after a particularly difficult weekend. 'The car isn't delivering, and I'm over-driving to compensate. I need to find a better balance.'\n\nThe rookie crop has been a mixed bag. Doriane Pin has shown flashes of genuine pace at Audi but has been comprehensively outperformed by Antonelli. Vittorio Dai at McLaren has struggled with the step up, managing 13 races so far and limited points. But the standout first-year driver has been Zane Maloney at Alpine — a strange thing to say about a driver with zero points, but his qualifying pace has consistently troubled teammate Colapinto, and the car's lack of performance masks what has been an impressive debut campaign.\n\nLooking ahead to the second half, the key battle to watch is between Bearman and Piastri for third in the championship. Just 19 points separate them, and both have the pace to win races. If Ferrari's Silverstone upgrade delivers, Piastri could close the gap. But if Bearman's Interlagos win was a sign of things to come, the Red Bull driver could establish himself as the clear number two behind Antonelli.",
     "reporterQuote": "The paddock forgets that Esteban Ocon is a proven race winner[cite: 1] who has \nsurvived 290 Grands Prix in mostly substandard machinery[cite: 1]. If Aston Martin \ngave him the resources they waste on others, he would be fighting Antonelli[cite: 1].",
-    "image": "Images/Standings Watch/Generic/Screenshot 2026-07-01 133300.png"
+    "image": "Images/Standings Watch/Generic/Screenshot 2026-07-01 132553.png"
   },
   {
     "section": "Standings Watch",
@@ -382,7 +382,7 @@ const PADDOCK_DATA = {
     "publication": "The Paddock Chronicle",
     "content": "The 2031 title race between Kimi Antonelli and Max Verstappen is shaping up to be a classic. But the numbers suggest Antonelli has the edge.\n\nHEAD TO HEAD (2027-2031):\n- Antonelli WDCs: 4 (2027, 2028, 2029, 2030)\n- Verstappen WDCs: 4 (2021, 2022, 2023, 2024)\n- Race wins since 2027: Antonelli 69, Verstappen 85 (career)\n- Head-to-head in 2031: Antonelli leads by 46 points\n\nTHE REMAINING CALENDAR:\nLooking at the remaining 13 races, the circuits favor Audi's high-downforce philosophy. Monte Carlo, Singapore, Hungary — these are tracks where Antonelli has historically excelled.\n\nHowever, Verstappen will have his opportunities. Spa, Silverstone, and Spielberg reward Red Bull's straight-line speed advantage. If the championship goes to the wire at Abu Dhabi, we could be in for a classic finale.\n\nVERDICT: Antonelli is the favorite, but Verstappen has the experience and the hunger. This one isn't over yet.\n\nA deeper statistical analysis reveals two very different paths to success. Antonelli's advantage lies in qualifying — he has taken pole position four times in 13 races, compared to Verstappen's three. Starting at the front allows Antonelli to control the race from the outset, dictating the pace and managing his tyres without the pressure of fighting through traffic. Verstappen, by contrast, has had to come from behind in seven of thirteen races.\n\nThe head-to-head in wheel-to-wheel combat is also revealing. Verstappen has attempted 43 overtakes this season, succeeding on 37 (86 percent success rate). Antonelli has attempted just 18, succeeding on 17 (94 percent). But those statistics don't tell the full story: Verstappen's overtakes are more aggressive and come from further back, while Antonelli's are typically surgical moves for the lead executed at low-risk moments.\n\nWeather performance is another differentiator. In the three wet or partially wet races this season (Interlagos, Monaco, and the Red Bull Ring), Antonelli has a perfect record: three wins from three starts. Verstappen, once considered the wet-weather master, has been beaten by Antonelli in every wet session. The Italian's ability to find grip where others cannot is reminiscent of Senna at Donington 1993 — an almost supernatural feel for the limit on a slippery surface.\n\nThe psychological dimension cannot be ignored either. At 33, Verstappen is racing with the weight of history — he knows this may be his last realistic shot at a fifth title before the next generation takes over. Antonelli, at 24, is racing with the carefree confidence of a driver who believes his best years are still ahead. That mental state is worth, by conservative estimate, two to three tenths of a second per lap. And in modern Formula 1, that is the difference between a champion and a contender.",
     "reporterQuote": "The PR departments want you to think Piastri and Antonelli were best friends, \nbut I saw the telemetry from 2027—they loathed losing to each other[cite: 1]. Now look \nat the grid. Carlos Sainz is wasting his twilight years at Williams[cite: 1], while \nMercedes is content fighting for minor points with Tsunoda and Vesti[cite: 1]. The sport \nneeds its teeth back.",
-    "image": "Images/Standings Watch/Generic/Screenshot 2026-07-01 133240.png"
+    "image": "Images/Standings Watch/Generic/Screenshot 2026-07-01 133253.png"
   },
   {
     "section": "Standings Watch",
@@ -404,7 +404,7 @@ const PADDOCK_DATA = {
     "publication": "Équipe Vitesse (France)",
     "content": "As we hit the mid-season break, here's the definitive form guide for every team on the grid:\n\n🔥 ON FIRE:\n- Audi: 5 straight podium finishes. Unstoppable momentum.\n- Yuki Tsunoda: Outscoring his Mercedes teammate 2:1. Career-best form.\n- Oliver Bearman: Victory at Interlagos. Championship credentials confirmed.\n\n✅ SOLID:\n- Max Verstappen: 9 podiums from 13 races. Still elite.\n- Oscar Piastri: Points in every race. Consistency personified.\n- Lance Stroll: 55 points. Leading VCARB well above expectations.\n\n❓ STRUGGLING:\n- Carlos Sainz: 6 points in 11 races. Is this the end?\n- Charles Leclerc: Outscored by Piastri. Pressure mounting.\n- McLaren: 34 points. Theo Pourchaire deserves more.\n\n💀 CRISIS:\n- Alpine: 0 points. Last in the constructors. No signs of improvement.\n- Williams: 50 points between both cars. Data infrastructure is broken.\n- Kick Sauber: 8 points. Pierre Gasly deserves a better farewell season.\n\nThe second half of the season promises drama, battles, and unexpected twists. Stay tuned.\n\nTEAM-BY-TEAM ANALYSIS:\n\nAudi — The benchmark in every metric. Fastest car, best pit crew, strongest development rate. The only question is whether they can maintain this level across an entire regulatory cycle. History suggests dominance creates complacency, but there are no signs of it at Ingolstadt yet.\n\nRed Bull Racing — A team in transition. Verstappen is still elite, Bearman is emerging, but the car is not where it needs to be. The second half of the season will determine whether 2031 is a rebuilding year or the start of a decline.\n\nFerrari — The most improved team on the grid. Piastri's arrival has transformed the culture, and the Silverstone upgrade could be a game-changer. If it works, expect Ferrari to be genuine title contenders in 2032.\n\nMercedes — Solid but unspectacular. Tsunoda is outperforming expectations, but Vesti has been disappointing. The car is consistently the fourth-fastest, and there's no sign of a breakthrough coming.\n\nVCARB — The surprise package. Stroll is driving the best season of his career, and Hadjar is developing nicely. Seventh in the constructors' doesn't reflect how competitive they've looked.\n\nDRIVER RANKINGS (MID-SEASON):\n\n1. Kimi Antonelli — Peerless. The best driver in the world right now, and it's not particularly close.\n2. Max Verstappen — Still elite, but showing rare signs of frustration. The car isn't helping.\n3. Oliver Bearman — Breakout season. Interlagos winner. Future champion.\n4. Oscar Piastri — Ferrari's savior. Consistent, fast, professional.\n5. Yuki Tsunoda — Career-best form. Mercedes' best hope.\n6. Charles Leclerc — Talented but inconsistent. Needs a strong second half.\n7. Lance Stroll — The veteran renaissance. Driving brilliantly.\n8. Frederik Vesti — Disappointing. Needs to find answers.\n9. George Russell — Excellent considering the Williams he's driving.\n10. Esteban Ocon — Solid, professional, unspectacular.\n\nThe second half of the season promises drama, battles, and unexpected twists. With 11 races remaining, the championship is Antonelli's to lose — but if history teaches us anything in Formula 1, it's that nothing is guaranteed until the final chequered flag.",
     "reporterQuote": "The paddock forgets that Esteban Ocon is a proven race winner[cite: 1] who has \nsurvived 290 Grands Prix in mostly substandard machinery[cite: 1]. If Aston Martin \ngave him the resources they waste on others, he would be fighting Antonelli[cite: 1].",
-    "image": "Images/Standings Watch/Generic/Screenshot 2026-07-01 133309.png"
+    "image": "Images/Standings Watch/Generic/Screenshot 2026-07-01 132604.png"
   },
   {
     "section": "Latest",
@@ -415,7 +415,7 @@ const PADDOCK_DATA = {
     "publication": "The Paddock Chronicle",
     "content": "Max Verstappen served notice that the championship fight is far from over, delivering a stunning lap of 1:11.689 to claim pole position for the Spanish Grand Prix at the Circuit de Barcelona-Catalunya. The Dutchman's time, three-tenths clear of Red Bull teammate Oliver Bearman, secured the team's first front-row lockout of the 2031 season and sent a clear message to championship leader Kimi Antonelli.\n\nVerstappen's lap was a masterclass in high-speed circuit execution — a response to the critics who had begun to whisper that the four-time champion was losing his edge. Through the high-speed Turns 3 and 9, the Red Bull looked planted in a way it hasn't all season, and Verstappen extracted every millisecond from the RB22's revised aerodynamic package.\n\n'The car came alive this weekend,' Verstappen said afterwards. 'We've been working towards this setup since Monaco, and everything clicked in Q3. The team deserves massive credit.'\n\nBearman's 1:11.844 was good enough for second, a career-best Barcelona qualifying result that underscores his rapid development. The 26-year-old has now outqualified his world-champion teammate twice this season, and his consistency in the high-speed sections — traditionally Verstappen's domain — suggests the gap between the two Red Bull drivers is narrowing faster than the paddock expected.\n\nFor Verstappen, this pole represents more than just track position. Coming into Barcelona 47 points behind Antonelli in the championship, a victory on Sunday could halve that deficit with 11 races remaining. The Circuit de Barcelona-Catalunya has traditionally rewarded cars with strong high-speed cornering performance, and Red Bull's front-row lockout suggests the RB22's straight-line speed disadvantage — which cost them at Monza and Baku — is less punishing at this venue.\n\nThe question hanging over the grid now is whether Red Bull can convert this qualifying dominance into a race victory. Tyre degradation has been Red Bull's Achilles' heel in 2031, and Barcelona's abrasive surface—particularly at Turn 9 and the final sector—will test the RB22's long-run pace. 'We've done our homework,' Horner said. 'The long-run sims looked strong, but you never really know until Sunday afternoon.'\n\nAntonelli, meanwhile, will start from fifth, having been caught out by a snap of oversteer at Turn 10 on his final Q3 run. The championship leader's 1:12.364 was nearly seven-tenths off Verstappen's pace, raising questions about whether Audi's high-downforce setup philosophy — so effective at street circuits and slower venues — is fundamentally mismatched to Barcelona's high-speed demands. For a paddock that has grown accustomed to Antonelli's dominance, seeing the championship leader struggle is a reminder that Formula 1 punishes even the slightest setup miscalculation.",
     "reporterQuote": "The PR departments want you to think Piastri and Antonelli were best friends, but I saw the telemetry from 2027—they loathed losing to each other. Now look at the grid. Carlos Sainz is wasting his twilight years at Williams, while Mercedes is content fighting for minor points with Tsunoda and Vesti. The sport needs its teeth back.",
-    "image": "Images/Latest/RedBull/Car on track (1).webp"
+    "image": "Images/Latest/RedBull/Car on track (3).jpg"
   },
   {
     "section": "Latest",
@@ -426,7 +426,7 @@ const PADDOCK_DATA = {
     "publication": "Tokyo Turbo / F1 Social TV",
     "content": "Frederik Vesti, the 29-year-old Danish driver who has spent the better part of three seasons living in Yuki Tsunoda's shadow at Mercedes, decided Barcelona was the perfect place to remind everyone he exists. And how. P3 in qualifying, just 0.190s off Verstappen's pole time, and a staggering 0.880 seconds ahead of his Mercedes teammate Tsunoda, who could only manage P9.\n\nLet that sink in. Vesti — the driver that much of the paddock had written off as a solid-but-unspectacular number two — split the two Ferraris and planted himself firmly on the second row of the grid. If you didn't have Vesti on your Barcelona bingo card, you're not alone.\n\n'The car just felt connected from the first run in Q1,' Vesti said, barely suppressing a grin. 'We made some setup changes after FP3 that transformed the balance through the high-speed corners, and from that moment I knew we had something special.' Something special indeed — the kind of session that changes careers.\n\nVesti's sector splits tell the story of a driver who found the sweet spot. He was second fastest in Sector 1 (the high-speed sweepers through Turns 3 and 4) and third fastest in Sector 2 — the sector that rewards corner exit traction onto the long back straight. Only in Sector 3, the tight technical section through the final two corners, did he lose time to the Red Bulls. His mini-sector time through Turn 14-15 was particularly impressive, suggesting a driver who has finally unlocked the Mercedes' unpredictable rear end.\n\nTsunoda, meanwhile, had a session to forget. The 31-year-old struggled with front-tyre warm-up throughout qualifying, a problem that has plagued his Mercedes W15 at high-speed circuits all season. His Q3 lap of 1:12.759 was his worst of the session, coming after a mistake at Turn 5 that cost him the best part of two-tenths. 'I just couldn't get the tyres in the window,' Tsunoda admitted. 'Fred did an amazing job, and I need to understand why I couldn't match him today.'\n\nFor Mercedes team principal Toto Wolff, Vesti's performance is vindication of the team's much-criticized driver development program. 'Fred has been quietly building his confidence all season,' Wolff said. 'Today is proof that when we give him a car that responds to his feedback, he can compete with anyone on the grid.' The question now is whether Vesti's one-lap pace can translate into Sunday race pace — a question that could define the second half of Mercedes' season.",
     "reporterQuote": "Oscar! Kimi! I brought you both a cake to celebrate your 49 shared 1-2 finishes. Oscar, since you moved to Ferrari, you only get the crumbs. Kimi, you have to share yours with Doriane now. No fighting on camera, please!",
-    "image": "Images/Latest/Generic/On track (6).png"
+    "image": "Images/Latest/Generic/WinCelebration (1).png"
   },
   {
     "section": "Analysis",
@@ -437,7 +437,7 @@ const PADDOCK_DATA = {
     "publication": "The Technical Edge (UK)",
     "content": "Kimi Antonelli's fifth-place qualifying result for the Spanish Grand Prix is his worst starting position of the 2031 season. The data reveals exactly why the championship leader struggled — and it has less to do with driver error and more to do with Audi's setup philosophy.\n\nLooking at the telemetry overlay between Antonelli's Q3 lap and Verstappen's pole time, the picture is clear. Antonelli lost 0.312 seconds in Sector 1 alone — the high-speed section from Turn 1 through Turn 5. The Audi's high-downforce rear wing configuration, so effective at street circuits like Monaco and Baku, becomes a liability at a circuit that demands low drag for the long straights and stable high-speed cornering.\n\nBreaking down the losses by corner:\n\n- Turn 3 (flat-out right-hander): Antonelli entry speed 267 km/h vs. Verstappen's 272 km/h — a 5 km/h deficit that cost 0.087s\n- Turn 4-5 complex (medium-speed left-right): Antonelli lost another 0.103s through suboptimal corner entry rotation\n- Turn 9 (high-speed right): The Red Bull carried 4 km/h more through this critical corner, gaining 0.071s\n- Turn 10: Antonelli's snap of oversteer, while dramatic on camera, only cost approximately 0.045s — far less than the structural setup deficit\n\nThe Turn 10 moment has dominated post-qualifying coverage, and Antonelli himself described it as 'a mistake that cost me a couple of tenths.' But the data suggests otherwise. Even without the oversteer snap, Antonelli's projected lap time would have been approximately 1:12.319 — still 0.630s off Verstappen's benchmark. The fundamental issue is not driver error but aerodynamic philosophy.\n\nAudi's setup choice is understandable. The team arrived in Barcelona leading both championships and opted for a conservative, high-downforce configuration that guaranteed race-pace tyre preservation at the expense of outright qualifying performance. It's the same philosophy that delivered Antonelli's seven wins this season. But Barcelona's unique character — a circuit that combines high-speed corners with long straight sections — punishes that approach more severely than other venues.\n\nThe championship context is critical here. Antonelli leads Verstappen by 47 points with 11 races remaining. Finishing P3 or P4 on Sunday, even if Verstappen wins, represents acceptable damage in a title fight. Starting from P5, with the long run to Turn 1 offering overtaking opportunities, Antonelli's race pace — historically his greatest strength — could compensate for the qualifying shortfall. If Antonelli can minimize the points damage this weekend, the Barcelona setup gamble will be remembered as a strategic victory rather than a qualifying failure.",
     "reporterQuote": "F1 is an engineering championship decided by drivers, not the other way around. If you look at the 2027 overlay, Audi's drag-reduction was the real champion. Antonelli just executed the simulations perfectly.",
-    "image": "Images/Analysis/Generic/Engine (4).jpg"
+    "image": "Images/Analysis/Generic/Car tire (1).jpg"
   },
   {
     "section": "Behind The Scenes",
@@ -448,7 +448,7 @@ const PADDOCK_DATA = {
     "publication": "Apex International",
     "content": "George Russell has spent 158 Grands Prix proving he belongs at the sharp end of the grid. At a Williams team that has spent most of the 2031 season mired in midfield mediocrity, the 33-year-old British driver produced a qualifying lap that deserved a far better car. P7, with a time of 1:12.443 — just 0.754s off Verstappen's pole — and a clear three-tenths faster than his Williams teammate Carlos Sainz in P13.\n\nRussell's Q3 lap was a study in maximizing machinery that shouldn't be in the top ten. His entry speed through Turn 9 was exceptional, carrying 2 km/h more than the Ferraris through the high-speed right-hander, and his exit onto the back straight was perfectly judged — generating a trap speed of 338 km/h that allowed him to defend against the factory machinery behind him.\n\nThe contrast with Sainz is instructive. The 38-year-old Spaniard, a 341-race veteran who has won Grands Prix for Red Bull, Audi, and now plies his trade at Williams, could only manage P13 with a 1:13.359 — nearly a second slower than his teammate. Sainz's struggle underlines the gulf that has opened within the Williams garage, where Russell's technical feedback and setup preferences have been prioritized by a team desperate for points.\n\nWilliams' data infrastructure has been a running sore all season. The team's simulation correlation between wind tunnel and track is the worst on the grid, with an average discrepancy of 8.7% — compared to Audi's industry-leading 2.1%. Yet Russell has managed to extract performance through old-fashioned driver feedback and setup experimentation. 'George has a gift for understanding what the car needs,' Williams' head of vehicle performance admitted. 'He'll try things on the setup sheet that the data says shouldn't work, and then he goes out and makes them work.'\n\nRussell's P7 is the latest chapter in a quietly impressive season. With 44 points to Sainz's 6, he has single-handedly lifted Williams to sixth in the constructors' championship — a position their car's pace doesn't merit. If Williams can deliver even a modest upgrade package for the second half of the season, Russell's Barcelona performance suggests there's untapped potential in the FW47 that a more competent team would have found months ago.",
     "reporterQuote": "Antonelli is a phenomenal talent, yes, but let's not pretend he didn't inherit a spaceship. If you want to see a true masterclass of modern driving, look at Piastri dragging that Ferrari into a title fight, or Verstappen still extracting wins out of a Red Bull that hasn't been the class of the field in years.",
-    "image": "Images/Behind The Scenes/Generic/Tireshot (1).jpg"
+    "image": "Images/Behind The Scenes/Generic/garage (1).jpg"
   },
   {
     "section": "Standings Watch",
@@ -459,7 +459,7 @@ const PADDOCK_DATA = {
     "publication": "The Paddock Chronicle",
     "content": "Qualifying for the Spanish Grand Prix has reshaped the championship narratives heading into Sunday. Here is the full assessment of who gained, who lost, and what it all means for the title fight.\n\nWINNER: MAX VERSTAPPEN. His first pole of the season — and the manner of it — suggests Red Bull has finally unlocked the setup key that has eluded them since pre-season testing. A 0.155s gap to teammate Bearman confirms this wasn't a one-lap wonder; the RB22 has genuine pace at a circuit that rewards aerodynamic efficiency. Verstappen starts 47 points behind Antonelli in the championship. A win on Sunday cuts that to 39, and with 11 races remaining, the psychological shift of a dominant weekend could be worth more than the points alone.\n\nWINNER: FREDERIK VESTI. P3 is a career-defining result for the Danish driver who has endured two-and-a-half seasons of being dismissed as Mercedes' second-choice. His 0.880s gap to Tsunoda raises uncomfortable questions about which driver truly deserves the team's development focus. Vesti's mini-sector data shows genuine improvement in the high-speed corners — the area that has historically separated him from the elite group.\n\nLOSER: KIMI ANTONELLI. P5 is not a disaster in isolation, but the 0.675s gap to Verstappen is the largest qualifying deficit the championship leader has suffered all season. Audi's conservative setup choice — prioritizing race pace over qualifying performance — is defensible in championship context, but it cedes the psychological advantage to Red Bull at a critical juncture of the season. Antonelli's recovery drive on Sunday will be his most important race of 2031 so far.\n\nLOSER: YUKI TSUNODA. P9, 0.880s behind his teammate Vesti, is Tsunoda's worst qualifying performance relative to a teammate since joining Mercedes in 2029. The 31-year-old's struggles with front-tyre warm-up have become a recurring pattern at high-speed circuits, and Mercedes' engineers must find a solution before the team loses confidence in its de facto number one driver.\n\nMIDFIELD WATCH: Lance Stroll's P8 for VCARB continues a quietly excellent season for the Canadian — his eighth top-ten qualifying result of 2031. Theo Pourchaire's P11 for McLaren (just 0.020s from Q3) suggests the French driver is extracting performance from a car that doesn't deserve to be there. And at the back, Pierre Gasly's P17 for Kick Sauber — ahead of both Alpines — shows the veteran Frenchman remains competitive even in the grid's most difficult machinery.\n\nThe championship picture remains unchanged in terms of points, but the momentum has shifted. Barcelona is the kind of circuit where car performance is laid bare — the high-speed corners don't lie, and neither do the lap times. Red Bull has the edge. Whether they can convert it into a race victory that reshapes the title fight will define the narrative heading into the summer break.",
     "reporterQuote": "The PR departments want you to think Piastri and Antonelli were best friends, but I saw the telemetry from 2027—they loathed losing to each other. Now look at the grid. Carlos Sainz is wasting his twilight years at Williams, while Mercedes is content fighting for minor points with Tsunoda and Vesti. The sport needs its teeth back.",
-    "image": "Images/Standings Watch/Generic/Screenshot 2026-07-01 133309.png"
+    "image": "Images/Standings Watch/Generic/Screenshot 2026-07-01 133300.png"
   },
   {
     "section": "Analysis",
@@ -470,7 +470,7 @@ const PADDOCK_DATA = {
     "publication": "The Technical Edge (UK)",
     "content": "Max Verstappen started the Spanish Grand Prix from 22nd and last position. Sixty-six laps later, he crossed the line in fifth, having completed 16 overtakes, set a top-three sector time in every sector, and gained 17 positions — the most of any driver on the grid. The data tells the story of a four-time world champion operating at a level that simply outstrips the machinery beneath him.\n\nVerstappen's charge began before the first corner. By the end of lap 1, he had already gained five positions, slicing through the backmarkers with surgical precision. The key moment came at Turn 1 on lap 3, where he dispatched both Haas cars in one move, carrying 12 km/h more entry speed than Mick Schumacher ahead of him.\n\nHis sector times tell the story of a driver extracting everything from the RB22. Verstappen was fastest in Sector 2 (the long back straight and chicane) on laps 7, 12, and 19, despite carrying a significant straight-line speed disadvantage. His ability to carry corner speed through Turn 9 — where he was consistently 3-4 km/h faster than the midfield cars he was passing — was the key differentiator.\n\nThe telemetry reveals that Verstappen's tyre management in the wet was exceptional. While the midfield drivers around him were losing 1.5-2 seconds per lap to graining, Verstappen's lap time degradation was just 0.8 seconds over the same stint length. This allowed him to double-stack his overtakes, passing multiple cars in a single lap rather than spending laps setting up a pass.\n\nBy lap 20, Verstappen was already in the top ten. By lap 35, he had dispatched Esteban Ocon, Theo Pourchaire, and Frederik Vesti in the space of seven laps — a rate of overtaking that has no statistical parallel in the 2031 season. His final overtake, on Lance Stroll at Turn 1 on lap 52, was the signature moment: a dummy to the inside that froze Stroll, followed by a cutback to the outside that left the VCARB driver with no defense.\n\nThe championship implications are significant. Verstappen's recovery from 22nd to 5th earned him 10 points — a damage limitation exercise that keeps him 51 points behind Antonelli with 11 races remaining. But the question the data raises is uncomfortable for Red Bull: why was Verstappen at the back in the first place? A grid penalty for a component change — the team's fourth power unit element of the season — suggests reliability concerns that could prove decisive in a title fight measured in tenths.",
     "reporterQuote": "F1 is an engineering championship decided by drivers, not the other way around. If you look at the 2027 overlay, Audi's drag-reduction was the real champion. Antonelli just executed the simulations perfectly.",
-    "image": "Images/Analysis/Generic/car front wing (1).jpg"
+    "image": "Images/Analysis/Generic/car rear wing (1).webp"
   },
   {
     "section": "Behind The Scenes",
@@ -481,7 +481,7 @@ const PADDOCK_DATA = {
     "publication": "Équipe Vitesse (France)",
     "content": "Finally. After 13 rounds of heartbreak, mechanical failures, and cruel luck, Alpine has scored its first point of the 2031 season — and it was delivered by a driver who refused to accept the narrative that the French manufacturer belongs at the back of the grid. Franco Colapinto's drive from 16th to 10th in treacherous wet conditions at Barcelona was a masterclass in opportunism, racecraft, and sheer bloody-mindedness.\n\nThe numbers are staggering: 15 overtakes and 23 defensive maneuvers — the latter being the most of any driver on the grid. Colapinto spent the final 20 laps under relentless pressure from Pierre Gasly's Kick Sauber, yet he never cracked. His defensive line through Turn 10, the tight right-hander that leads onto the back straight, was textbook — he positioned his Alpine so precisely that Gasly, despite having a demonstrably faster car, could never get alongside.\n\n'I could hear him in my mirrors for the last 15 laps,' Colapinto said, exhaustion and elation mixing in his voice. 'But I told myself that this team has worked too hard for too long for me to give that position away. That point belongs to every single person in the garage who has never stopped believing.'\n\nThe significance for Alpine cannot be overstated. The team has endured a torrid 2031 season, with Zane Maloney and Colapinto struggling in machinery that has often been the slowest on the grid. Zero points through 12 rounds had led to whispers about the team's long-term future in the sport. This single point — lifting Alpine above the dreaded zero column — could be the psychological turning point the team needs.\n\nFor Colapinto, the performance is vindication of his place on the grid. The Argentine driver, who has often been overshadowed by the narrative surrounding his teammate Maloney, produced the kind of wet-weather drive that builds a career. His 23 defensive maneuvers without penalty are a testament to his spatial awareness and discipline — qualities that the sport's data analysts value far more highly than headline-grabbing overtakes.\n\nAlpine team principal Bruno Famin was visibly emotional after the race. 'This is what this team is about,' he said. 'We never gave up, and Franco drove like a lion. This is the start of our season.' With 11 races remaining and a car that finally seems to be responding to setup changes, Alpine may yet climb off the bottom of the standings.",
     "reporterQuote": "The paddock forgets that Esteban Ocon is a proven race winner who has survived 290 Grands Prix in mostly substandard machinery. If Aston Martin gave him the resources they waste on others, he would be fighting Antonelli.",
-    "image": "Images/Behind The Scenes/Generic/garage (3).png"
+    "image": "Images/Behind The Scenes/Generic/garage (2).png"
   },
   {
     "section": "Analysis",
@@ -503,7 +503,7 @@ const PADDOCK_DATA = {
     "publication": "Apex International",
     "content": "The Spanish Grand Prix has fundamentally altered the championship landscape. Red Bull Racing now leads the constructors' championship with 408 points — 128 clear of a tied Ferrari and Audi at 280 apiece. In the drivers' championship, Kimi Antonelli's lead over Max Verstappen has shrunk to 51 points after the Dutchman's remarkable recovery drive from 22nd to 5th.\n\nCONSTRUCTORS: RED BULL PULLS AWAY\nRed Bull's 408 points represent a 67-point swing in their favor over the past two races. The combination of Bearman's win and Verstappen's damage limitation has given Christian Horner's team a buffer that looks increasingly unassailable. More significantly, Ferrari has drawn level with Audi at 280 points — a remarkable achievement for a team that was written off at the start of the season. Audi's slump from championship leaders to third in the space of two rounds raises serious questions about their development trajectory.\n\nDRIVERS: ANTONELLI'S LEAD SLIPS\nAntonelli's P3 finish was damage limitation in the truest sense — he lost ground to Verstappen (who gained 10 points) and Bearman (who gained 25), but still extended his overall points tally to 275. The championship leader now has a 51-point gap to Verstappen and a 91-point gap to Bearman. With 11 races remaining, the mathematical equation still favors Antonelli, but the momentum has clearly shifted.\n\nTHE MIDFIELD RACE\nLance Stroll's P7 has lifted VCARB to 72 points, cementing fifth in the constructors' standings. Theo Pourchaire's P9 for McLaren scored the Woking team's first points in three rounds and lifts them to seventh overall. And at the back, Franco Colapinto's heroic P10 has finally put Alpine on the board — a single point that could be worth millions in prize fund distribution.\n\nBARCELONA VERDICT\nThe Spanish Grand Prix confirmed what many in the paddock suspected: that Red Bull's wet-weather package is the class of the field, and that Audi's development stagnation is becoming a genuine concern. With Ferrari now level on points with the German manufacturer, the constructors' battle for second could be the defining narrative of the second half of the season. For Red Bull, the question is less about whether they can win the constructors' title and more about whether they can support Verstappen's challenge to Antonelli's drivers' crown.",
     "reporterQuote": "Antonelli is a phenomenal talent, yes, but let's not pretend he didn't inherit a spaceship. If you want to see a true masterclass of modern driving, look at Piastri dragging that Ferrari into a title fight, or Verstappen still extracting wins out of a Red Bull that hasn't been the class of the field in years.",
-    "image": "Images/Standings Watch/Generic/Screenshot 2026-07-01 133240.png"
+    "image": "Images/Standings Watch/Generic/Screenshot 2026-07-01 132617.png"
   },
   {
     "section": "Latest",
@@ -514,7 +514,7 @@ const PADDOCK_DATA = {
     "publication": "Il Cavallino Quotidiano (Italy)",
     "content": "At last, the stars have aligned for the Scuderia. Oscar Piastri's masterful drive to second place at Barcelona — combined with Charles Leclerc's solid fourth — has lifted Ferrari level with Audi in the constructors' championship at 280 points apiece. For a team that began the season 110 points behind the German manufacturer, this is nothing short of a revival.\n\nPiastri's performance in the wet was a study in controlled aggression. Starting third, he shadowed Bearman through the early laps, never quite close enough to challenge but never far enough behind to lose sight. When the rain intensified mid-race, Piastri found an extra gear, matching Bearman's sector times through the high-speed sections while managing his tyres with the precision that has become his trademark at Ferrari.\n\n'The car was fantastic in the wet,' Piastri said. 'We've made some setup changes after qualifying that transformed the balance, and in those conditions, driver confidence is everything. I could push when I needed to.' His fastest lap of 1:17.547 came on lap 52, proving that the Ferrari had pace in reserve even after 50 laps of racing.\n\nLeclerc's fourth place, while less dramatic, was equally important. The Monegasque driver has now outscored his teammate in three of the past five races, amassing 122 points to Piastri's 158. The dynamic within the Ferrari garage — where Piastri is the designated title contender and Leclerc the experienced support — is working precisely as Vasseur intended.\n\nThe constructors' standings now tell a fascinating story. Red Bull leads with 408, but Ferrari and Audi are deadlocked at 280. For a team that hasn't won a constructors' championship since 2008, being level with the dominant force of the past four seasons is a validation of Vasseur's patient rebuilding. The question now is whether Ferrari can sustain this trajectory through the second half of the season and mount a genuine challenge for the title that has eluded Maranello for 23 years.",
     "reporterQuote": "Oscar Piastri did not just change teams in 2029; he accepted a holy crusade. To watch him battle the robotic Audi machine is to watch art fight a factory. Leclerc has had his time; Maranello belongs to the Australian now.",
-    "image": "Images/Latest/Ferrari/Car on track (6).jpg"
+    "image": "Images/Latest/Ferrari/Car on track (5).jpg"
   },
   {
     "section": "Latest",
@@ -536,7 +536,7 @@ const PADDOCK_DATA = {
     "publication": "Tokyo Turbo / F1 Social TV",
     "content": "Oliver Bearman sat down with Tokyo Turbo's Mimi Takahashi after his stunning wet-weather victory at Barcelona — his second win of the 2031 season — to talk about growing up at Red Bull, living in Verstappen's shadow, and whether he's ready to fight for a championship.\n\nMIMI: Ollie! Two wins in a season! The last time a Red Bull driver other than Max won multiple races in a year was... well, never, really. How does that feel?\n\nBEARMAN: (laughs) You know, I hadn't thought about it that way. It feels amazing, honestly. The Interlagos win was special because it was my first — the rain, the chaos, the emotion. But Barcelona feels different. It feels like a statement. I led every lap. I controlled the race from the front. That's the kind of win that changes how people see you.\n\nMIMI: You mention the rain — because apparently you Brits can't go a single interview without mentioning the weather. But seriously, you looked more comfortable in those conditions than anyone. What's the secret?\n\nBEARMAN: Honestly? The GB3 championship. I did two full seasons in British cars in the rain. When you grow up racing at Silverstone in November, you either learn to feel the grip through the seat or you go home. Today felt like those days — just with a lot more downforce and a lot more at stake.\n\nMIMI: Now the hard question. Max started from P22 and drove through the field to P5. He's the four-time champion, the guy with 85 wins, the driver this team has been built around for a decade. Do you look at that and think 'I need to match that,' or 'I need to beat that'?\n\nBEARMAN: (long pause) I think... I need to be my own driver. Max is the greatest qualifier in the history of this sport. I'm never going to out-qualify him every weekend. But I can race him. I can manage tyres better than him in certain conditions. I can win races he can't win because of where he starts. The team is big enough for both of us.\n\nMIMI: Speaking of the team — Christian Horner said after the race that you're 'no longer a rookie finding your feet.' Does that pressure feel different now?\n\nBEARMAN: The pressure is always there. But it's different now. Before, I was trying to prove I belonged. Now I'm trying to prove I can lead. Those are very different things. I'm not just a teammate anymore — I'm a race winner, and that changes the conversations you have with the engineers, the strategy calls you get, everything.\n\nMIMI: Final question — Antonelli leads the championship by 51 points. Can you still catch him?\n\nBEARMAN: Kimi is having an incredible season — seven wins is extraordinary. But there are 11 races left, and we're getting stronger. If we can take this Barcelona form to the next few circuits... watch this space.",
     "reporterQuote": "Oscar! Kimi! I brought you both a cake to celebrate your 49 shared 1-2 finishes. Oscar, since you moved to Ferrari, you only get the crumbs. Kimi, you have to share yours with Doriane now. No fighting on camera, please!",
-    "image": "Images/Interviews/RedBull/BearmanInterview (4).jpg"
+    "image": "Images/Interviews/RedBull/BearmanInterview (5).jpg"
   },
   {
     "section": "Interviews",
@@ -547,7 +547,7 @@ const PADDOCK_DATA = {
     "publication": "F1 Grid Unlocked (Digital & Social Media)",
     "content": "Doriane Pin arrived in Formula 1 carrying a weight no driver has ever carried before. As the first female driver in the sport's modern era, the 23-year-old Audi rookie has spent the first half of her debut season under a microscope that most drivers never experience. With 5 points from 13 races, the numbers don't tell the full story of a season that has been equal parts brutal education and quiet progress.\n\nCHLO: Doriane, let's start with the obvious — you're the first woman to race in Formula 1. Every time you step into the car, you're making history. Does that feel like a burden or a privilege?\n\nPIN: It's both, honestly. I'm incredibly proud to be here, and I know what it means for young girls watching around the world. But when I'm in the car, I'm not thinking about history — I'm thinking about braking points and tyre temperatures and trying not to get lapped by my teammate. The pressure is enormous, but it's the same pressure every driver feels. The difference is that my mistakes get analyzed in a different way.\n\nCHLO: Speaking of your teammate — Kimi Antonelli is on track for his fifth world championship. What's it like being in the same garage as a generational talent?\n\nPIN: (laughs) Humbling. Kimi is operating at a level I can't currently comprehend. I look at his telemetry after every session, and the things he does with the car — the way he manages rear tyre slip through Turn 3, the entry speed he carries into the high-speed corners — it's like watching a master at work. I ask him questions, and he's incredibly generous with his time. But the gap is still huge, and I'm realistic about how long it takes to close it.\n\nCHLO: You've scored 5 points this season — including a P10 at Monaco that had the whole paddock emotional. What's been your highlight so far?\n\nPIN: Monaco, without question. That was the day I felt like I belonged. The car was incredible, I qualified P8, and I held off Ocon for 15 laps to finish P10. Crossing the line, I just sat there for a moment and thought 'I can do this.' Those are the moments you hold onto during the hard weekends.\n\nCHLO: What needs to improve for the second half of the season?\n\nPIN: Everything. My one-lap pace needs to come up — I'm losing too much in qualifying compared to Kimi. My race starts need work. My consistency over a full stint. The list is long. But I'm not afraid of the work. I knew when I signed this contract that I was stepping into the deep end. The question is whether I can learn to swim before the season ends. And I'm determined to prove that I can.",
     "reporterQuote": "Can we talk about Kimi Antonelli? 69 wins at 24 years old! The tech-boomers want to credit the Audi factory, but Kimi is dragging that car to P1 in 2031. Also, keep your eyes on Pourchaire—McLaren is cooking something special, and he's the one to deliver it.",
-    "image": "Images/Interviews/Audi/PinInterview (5).jpg"
+    "image": "Images/Interviews/Audi/PinInterview (3).jpg"
   },
   {
     "section": "Standings Watch",
@@ -558,7 +558,7 @@ const PADDOCK_DATA = {
     "publication": "The Technical Edge (UK)",
     "content": "At the midpoint of the 2031 season, we rate every driver on the grid on a 1.0-10.0 scale — measuring performance relative to machinery, consistency, racecraft, and head-to-head battles. A score of 10.0 is a perfect season; 7.0 is the grid average; 8.5 and above is elite.\n\n--- TOP 5 ---\n\n1. KIMI ANTONELLI (Audi) — 9.5\nSeven wins from 13 races, championship leader by 51 points, and operating at a level that borders on the absurd. Antonelli's weakness is almost impossible to find: his tyre management is the best on the grid, his qualifying pace is lethal, and his wet-weather feel has improved markedly since 2029. The only blemish is Barcelona qualifying — a rare off-weekend that cost him a front-row start. His qualifying head-to-head against teammate Pin stands at 13-0. The score would be a 10.0 if he hadn't shown a hint of vulnerability. He's human after all.\n\n2. MAX VERSTAPPEN (Red Bull Racing) — 9.3\nThe four-time champion is having a season that statisticians will study for years. His Barcelona recovery drive — 22nd to 5th with 16 overtakes — is the single best individual performance of 2031. The RB22 is not the fastest car on the grid, yet Verstappen has 224 points and three wins. His qualifying head-to-head against Bearman (8-5) shows he still has the edge, but the gap is narrowing. If Verstappen had Antonelli's machinery, the championship would already be decided.\n\n3. OLIVER BEARMAN (Red Bull Racing) — 9.0\nTwo wins, a front-row lockout in Barcelona qualifying, and a growing reputation as a wet-weather specialist. Bearman has outqualified Verstappen five times this season — more than any teammate in the Dutchman's career. His racecraft has matured immensely, and his Barcelona performance — leading every lap from pole — showed a champion's composure. The gap to Verstappen is closing faster than anyone expected.\n\n4. OSCAR PIASTRI (Ferrari) — 8.5\nThe Australian has been the model of consistency: points in every round, a podium finisher in eight of 13 races, and the catalyst for Ferrari's resurgence. His move to lead the Scuderia has been vindicated by results. Piastri's qualifying advantage over Leclerc (8-5) and his superior race pace make him comfortably Ferrari's number one. If the SF-25 gains another tenth over the break, he's a title contender.\n\n5. LANCE STROLL (VCARB) — 8.2\nThe most improved driver on the grid. Stroll's Barcelona drive — 21st to 7th with 16 overtakes — was the kind of performance that rewrites narratives. His qualifying head-to-head against Hadjar (10-3) is the most dominant intra-team margin on the grid. With 61 points in VCARB machinery, Stroll is extracting performance that the data says shouldn't be there. At 32 and with 301 Grands Prix behind him, he's having his best season by every metric.\n\n--- THE REST ---\n\n6. George Russell (Williams) — 8.0 | 7. Charles Leclerc (Ferrari) — 7.8 | 8. Yuki Tsunoda (Mercedes) — 7.5 | 9. Frederik Vesti (Mercedes) — 7.2 | 10. Franco Colapinto (Alpine) — 7.0 | 11. Theo Pourchaire (McLaren) — 7.0 | 12. Mick Schumacher (Haas) — 6.8 | 13. Esteban Ocon (Aston Martin) — 6.5 | 14. Carlos Sainz (Williams) — 6.2 | 15. Liam Lawson (Haas) — 6.0 | 16. Isack Hadjar (VCARB) — 5.8 | 17. Logan Sargeant (Kick Sauber) — 5.5 | 18. Pierre Gasly (Kick Sauber) — 5.2 | 19. Doriane Pin (Audi) — 5.0 | 20. Arvid Lindblad (Aston Martin) — 4.8 | 21. Vittorio Dai (McLaren) — 4.5 | 22. Zane Maloney (Alpine) — 4.5\n\nThe rankings confirm what the standings suggest: the top five are operating in a different league. But the midfield is tighter than ever — a testament to the depth of talent on the 2031 grid.",
     "reporterQuote": "F1 is an engineering championship decided by drivers, not the other way around. If you look at the 2027 overlay, Audi's drag-reduction was the real champion. Antonelli just executed the simulations perfectly.",
-    "image": "Images/Standings Watch/Generic/Screenshot 2026-07-01 133248.png"
+    "image": "Images/Standings Watch/Generic/Screenshot 2026-07-01 133240.png"
   },
   {
     "section": "Analysis",
@@ -569,7 +569,7 @@ const PADDOCK_DATA = {
     "publication": "Apex International",
     "content": "Beyond the points table lies a deeper question: which teams are truly performing at their potential? Our mid-season team power rankings rate every constructor on a 1.0-10.0 scale, factoring in car performance, driver execution, development rate, and strategic competence.\n\n--- TOP 3 ---\n\n1. RED BULL RACING — 9.2\nThe constructors' leaders with 408 points deserve the top spot, but the margin is narrower than the table suggests. Red Bull's RB22 is not the class of the field in pure pace — its straight-line speed deficit has been well-documented — but the team's ability to maximize its package in race conditions is unmatched. The emergence of Oliver Bearman as a genuine second weapon alongside Verstappen has transformed their season. At circuits where the RB22's high-downforce philosophy works — Monaco, Barcelona, Silverstone — they are peerless. The strategic calls have been sharp, pit stops have been consistent, and the development pipeline — despite aerodynamic regulation constraints — has kept them ahead of Ferrari's charge.\n\n2. FERRARI — 8.8\nFerrari's resurgence is the story of the season. Level with Audi at 280 points in the constructors' championship, the Scuderia has closed a gap that stood at 110 points twelve rounds ago. The SF-25 is the most improved car on the grid, gaining an estimated 0.35 seconds per lap through a series of well-executed upgrades. Frederic Vasseur's patient leadership has created a culture where drivers and engineers collaborate rather than blame — a stark contrast to the toxic environment that plagued the team in earlier years. Piastri's arrival has been the catalyst, but the entire technical operation deserves credit for transforming a midfield-capable car into a race-winning machine.\n\n3. AUDI — 7.8\nThe four-time defending constructors' champions have slipped to third — tied on points with Ferrari — and the numbers tell a worrying story. Audi's development rate has stagnated: their last major upgrade arrived at Baku, and rival teams have either matched or surpassed them since. The car is still fast — Antonelli's seven wins prove that — but the margin of advantage has evaporated. More concerning is the performance gap between drivers: Antonelli has 275 points to Doriane Pin's 5. While some disparity is expected with a rookie, a 270-point deficit suggests the second car is not being optimized. Audi's strategic calls have also been conservative, and their tyre degradation management — once a superpower — has been matched by Red Bull in recent rounds.\n\n--- THE REST ---\n\n4. Mercedes — 7.2 | 5. VCARB — 6.8 | 6. Williams — 6.5 | 7. McLaren — 5.8 | 8. Aston Martin — 5.5 | 9. Haas — 5.2 | 10. Kick Sauber — 4.5 | 11. Alpine — 3.8\n\nThe second half of the season will test whether Red Bull can sustain its lead, whether Ferrari can continue its trajectory, and whether Audi can rediscover the development magic that delivered four consecutive titles. In a sport where momentum changes in an instant, the only certainty is that the second half will be better than the first.",
     "reporterQuote": "Antonelli is a phenomenal talent, yes, but let's not pretend he didn't inherit a spaceship. If you want to see a true masterclass of modern driving, look at Piastri dragging that Ferrari into a title fight, or Verstappen still extracting wins out of a Red Bull that hasn't been the class of the field in years.",
-    "image": "Images/Analysis/Generic/Engine (4).jpg"
+    "image": "Images/Analysis/Generic/Car tire (2).jpg"
   },
   {
     "section": "Latest",
@@ -580,7 +580,7 @@ const PADDOCK_DATA = {
     "publication": "The Paddock Chronicle",
     "content": "Thirteen rounds complete, eleven to go. The 2031 Formula 1 season has delivered drama, controversy, and a championship battle that no one predicted at the start of the year. Here is where we stand as the paddock prepares for the summer break.\n\nTHE CHAMPIONSHIP PICTURE\nKimi Antonelli leads the drivers' standings with 275 points — a commanding but not unassailable margin of 51 over Max Verstappen. Oliver Bearman's two recent wins have lifted him to third with 184 points, while Oscar Piastri (158) and Yuki Tsunoda (123) round out the top five. In the constructors', Red Bull's 408 points gives them a 128-point buffer over a dead-heat between Ferrari and Audi at 280 apiece.\n\nTHE STORY SO FAR\nAntonelli's seven wins from thirteen races looked like the foundation of another title procession, but the past three rounds have shifted the narrative. Red Bull's revived form — spearheaded by Bearman's breakthrough — has turned a potential walkover into a genuine contest. Ferrari's resurgence, powered by Piastri's consistent brilliance and Leclerc's steady support, has added a third dimension to a title fight that was in danger of becoming one-sided.\n\nTHE SURPRISES\nLance Stroll's career-best season at VCARB has been the midfield's standout story. Franco Colapinto's point for Alpine at Barcelona was a moment of genuine drama. And Doriane Pin's arrival as the sport's first female driver — while statistically modest — has brought a new audience to a sport that desperately needs to grow.\n\nTHE DISAPPOINTMENTS\nAudi's development stagnation is the season's biggest concern. From dominant force to third in the constructors', the German manufacturer has lost its edge at the worst possible time. McLaren's continued anonymity is another frustration — a team with that history and resources should not be fighting for seventh. And at the back, Alpine's single point from 13 races is a return that borders on catastrophic for the French manufacturer.\n\nWHAT TO WATCH IN THE SECOND HALF\nThree narratives will define the remaining rounds: can Red Bull convert its constructors' dominance into drivers' title success for Verstappen? Can Ferrari maintain its trajectory and challenge for its first constructors' title since 2008? And can Audi — a team that has dominated for four seasons — rediscover the form that made them the benchmark of the sport? The answers will define not just the 2031 season, but the competitive order for years to come.",
     "reporterQuote": "The PR departments want you to think Piastri and Antonelli were best friends, but I saw the telemetry from 2027—they loathed losing to each other. Now look at the grid. Carlos Sainz is wasting his twilight years at Williams, while Mercedes is content fighting for minor points with Tsunoda and Vesti. The sport needs its teeth back.",
-    "image": "Images/Latest/Generic/WinCelebration (1).png"
+    "image": "Images/Latest/Generic/WinCelebration (2).png"
   },
   {
     "section": "Analysis",
@@ -591,7 +591,7 @@ const PADDOCK_DATA = {
     "publication": "The Technical Edge (UK)",
     "content": "The championship standings tell one story. The data tells another. Leaked car performance figures from deep within the FIA's technical registry reveal a fascinating disconnect between results and raw machinery — and the numbers explain why the second half of 2031 could look very different from the first.\n\nLet's start with the headline finding: Audi, the four-time defending constructors' champions, has the worst average car part quality on the entire grid. Their parts average rating of 30.3 out of a possible 100 places them below Haas (35.5), Aston Martin (35.7), and even Kick Sauber (35.7). This is not a typo. The team that has dominated Formula 1 for four consecutive seasons is, by this measure, building the lowest-quality car on the grid.\n\nHow is this possible? The answer lies in two factors: Antonelli's extraordinary driving and the Audi power unit's consistent output. Audi's power unit rates 90 for power — competitive with Mercedes and only 10 points behind Red Bull's benchmark — which means the engine is masking severe deficiencies elsewhere. But when you break down the individual part categories, the picture gets worse.\n\nAudi's floor rating of 16.7 is the worst of any team. Their suspension rating of 22.9 is second-worst. Their sidepod rating of 38.8 is dead last. In Formula 1, where every tenth of a second is carved from aerodynamic efficiency and mechanical grip, these are not marginal deficits — they're structural weaknesses that should, in theory, cost Audi between 0.6 and 0.9 seconds per lap compared to a team with Haas-level part quality.\n\nWhich brings us to the real question: How is Antonelli leading the championship? The estimated laptime delta between Audi's 30.3 average and Ferrari's 34.7 average is approximately 0.35 seconds per lap — yet Antonelli has beaten the Ferrari drivers more often than not this season. The conclusion is unavoidable: Antonelli is extracting performance that the car's technical specification does not justify. He is, in the truest sense, outperforming his machinery.\n\nRed Bull's numbers are equally revealing. Their parts average of 34.1 is solid but unspectacular — fifth-best on the grid — yet they lead the constructors' championship by 128 points. The difference is their power unit. Red Bull's 100-rated power unit is the most powerful on the grid, and their fuel efficiency rating of 65 is mid-pack. At power-sensitive circuits, that power advantage is worth an estimated 0.2-0.3 seconds per lap.\n\nHaas presents the most perplexing data point. With an average part quality of 35.5 — the highest on the grid — they should theoretically be fighting for top-five finishes. Their sidepod (52.9), front wing (29.8), and rear wing (29.7) ratings are among the best in the field. So why are they 9th in the constructors' championship with only 13 points? The answer appears to be their Renault power unit, which rates 80 for power — the weakest on the grid. A powerful chassis with an underpowered engine is a contradiction that no amount of aerodynamic efficiency can resolve.\n\nThe implications for the second half of the season are clear. If Audi can close its parts quality gap through a development push — and their floor and suspension ratings suggest the most room for improvement — they could gain 0.4-0.5 seconds per lap without changing the power unit. If they don't, the championship lead that Antonelli has built through sheer talent alone will come under increasing pressure from teams with fundamentally better cars.\n\nFor Ferrari, the data is quietly encouraging. Their 34.7 average part quality is the fourth-best on the grid, and their Ferrari power unit (95 power, 75 fuel efficiency) is the most balanced package. If they can sustain their development rate, the constructors' title — their first since 2008 — is a genuine possibility.\n\nFor Red Bull, the warning is embedded in the numbers. Their chassis quality is not elite. Their fuel efficiency is mediocre. Their dominance is powered by a single number — 100 — and if the regulations close that power advantage, the entire house of cards collapses.",
     "reporterQuote": "F1 is an engineering championship decided by drivers, not the other way around. If you look at the 2027 overlay, Audi's drag-reduction was the real champion. Antonelli just executed the simulations perfectly.",
-    "image": "Images/Analysis/Generic/Engine (2).jpg"
+    "image": "Images/Analysis/Generic/car rear wing (2).jpg"
   },
   {
     "section": "Interviews",
@@ -602,7 +602,7 @@ const PADDOCK_DATA = {
     "publication": "The Paddock Chronicle",
     "content": "I sat down with Antonio Almeida in the Audi motorhome at 8 a.m., before the engineers had even powered up the telemetry servers. The paddock was still quiet. His coffee was black. He knew exactly why I was there.\n\n'You've seen the numbers,' he said. It wasn't a question.\n\nThe numbers, of course, are the car performance data that leaked earlier this week — the FIA technical registry figures that show Audi with the lowest average part quality rating on the grid. A championship-leading team with worse parts than Haas, Aston Martin, and Kick Sauber. The sort of statistic that gets team principals fired if they don't have a good answer.\n\nAlmeida's answer was careful, measured, and entirely characteristic of a man who has spent 15 years in the sport's most pressurized environments.\n\nSTERLING: Antonio, the data says Audi's average part quality is 30.3 — last on the grid. How is that possible for a team that's won four consecutive constructors' titles?\n\nALMEIDA: (long pause) I think the data needs to be understood in context. The way the FIA categorises part quality doesn't always reflect real-world performance correlation. We've made certain development choices — prioritizing race pace correlations over peak qualifying performance — that these ratings don't capture. The car is faster than the sum of its parts.\n\nSTERLING: Forgive me, but that sounds like a diplomatic way of saying the numbers are essentially correct.\n\nALMEIDA: (small smile) I'm saying we know where we are. We've known for some time. These numbers didn't surprise the engineering team.\n\nSTERLING: So how much time are you losing?\n\nALMEIDA: I'm not going to give you a number because I don't think a single number captures the complexity. What I will say is that we've identified specific areas — the floor, the suspension geometry, some cooling packaging inefficiencies — where we can make significant gains. Some of those gains will arrive before the end of this season. The larger step is targeted for 2032.\n\nThis was the moment the interview shifted. Almeida was no longer deflecting — he was laying out a roadmap. And the roadmap says Audi is willing to sacrifice the remainder of 2031 to build a 2032 title contender.\n\nSTERLING: You're already talking about 2032. That suggests you don't believe you can win the constructors' title this season.\n\nALMEIDA: I believe we can win every race we enter. Kimi is driving at a level that transcends the technical specification of the car. But championships are won by teams, not drivers, and we need to give him — and Doriane — a car that can compete on every circuit type. That's what we're building toward.\n\nSTERLING: Kimi Antonelli has seven wins this season in a car you're suggesting isn't good enough. What happens when he stops outperforming the machinery?\n\nALMEIDA: That's exactly why we're investing now. Driver talent masks technical deficits — that's true in every era of this sport. But it masks them temporarily. The regulations don't stand still, rival teams don't stand still, and driver motivation doesn't stand still if they feel the team isn't matching their commitment. We're not going to let that happen to Kimi.\n\nThe interview ran long. Almeida grew more candid as the coffee disappeared. He described a development programme that has been running since April — a complete revision of the floor and sidepod concepts that he claims will address 'the majority' of the performance deficit. He wouldn't confirm a timeline, but sources inside the team suggest a major upgrade package is scheduled for the Singapore round in September.\n\nSTERLING: One last question. The data suggests Haas has the best part quality on the grid. They're ninth in the championship. What does that tell you?\n\nALMEIDA: (laughs) It tells me that part quality ratings are not the same as car performance. It tells me that power unit matters. It tells me that driver matters. And it tells me that if Haas ever puts a competitive engine in that chassis, we should all be worried.\n\nOn that note, he finished his coffee and stood up. The engineers had arrived. The motorhome was filling with the quiet hum of a team that knows exactly how far behind it is — and exactly how far it plans to jump.",
     "reporterQuote": "The PR departments want you to think Piastri and Antonelli were best friends, but I saw the telemetry from 2027—they loathed losing to each other. Now look at the grid. Carlos Sainz is wasting his twilight years at Williams, while Mercedes is content fighting for minor points with Tsunoda and Vesti. The sport needs its teeth back.",
-    "image": "Images/Interviews/Audi/AlmeidaInterview (1).png"
+    "image": "Images/Interviews/Audi/AlmeidaInterview (2).png"
   },
   {
     "section": "Latest",
@@ -613,7 +613,7 @@ const PADDOCK_DATA = {
     "publication": "Tokyo Turbo / F1 Social TV",
     "content": "Oliver Bearman is making a habit of this. The Red Bull driver stormed to sprint pole at Imola with a blistering 1:12.757 — three-tenths clear of Charles Leclerc's Ferrari and a full 0.571 seconds ahead of championship leader Kimi Antonelli. But the story of the session was the man who wasn't there: Max Verstappen, fastest in SQ2, failed to set a time in SQ3.\n\nBearman's lap was a masterclass in high-speed corner management. Through the flat-out Rivazza complex, he carried 3 km/h more than any other driver, exploiting the RB22's high-downforce configuration on a circuit that rewards exactly that philosophy. His sector splits show he gained the most time in the middle sector — the twisty section from Acque Minerali through to the Variante Alta — where he was 0.15 seconds faster than anyone.\n\n'The car just hooked up,' Bearman said. 'Imola is one of those circuits where you need to trust the downforce, and I had that confidence from the first run in SQ1.' His SQ1 time of 1:14.274 was already the benchmark, and he improved by over 1.5 seconds across the three sessions — the largest incremental gain of any driver.\n\nFor Ferrari, the home-adjacent crowd at Imola had plenty to cheer. Leclerc's 1:13.085 was good enough for second, just 0.047 seconds ahead of Piastri, giving the Scuderia a lockout of the second row. The SF-25's high-speed cornering performance — a weakness at the start of the season — has transformed through a series of subtle suspension upgrades.\n\nAntonelli's fourth place (1:13.328) was a solid if unspectacular result for Audi. The championship leader was 0.571 seconds off the pace — a gap that aligns almost exactly with the estimated performance deficit Sarah Jenkins identified in her widely-discussed analysis of Audi's part quality. The correlation between data and track performance is becoming impossible to ignore.\n\nThe biggest question mark hangs over Verstappen. After setting the fastest time in SQ2 (1:14.121), the Dutchman was unable to set a time in SQ3. Team sources suggested a hydraulic issue that forced the team to abort his final run. With the sprint race and Grand Prix qualifying still to come, Verstappen will start the sprint from P10 — a position that limits his points potential and could hand further momentum to Bearman.",
     "reporterQuote": "Oscar! Kimi! I brought you both a cake to celebrate your 49 shared 1-2 finishes. Oscar, since you moved to Ferrari, you only get the crumbs. Kimi, you have to share yours with Doriane now. No fighting on camera, please!",
-    "image": "Images/Latest/RedBull/Car on track (1).webp"
+    "image": "Images/Latest/RedBull/Car on track (2).jpg"
   },
   {
     "section": "Analysis",
@@ -624,7 +624,7 @@ const PADDOCK_DATA = {
     "publication": "The Technical Edge (UK)",
     "content": "Max Verstappen was the fastest driver in SQ2 by 0.255 seconds. In SQ3, he didn't set a single timed lap. The contrast between those two facts tells a story about the fragility that lurks beneath Red Bull's dominant surface — and could have significant implications for the sprint race and Grand Prix weekend.\n\nThe official line from Red Bull is a 'hydraulic system precaution' that forced the team to abort Verstappen's SQ3 run after his out-lap. The data supports this: telemetry from the out-lap shows an anomalous pressure drop in the rear suspension circuit that would have made the RB22 unpredictable through Imola's high-speed chicanes. Team principal Christian Horner described it as 'a conservative decision to protect the power unit for the rest of the weekend.'\n\nThe timing is particularly frustrating for Verstappen given the context of his recent results. After his stunning P22-to-P5 recovery at Barcelona, the Dutchman had been carrying significant momentum into Imola — a circuit where he has multiple previous wins. His SQ2 time of 1:14.121 was the fastest of any driver across any session, suggesting he had the pace to challenge Bearman for sprint pole.\n\nFor Red Bull, the incident raises two concerns. First, reliability issues have been a recurring theme across Verstappen's season — this is the fourth technical problem he has suffered in a competitive session. Second, the gap between the two Red Bull drivers in qualifying is narrowing: Bearman now has sprint pole while Verstappen starts P10. If the car is reliable, Verstappen is still the benchmark. But 'if' is doing a lot of work in that sentence.\n\nThe sprint race will be Verstappen's opportunity to demonstrate recovery pace. Starting P10 on a circuit where overtaking is notoriously difficult — Imola's narrow layout has historically punished drivers who start outside the top six — he will need every ounce of his racecraft to limit the points damage to Bearman and Antonelli ahead of Sunday's main qualifying.",
     "reporterQuote": "F1 is an engineering championship decided by drivers, not the other way around. If you look at the 2027 overlay, Audi's drag-reduction was the real champion. Antonelli just executed the simulations perfectly.",
-    "image": "Images/Analysis/Generic/sidepod (2).jpg"
+    "image": "Images/Analysis/Generic/Engine (3).jpg"
   },
   {
     "section": "Latest",
@@ -635,7 +635,7 @@ const PADDOCK_DATA = {
     "publication": "Il Cavallino Quotidiano (Italy)",
     "content": "The tifosi came to Imola hoping for a Ferrari front row. They left with the next best thing: Charles Leclerc and Oscar Piastri locking out the second row for the sprint race, with Leclerc's 1:13.085 just 0.328 seconds off Bearman's pole time. At a circuit where the scarlet cars have historically struggled — Imola's high-speed kerbs and aggressive traction zones have exposed Ferrari's rear-end instability in previous seasons — this was a statement of progress.\n\nLeclerc looked genuinely emotional after the session. 'The car was alive today,' he said, a rare smile breaking through his usual race-face. 'We've made changes after Barcelona that transformed the high-speed balance, and Imola is the ultimate test of that work. P2 is great but we want more for the main race.' The gap to Bearman is still there — three-tenths over a single lap — but the direction of travel is unmistakably positive.\n\nPiastri, just 0.047 seconds behind his teammate in P3, was characteristically measured. 'Charles got me today — by a tiny margin — but the important thing is that both cars are right there. The sprint race will tell us more about race pace, and that's where we've been strongest all season.' The championship fourth-place driver has now been outqualified by Leclerc 8-6, but his race-day execution remains the class of the team.\n\nFor Frederic Vasseur, the session confirms that Ferrari's development programme is delivering. The SF-25's mid-speed corner performance — a weakness at the start of the season — has been transformed through a revised suspension geometry that improves mechanical grip over the high kerbs that define Imola's character. The team is now tied with Audi in the constructors' championship, and days like this suggest the trajectory continues upward.\n\nThe sprint race offers Ferrari its first opportunity in 2031 to convert qualifying promise into a Saturday result. With both cars inside the top four and Verstappen starting from P10, the chance to score maximum sprint points — and close the gap to Red Bull in the constructors' — is there for the taking.",
     "reporterQuote": "Oscar Piastri did not just change teams in 2029; he accepted a holy crusade. To watch him battle the robotic Audi machine is to watch art fight a factory. Leclerc has had his time; Maranello belongs to the Australian now.",
-    "image": "Images/Latest/Ferrari/Car on track (6).jpg"
+    "image": "Images/Latest/Ferrari/Car on track (1).jpg"
   },
   {
     "section": "Behind The Scenes",
@@ -646,7 +646,7 @@ const PADDOCK_DATA = {
     "publication": "Apex International",
     "content": "George Russell is apparently unaware that the Williams FW47 is not a top-six car. For the fourth time in the past five qualifying sessions, the 33-year-old Brit dragged his machinery into Q3-equivalent territory, securing P6 for the Imola sprint with a 1:13.413 — just 0.656 seconds off Bearman's pole time and ahead of Pourchaire's McLaren, Ocon's Aston Martin, and the works Mercedes of Yuki Tsunoda on pure pace.\n\nThe performance is all the more remarkable given that Russell's teammate Carlos Sainz could only manage P14 in SQ2, a full 0.607 seconds slower. The intra-team gap at Williams has become a chasm: Russell has now outqualified Sainz 12-2 in the 14 competitive sessions this season, and his 44 points to Sainz's 6 tell the story of a driver who is operating on a different plane to his machinery.\n\nRussell's Imola lap was a study in extracting performance from a car that doesn't want to give it. His entry speed through the Villeneuve chicane was exceptional — he carried 2 km/h more than Pourchaire ahead of him — and his exit onto the start-finish straight was perfectly timed, generating a trap speed that allowed him to hold off the McLaren behind.\n\n'The car is what it is,' Russell said, with the weary acceptance of a driver who has long since stopped wishing for upgrades that never come. 'We're maximizing everything we have. Imola is a driver's circuit — it rewards confidence over downforce — and I have confidence in this car's balance even if the raw numbers aren't there.'\n\nFor Williams, the question is increasingly uncomfortable: how much longer can they rely on Russell's individual brilliance to cover for a fundamentally mediocre car? The team's development rate has been the worst in the midfield, and their simulation correlation issues are well-documented. If Russell were to leave — and his contract discussions are rumored to be stalling — the team would plummet. Saturday's sprint offers him another chance to showcase why he deserves better.",
     "reporterQuote": "Antonelli is a phenomenal talent, yes, but let's not pretend he didn't inherit a spaceship. If you want to see a true masterclass of modern driving, look at Piastri dragging that Ferrari into a title fight, or Verstappen still extracting wins out of a Red Bull that hasn't been the class of the field in years.",
-    "image": "Images/Behind The Scenes/Generic/Tireshot (4).png"
+    "image": "Images/Behind The Scenes/Generic/garage (4).png"
   },
   {
     "section": "Standings Watch",
@@ -657,7 +657,7 @@ const PADDOCK_DATA = {
     "publication": "The Paddock Chronicle",
     "content": "Sprint qualifying at Imola served up a session that confirmed some narratives and complicated others. Here is the full assessment.\n\nWINNER: OLIVER BEARMAN. His third consecutive pole-equivalent result across competitive sessions marks him as the form driver of the championship. The gap to teammate Verstappen in qualifying trim is narrowing — Bearman's SQ1 and SQ3 times were both faster than Max's SQ2 benchmark. The intra-team dynamic at Red Bull is about to become the paddock's favorite conversation topic.\n\nWINNER: FERRARI. A front-row lockout for the sprint in all but name. Leclerc and Piastri separated by 0.047 seconds, both within four-tenths of pole. The SF-25's transformation over the past four rounds is statistically the largest performance gain of any team on the grid.\n\nLOSER: MAX VERSTAPPEN. The hydraulic issue that cost him SQ3 is the fourth technical problem of his season. Regardless of the cause, starting P10 for the sprint on a circuit where overtaking is notoriously difficult is a significant blow to his championship momentum. He trails Antonelli by 51 points — every sprint point matters.\n\nLOSER: AUDI. Antonelli's P4, 0.571 seconds off the pace, is consistent with the performance deficit identified in the leaked car performance data. The correlation between Imola — a high-downforce circuit that exposes chassis weaknesses — and Audi's bottom-ranked part quality rating is too precise to dismiss as coincidence. Antonio Almeida's interview promise of a Singapore upgrade cannot arrive soon enough.\n\nLOSER: YUKI TSUNODA. P5 in a Mercedes that Vesti qualified P11 in is a solid result on paper, but 0.596 seconds off Bearman's pace and behind both Ferraris and Antonelli reflects a team that has stagnated in the midfield.\n\nMIDFIELD WATCH: Pourchaire's P7 in the McLaren continues a quietly excellent season — he has now reached the final segment in six of the last eight competitive sessions. Stroll's P8 for VCARB, just 0.070 seconds behind Pourchaire, reinforces his status as the most improved driver on the grid. And Russell's P6 — ahead of both a McLaren and an Aston Martin — is a result that Williams has no right to.",
     "reporterQuote": "The PR departments want you to think Piastri and Antonelli were best friends, but I saw the telemetry from 2027—they loathed losing to each other. Now look at the grid. Carlos Sainz is wasting his twilight years at Williams, while Mercedes is content fighting for minor points with Tsunoda and Vesti. The sport needs its teeth back.",
-    "image": "Images/Standings Watch/Generic/Screenshot 2026-07-01 132626.png"
+    "image": "Images/Standings Watch/Generic/Screenshot 2026-07-01 132635.png"
   },
   {
     "section": "Latest",
@@ -668,7 +668,7 @@ const PADDOCK_DATA = {
     "publication": "F1 Grid Unlocked (Digital & Social Media)",
     "content": "Kimi Antonelli did what Kimi Antonelli does: qualify fourth, win the race. The championship leader's sprint victory at Imola was a masterclass in opportunism and racecraft, converting a P4 starting position into 8 championship points with a decisive move on Oliver Bearman that swung the momentum of the entire weekend.\n\nThe key moment came on lap 8 of the 19-lap sprint. Antonelli had shadowed Bearman through the opening laps, matching the Red Bull's pace through the high-speed Rivazza complex while saving his hybrid deployment for a critical attack. At the Variante Alta chicane, he feigned to the outside, forced Bearman to cover, then cut back underneath — a move that left the Red Bull driver with no defense and sent the Audi section of the crowd into delirium.\n\n'I could see he was struggling with rear degradation through the middle sector,' Antonelli explained. 'The car balance shifted after lap 6, and I knew if I could get close enough through Acque Minerali, I'd have the traction advantage onto the straight. It worked exactly as we planned.'\n\nThe win is Antonelli's first sprint victory of the season and extends his championship lead to 59 points over Verstappen, who endured a nightmare sprint to finish 15th. More importantly, Audi's 8 points from the sprint — combined with Bearman's 7 — have lifted the German manufacturer back ahead of Ferrari in the constructors' standings by 2 points.\n\nBearman, to his credit, was gracious in defeat. 'Kimi was the better driver today. Simple as that. I made a small mistake in the middle sector that cost me the traction I needed to defend, and he was there to punish it. That's what champions do.' The 22-year-old still leads the intra-team battle at Red Bull this weekend, having outqualified Verstappen and finished second to only the championship leader.\n\nFor the tifosi, the sprint offered a mixed afternoon. Leclerc's P3 was a solid result, but Piastri's mysterious drop from P3 to P9 — losing six positions without contact — raised eyebrows across the paddock. Ferrari will need answers before Sunday's Grand Prix qualifying if they hope to maintain their constructors' charge.",
     "reporterQuote": "Can we talk about Kimi Antonelli? 69 wins at 24 years old! The tech-boomers want to credit the Audi factory, but Kimi is dragging that car to P1 in 2031. Also, keep your eyes on Pourchaire—McLaren is cooking something special, and he's the one to deliver it.",
-    "image": "Images/Latest/Audi/Car on track (5).jpg"
+    "image": "Images/Latest/Audi/Car on track (2).jpg"
   },
   {
     "section": "Analysis",
@@ -679,7 +679,7 @@ const PADDOCK_DATA = {
     "publication": "The Technical Edge (UK)",
     "content": "Oscar Piastri started the Imola sprint from P3. He finished P9. There was no contact, no mechanical failure, no strategy error. He simply lost six positions over 19 laps in a car that his teammate Leclerc drove to P3. The data needs to answer a difficult question: what went wrong?\n\nThe telemetry tells a story of rear tyre degradation that appeared suddenly and worsened exponentially. Piastri's lap times on the final 10 laps were an average of 0.7 seconds slower than Leclerc's — a margin that cannot be explained by traffic or track position. The rear-left tyre temperature was consistently 8-10°C higher than Leclerc's, suggesting a setup difference that pushed the balance toward rear over-rotation.\n\nThe critical moment came at the Variante Alta on lap 6, where Piastri's exit oversteer cost him 0.3 seconds and allowed Tsunoda to close within DRS range. From that point, the Mercedes driver was able to attack on every straight, forcing Piastri to defend through corners where he should have been focusing on entry speed. The vicious cycle of defending → overheating tyres → losing more pace → more defending is a familiar one in Formula 1, but seeing it happen to a driver of Piastri's caliber is unusual.\n\nFerrari team principal Frederic Vasseur was measured in his response. 'We need to understand why Oscar's car degraded differently to Charles's. The setup was similar but not identical — Oscar preferred a slightly softer rear anti-roll bar setting that worked in qualifying but may have been a disadvantage over the sprint distance. We'll analyze the data and make adjustments for Sunday.'\n\nThe championship impact is real but not catastrophic. Piastri remains fourth in the drivers' standings with 158 points, but the gap to Bearman in third has stretched to 33 points. In the constructors', Ferrari slipped behind Audi by 2 points — a margin that Piastri's lost positions directly contributed to.\n\nThe immediate concern for Ferrari is psychological. Leclerc has now outscored Piastri in three of the last four competitive sessions, and the narrative of a number one driver emerging at Maranello is growing louder. Piastri's response on Sunday — in Grand Prix qualifying and the main race — will define his second half of the season.",
     "reporterQuote": "F1 is an engineering championship decided by drivers, not the other way around. If you look at the 2027 overlay, Audi's drag-reduction was the real champion. Antonelli just executed the simulations perfectly.",
-    "image": "Images/Analysis/Generic/car rear wing (1).webp"
+    "image": "Images/Analysis/Generic/Engine (4).jpg"
   },
   {
     "section": "Analysis",
@@ -690,7 +690,7 @@ const PADDOCK_DATA = {
     "publication": "The Paddock Chronicle",
     "content": "Max Verstappen started the Imola sprint from 10th. By the end of lap 1, he was 12th. By the chequered flag, he was 15th — ahead of only the Haas cars and the backmarkers. For a four-time world champion who built his reputation on relentless recovery drives, this was not a recovery. This was a collapse.\n\nThe hydraulic issue that prevented Verstappen from setting a time in SQ3 appears to have been a symptom of a deeper problem. Telemetry from the sprint shows anomalous rear suspension behavior through Imola's high-speed chicanes — the RB22's rear height was inconsistent under braking, costing Verstappen confidence and ultimately pace. His lap times were 1.2 seconds slower than Bearman's over the final sector, a deficit that cannot be explained by setup preferences alone.\n\nRed Bull team principal Christian Horner acknowledged the issue post-race. 'We suspected the hydraulic gremlin wasn't fully resolved after qualifying, and the sprint confirmed it. The car was not performing to its potential, and Max was driving with one hand tied behind his back. We'll have a full fix for Grand Prix qualifying.'\n\nThe championship implications are severe. Verstappen scored zero points from the sprint, while Antonelli — the man he is chasing — scored 8. The championship lead has stretched to 59 points. With 10 rounds remaining after Imola, Verstappen needs to outscore Antonelli by an average of 5.9 points per weekend to take the title. For context, his average advantage over Antonelli in clean races this season is just 2.3 points.\n\nBearman's P2 finish adds another layer of complexity for Red Bull. The younger driver has now outscored Verstappen in two consecutive sessions and is establishing himself as the team's form driver. If Verstappen's reliability issues continue, the conversation at Red Bull will inevitably shift from 'when will Max pass Antonelli?' to 'can Ollie beat Max to second in the championship?'\n\nThe mechanics face an overnight race against time. The hydraulic system needs a full replacement — a six-hour job that will test the team's深夜-th shift capacity. If they succeed, Verstappen has a chance to reset on Sunday. If they don't, Imola could be remembered as the weekend the championship slipped away.",
     "reporterQuote": "The PR departments want you to think Piastri and Antonelli were best friends, but I saw the telemetry from 2027—they loathed losing to each other. Now look at the grid. Carlos Sainz is wasting his twilight years at Williams, while Mercedes is content fighting for minor points with Tsunoda and Vesti. The sport needs its teeth back.",
-    "image": "Images/Analysis/Generic/sidepod (1).jpg"
+    "image": "Images/Analysis/Generic/Engine (1).jpg"
   },
   {
     "section": "Behind The Scenes",
@@ -701,7 +701,7 @@ const PADDOCK_DATA = {
     "publication": "Équipe Vitesse (France)",
     "content": "Carlos Sainz has endured a torrid 2031 season. The 38-year-old has been comprehensively outperformed by Williams teammate George Russell, scoring just 6 points to Russell's 44, and has faced increasing speculation about his future in the sport. But the Imola sprint offered a glimpse of the driver who has won Grands Prix for Red Bull and Audi: starting 14th, he gained six positions to finish 8th, scoring his first point since the season opener.\n\n'It's been a long time coming,' Sainz admitted, the relief evident in his voice. 'The car felt connected today in a way it hasn't all season. We made some changes after qualifying that transformed the balance through the high-speed corners, and I could finally push without fighting the car.'\n\nThe data supports his optimism. Sainz's sector times in the final 10 laps were comparable to Russell's — a rarity this season — and his tyre degradation was among the best in the midfield. The Spaniard's defensive driving through the Villeneuve chicane, where he held off Esteban Ocon for six consecutive laps, was a reminder of the racecraft that defined his prime.\n\nFor Williams, the result is a rare moment of parity between their two drivers. Russell's P5 was another excellent result, but Sainz's recovery suggests that the FW47 — inconsistent and difficult to set up — may be rewarding drivers who find the right window rather than simply favoring one style over another.\n\nThe broader question for Williams remains unanswered: why has it taken 14 rounds for Sainz to find competitive pace? The team's data infrastructure issues are well-documented, and Sainz's struggles may reflect a car that is fundamentally difficult to understand rather than a driver in decline. If Imola represents a turning point, Williams could have two scoring drivers for the first time in 2031.",
     "reporterQuote": "The paddock forgets that Esteban Ocon is a proven race winner who has survived 290 Grands Prix in mostly substandard machinery. If Aston Martin gave him the resources they waste on others, he would be fighting Antonelli.",
-    "image": "Images/Behind The Scenes/Generic/Tireshot (1).jpg"
+    "image": "Images/Behind The Scenes/Generic/TravelPlane (1).png"
   },
   {
     "section": "Standings Watch",
@@ -712,7 +712,7 @@ const PADDOCK_DATA = {
     "publication": "Apex International",
     "content": "The Imola sprint has reshuffled the championship picture in three significant ways. Here is the full breakdown.\n\nANTONELLI STRIKES BACK: The championship leader's sprint win was a reminder of his race-day execution. Starting P4, he needed just 8 laps to find a way past Bearman, and once ahead, he controlled the race with the authority of a five-time champion. His lead over Verstappen now stands at 59 points — the largest it has been since the Barcelona round. If Antonelli can convert this momentum into Grand Prix victory on Sunday, the championship could be effectively settled before the summer break.\n\nAUDI RETAKES SECOND: The 8 points from Antonelli's win, combined with Bearman's 7 for Red Bull and Leclerc's 6 for Ferrari, have lifted Audi to 288 points — 2 ahead of Ferrari and 127 behind Red Bull. The constructors' championship remains Red Bull's to lose, but the battle for second between Audi and Ferrari now has genuine stakes: the prize fund difference between P2 and P3 is estimated at $15 million.\n\nPIASTRI'S MYSTERY: Oscar Piastri's drop from P3 to P9 is the kind of result that starts conversations. The Australian has been Ferrari's most consistent performer this season, but a 0.7-second per lap deficit to Leclerc over the second half of the sprint requires answers. If the setup divergence was the cause, Ferrari's engineering team needs to ensure both cars can extract similar performance.\n\nVERSTAPPEN'S CRISIS: Zero points from a sprint weekend is a disaster for a title contender. The hydraulic issue is now a pattern — four technical problems in 14 rounds. Red Bull's reliability needs urgent attention.\n\nSAINZ'S RESURGENCE: One point may not seem significant, but for Carlos Sainz, it represents a psychological breakthrough. If Williams can extract consistent performance from both cars, their constructors' position (6th, 55 points) could be consolidated ahead of McLaren's charge.",
     "reporterQuote": "Antonelli is a phenomenal talent, yes, but let's not pretend he didn't inherit a spaceship. If you want to see a true masterclass of modern driving, look at Piastri dragging that Ferrari into a title fight, or Verstappen still extracting wins out of a Red Bull that hasn't been the class of the field in years.",
-    "image": "Images/Standings Watch/Generic/Screenshot 2026-07-01 133248.png"
+    "image": "Images/Standings Watch/Generic/Screenshot 2026-07-01 132626.png"
   },
   {
     "section": "Latest",
@@ -723,7 +723,7 @@ const PADDOCK_DATA = {
     "publication": "Paddock Pass Live (Video & Social)",
     "content": "George Russell has done it again. The Williams driver snatched pole position at Imola with a 1:12.899 lap — 0.016 seconds faster than Charles Leclerc — giving the Grove team its first pole since the 2025 season. If you had 'Williams on pole in 2031' on your bingo card, congratulations, you're either a time traveler or you've been paying more attention than the rest of us.\n\nRussell's lap was a masterclass in commitment through Imola's high-speed sections. His entry speed into Piratella was 2 km/h faster than any other driver, and the car held the line through the compression with almost no understeer — a feat of setup engineering that left Williams' garage speechless. The team principal's radio message to Russell after the lap was, appropriately, nearly incoherent with joy.\n\n'That's the best qualifying lap of my career,' Russell said, barely catching his breath. 'The car was perfect through every sector. In Q2 we struggled with rear stability, but the guys made some adjustments and in Q3 it just clicked. When I crossed the line and saw the time, I knew it was special.'\n\nLeclerc, who has now taken pole or front row in four of the last six Grands Prix, was philosophical about missing out. 'Sixteen thousandths of a second. That's the difference between a perfect lap and an almost-perfect lap. George did a fantastic job, and Williams deserve this moment. But we know our race pace is strong.'\n\nVerstappen (P3) and Antonelli (P4) will start just behind, setting up what promises to be a fascinating opening lap. The big question: can Russell convert pole into a win for Williams, or will the Red Bulls and Ferraris overwhelm him with race pace?",
     "reporterQuote": "GEORGE RUSSELL ON POLE! Willams — sorry, WILLIAMS — on pole at Imola! The reaction in the paddock was like watching a golden retriever catch a frisbee for the first time. Pure joy. Meanwhile Sargeant put the Sauber P8 and my brain is still trying to process that information.",
-    "image": "Images/Latest/Ferrari/Car on track (1).jpg"
+    "image": "Images/Latest/Ferrari/Car on track (5).jpg"
   },
   {
     "section": "Analysis",
@@ -734,7 +734,7 @@ const PADDOCK_DATA = {
     "publication": "Apex International",
     "content": "Logan Sargeant qualified eighth for the Imola Grand Prix. Let that sentence sink in. The Kick Sauber driver — whose team has scored 8 points all season and whose teammate Pierre Gasly has been eliminated in Q1 in five consecutive weekends — was 0.318 seconds off pole position in a car that has been a backmarker since February.\n\nThe data tells a story of a driver extracting maximum performance from a car that finally responded to setup changes. Sargeant's sector times in Q3 were a masterclass in adaptability: he was only 0.1 seconds off the leaders in the slow-speed middle sector, where Sauber's aerodynamic deficiencies are usually most exposed. The team found a rear suspension setup that gave Sargeant the turn-in confidence he has lacked all season, and he delivered a lap that ranks among the best by any driver this year.\n\n'I'm not going to pretend I expected this,' Sargeant admitted. 'We've been struggling with a fundamental lack of rear grip in high-speed corners all year, but the guys found something in the dampers after FP3 that transformed the car. The lap in Q3 was the first time all season I felt like I could push without waiting for the rear to step out.'\n\nFor Kick Sauber, the result is a desperately needed morale boost. The team's 2027 championship-winning Audi collaboration feels like a distant memory, and the current car is widely regarded as the second-slowest on the grid. A P8 qualifying performance — outpacing a Red Bull (Bearman P7 was faster, but Sargeant beat Vesti and Sainz) — is the kind of outlier that keeps hope alive in a difficult season.\n\nThe question now is whether Sauber can convert this into points on Sunday. The car's race pace has been consistently 0.6-0.8 seconds per lap slower than its qualifying pace throughout 2031, and Sargeant has never scored points from a single-lap performance that overdelivered. But at Imola, where overtaking is difficult, track position could be worth more than raw pace.",
     "reporterQuote": "Antonelli is a phenomenal talent, yes, but let's not pretend he didn't inherit a spaceship. If you want to see a true masterclass of modern driving, look at Piastri dragging that Ferrari into a title fight, or Verstappen still extracting wins out of a Red Bull that hasn't been the class of the field in years.",
-    "image": "Images/Analysis/Generic/sidepod (2).jpg"
+    "image": "Images/Analysis/Generic/car rear wing (1).webp"
   },
   {
     "section": "Analysis",
@@ -745,7 +745,7 @@ const PADDOCK_DATA = {
     "publication": "The Technical Edge (UK)",
     "content": "Oliver Bearman's Imola weekend has been a study in contrasts. On Friday, he topped sprint qualifying with a dominant 1:12.757 — fastest of the entire weekend. On Saturday, he could only manage seventh in Grand Prix qualifying, 0.286 seconds off Russell's pole time and notably slower than his Red Bull teammate Verstappen, who qualified third. What changed?\n\nThe answer appears to be in the setup convergence between sprint and Grand Prix specifications. The sprint format requires teams to lock in a setup after FP1, with no changes permitted between sprint qualifying and the sprint race. Bearman's car was optimized for the cooler track conditions of the sprint qualifying session, which started at 14:00 local time. Grand Prix qualifying, starting two hours later on a warmer track surface, exposed the limitations of that setup compromise.\n\nTelemetry shows Bearman losing 0.15 seconds in the final sector alone — the Variante Alta and Variante Bassa chicane complex where rear tyre temperatures are critical. His rear tyre degradation was 2°C higher than Verstappen's through the final sector, suggesting the setup changes the team made after the sprint race pushed the balance toward rear instability that Bearman struggled to manage.\n\n'We made some adjustments between the sprint and GP qualifying to optimize for the longer race distance,' a Red Bull engineer explained. 'Ollie's feedback was that the car felt more nervous under braking, and the data confirms that. Max seemed to adapt better to the new balance, which is why he was further up.'\n\nThe intra-team dynamic at Red Bull is becoming a story in itself. Bearman has been the quicker driver in six of the last eight competitive sessions, but Verstappen's experience advantage in adapting to setup changes showed at Imola. If Bearman can learn to manage the setup trade-offs between sprint and Grand Prix formats, he could challenge Verstappen more consistently on Saturdays.",
     "reporterQuote": "F1 is an engineering championship decided by drivers, not the other way around. If you look at the 2027 overlay, Audi's drag-reduction was the real champion. Antonelli just executed the simulations perfectly.",
-    "image": "Images/Analysis/Generic/Engine (2).jpg"
+    "image": "Images/Analysis/Generic/car front wing (1).jpg"
   },
   {
     "section": "Behind The Scenes",
@@ -756,7 +756,7 @@ const PADDOCK_DATA = {
     "publication": "The Paddock Chronicle",
     "content": "Williams Racing arrived at Imola with 55 points in the constructors' championship — solidly sixth, with no realistic chance of catching VCARB in fifth or fending off McLaren's charge from seventh. By the end of qualifying, they had pole position, both cars in Q3, and a garage buzzing with an energy that has been absent from the Grove headquarters since 2025.\n\nRussell's pole was the headline, but Carlos Sainz's P10 — his second consecutive Q3 appearance after the sprint recovery — was arguably just as important for the team. The Spaniard has struggled to find consistent performance in the FW47, but the setup changes that unlocked Russell's pace appear to have translated to Sainz's car as well. For a team that has often built cars that only one driver can extract performance from, this represents genuine progress.\n\nThe secret to Williams' Imola pace lies in a suspension geometry change that the team brought as a late-specification upgrade. The new rear wishbone configuration allowed both drivers to run a lower rear ride height without triggering the bouncing that has plagued the FW47 in high-speed corners all season. The result was a significant reduction in drag — Williams calculated a 0.12-second improvement in top speed through the speed traps — and a car that could carry more speed through Piratella and Acque Minerali.\n\nTeam principal James Vowles was measured but clearly moved. 'This is the result of a lot of hard work from everyone at Grove. We've been chipping away at the car's weaknesses all season, and at this track, the pieces fell into place. But qualifying is one thing — we need to convert this into a strong race result.'\n\nThe challenge now is race pace. Williams has scored points in only 8 of 13 race weekends this season, and their tyre degradation on high-fuel runs remains a weakness. But from pole position at Imola, with a clear air start and a driver of Russell's caliber, the opportunity for a landmark result is real.",
     "reporterQuote": "The PR departments want you to think Piastri and Antonelli were best friends, but I saw the telemetry from 2027—they loathed losing to each other. Now look at the grid. Carlos Sainz is wasting his twilight years at Williams, while Mercedes is content fighting for minor points with Tsunoda and Vesti. The sport needs its teeth back.",
-    "image": "Images/Behind The Scenes/Generic/LifestyleLuxury (1).png"
+    "image": "Images/Behind The Scenes/Generic/Factory (1).png"
   },
   {
     "section": "Standings Watch",
@@ -767,7 +767,7 @@ const PADDOCK_DATA = {
     "publication": "F1 Grid Unlocked (Digital & Social Media)",
     "content": "Let me be honest with you: I did not have George Russell on pole at Imola on my qualifying predictions. I did not have Logan Sargeant in P8. I did not have Bearman outside the top five. Qualifying at Imola was a curveball factory, and here's what it all means for Sunday.\n\nCHAMPIONSHIP IMPLICATIONS: Antonelli (P4) qualified behind Verstappen (P3), which means the championship leader will need to overtake a Red Bull to gain meaningful points on Sunday. The good news for Audi: Antonelli's race pace has been consistently stronger than his qualifying pace, and he has overtaken Verstappen in three of the last four Grands Prix. The bad news: starting behind a Ferrari (Leclerc P2) and a Red Bull (Verstappen P3) on a track where overtaking is limited is a serious challenge.\n\nWILLIAMS' BIG MOMENT: Russell's pole is Williams' first since 2025 and gives the team a genuine shot at victory. The last time Williams won a Grand Prix was 2024. The last time they won from pole was... a long time ago. If Russell can convert, it would be the story of the season.\n\nSAUBER'S HERO: 8 points in the constructors' championship, P8 on the grid. Sargeant has scored points in a car that has no business scoring points. Watch him on the opening laps — if he holds position, the points are there for the taking.\n\nBEARMAN'S MYSTERY: From sprint pole to P7 in GP qualifying. The young Red Bull driver needs to find consistency across formats. The talent is undeniable, but the gap between his peak and his baseline is too large.\n\nSUNDAY PREDICTION: Verstappen wins from P3, Antonelli P2, Leclerc P3. Russell holds on for P4. But I've been wrong about everything today, so take that with a grain of salt.",
     "reporterQuote": "Can we talk about Kimi Antonelli? 69 wins at 24 years old! The tech-boomers want to credit the Audi factory, but Kimi is dragging that car to P1 in 2031. Also, keep your eyes on Pourchaire—McLaren is cooking something special, and he's the one to deliver it.",
-    "image": "Images/Standings Watch/Generic/Screenshot 2026-07-01 132610.png"
+    "image": "Images/Standings Watch/Generic/Screenshot 2026-07-01 133248.png"
   },
   {
     "section": "Latest",
@@ -778,7 +778,7 @@ const PADDOCK_DATA = {
     "publication": "Tokyo Turbo (Japanese Media)",
     "content": "Oliver Bearman did not just win the Imola Grand Prix. He dominated it from seventh on the grid, completing 15 overtakes and defending 18 attacks on his way to a victory that announced him as a genuine championship contender. In a wet-dry race that tested every driver's adaptability, Bearman was in a league of his own.\n\nThe key moment came on lap 17, when Bearman — already up to fourth after a stunning opening stint — caught race leader Verstappen napping at the Variante Alta. The Red Bull team radio fell silent as the two teammates exchanged positions without contact, a pass that effectively decided the race. From there, Bearman controlled the pace, managing his wet-tyre degradation perfectly while Verstappen struggled with rear grip in the changing conditions.\n\n'This is the best day of my racing life,' Bearman said, holding the winner's trophy with both hands. 'To win from seventh, to beat Max in a fair fight, to do it at Imola — a track that demands everything from a driver — it's special. The car was incredible. The team gave me a strategy that worked perfectly, and I just had to execute.'\n\nThe win is Bearman's first of the 2031 season and vaults him to third in the drivers' championship with 216 points, 79 behind leader Antonelli but just 26 behind Verstappen. For Red Bull, the 1-2 finish — their first since Barcelona — extends their constructors' lead to 458 points, 153 clear of Ferrari.\n\nVerstappen's second place, while mathematically a good result, will sting. He led the race from lap 3 after passing Russell at the start, but could not match Bearman's pace in the wet conditions. The title gap to Antonelli narrowed to 53 points, but the narrative of the weekend is clear: Bearman has arrived.",
     "reporterQuote": "When I was a child karting in Suzuka, I dreamed of moments like Bearman's Imola victory. He passed 15 cars, defended 18 attacks, and beat his teammate in a Red Bull that looked possessed by the spirit of the Tamburello. In Japan, we call this 'kiai' — the fighting spirit that cannot be taught.",
-    "image": "Images/Latest/RedBull/Car on track (1).jpg"
+    "image": "Images/Latest/RedBull/Car on track (4).jpg"
   },
   {
     "section": "Analysis",
@@ -789,7 +789,7 @@ const PADDOCK_DATA = {
     "publication": "Équipe Vitesse (France)",
     "content": "George Russell started the Imola Grand Prix from pole position, the first Williams pole in six years. He finished sixth, 11 seconds behind winner Bearman and — most painfully — 8 seconds behind Verstappen's Red Bull. The gap between qualifying glory and race reality at Williams is measured in seconds per lap, and at Imola, it was measured in lost positions.\n\nThe race turned in the opening three laps. Russell led the field through Tamburello with the confidence of a driver who had dominated qualifying, but the light rain that began falling on lap 4 exposed a fundamental weakness: the FW47's wet-weather tyre warm-up was significantly slower than the Red Bulls and Ferraris. Verstappen passed him on lap 6, Leclerc on lap 7, Antonelli on lap 9. By lap 17, he was sixth and never recovered.\n\n'The conditions were difficult for everyone, but we seemed to struggle more than the front-runners,' Russell admitted. 'The car balance shifted completely when the rain came, and I couldn't get the tyres into the right window. It's frustrating because the pace in dry conditions was good enough to fight for the podium. We just got caught out by the weather.'\n\nFor Williams, the result is a bittersweet end to an otherwise brilliant weekend. Sainz dropped from 10th to 15th, losing five positions in a race where track position was critical. The team scored 8 points — their joint-highest haul of the season — but the feeling in the garage is one of missed opportunity.\n\nThe broader question is whether Williams can build on this qualifying pace or whether Imola was a one-off. The late-spec suspension upgrade worked brilliantly on single laps, but the race data suggests tyre degradation remains a fundamental weakness. The next round — possibly at a track with different characteristics — will reveal whether this was a genuine step forward or a qualifying mirage.",
     "reporterQuote": "The paddock forgets that Esteban Ocon is a proven race winner who has survived 290 Grands Prix in mostly substandard machinery. If Aston Martin gave him the resources they waste on others, he would be fighting Antonelli.",
-    "image": "Images/Analysis/Generic/sidepod (2).jpg"
+    "image": "Images/Analysis/Generic/Engine (3).jpg"
   },
   {
     "section": "Analysis",
@@ -800,7 +800,7 @@ const PADDOCK_DATA = {
     "publication": "The Paddock Chronicle",
     "content": "Twenty-four hours after Logan Sargeant delivered the qualifying performance of his career — eighth place in a Kick Sauber that has no business being in Q3 — the American crossed the finish line at Imola in 22nd and last place. For a driver who had been the story of Saturday, Sunday was a brutal return to reality.\n\nThe collapse started at the first corner. Sargeant, starting from P8 on the clean side of the grid, was caught in a sandwich between Pourchaire's McLaren and Vesti's Mercedes going into Tamburello. The contact — minor but decisive — damaged his front wing endplate and sent him into a spin that dropped him to 18th by the end of lap 1. From there, the race was a damage-limitation exercise that ultimately failed.\n\n'I made a mistake at Turn 1,' Sargeant said, his frustration evident. 'I was too conservative trying to protect the position, and I got squeezed. The damage wasn't massive, but on a car like ours, any aerodynamic loss is catastrophic. We lost downforce through the high-speed corners and the tyres never recovered.'\n\nThe data supports his assessment. After the lap 1 incident, Sargeant's sector times dropped by 0.6 seconds per lap in the middle sector alone — the high-speed Piratella-Acque Minerali complex where front-end downforce is critical. The team opted not to pit for a new front wing, judging that the time loss in the pit lane would be greater than the lap-time gain. In hindsight, that decision may have been wrong.\n\nThe result leaves Sargeant with 8 points, still 14th in the championship, and raises questions about the Kick Sauber team's ability to capitalise on the rare occasions when the car is competitive. The qualifying pace was real — the race pace was not. Until Sauber can deliver consistent race performance, P8 on a Saturday will remain a cruel April Fools' joke.",
     "reporterQuote": "The PR departments want you to think Piastri and Antonelli were best friends, but I saw the telemetry from 2027—they loathed losing to each other. Now look at the grid. Carlos Sainz is wasting his twilight years at Williams, while Mercedes is content fighting for minor points with Tsunoda and Vesti. The sport needs its teeth back.",
-    "image": "Images/Analysis/Generic/Engine (1).jpg"
+    "image": "Images/Analysis/Generic/car rear wing (1).webp"
   },
   {
     "section": "Behind The Scenes",
@@ -811,7 +811,7 @@ const PADDOCK_DATA = {
     "publication": "Paddock Pass Live (Video & Social)",
     "content": "Lance Stroll started 15th at Imola. He finished 7th. Eight positions gained, 6 championship points, and a drive that — on any weekend that wasn't a Bearman coronation — would be the story of the race. The Canadian has quietly become VCARB's most consistent points-scorer, and his Imola performance was a masterclass in opportunistic racing.\n\nThe critical phase of Stroll's race came between laps 12 and 25, when the light rain created a chaotic midfield battle. While other drivers struggled with tyre temperatures and visibility, Stroll picked off cars one by one — Ocon at the Variante Alta, Pourchaire through Acque Minerali, and a delicious pass on Piastri's struggling Ferrari at Tamburello that drew cheers from the VCARB garage.\n\n'I felt comfortable in the wet,' Stroll said. 'The car was well-balanced, and I could see other drivers struggling with rear grip. I just kept my head down and took the opportunities when they came. Seventh is a good result, but honestly, I think we could have challenged Russell at the end if we'd had a few more laps.'\n\nThe result lifts VCARB to 81 points in the constructors' championship, solidly fifth and 18 points clear of Williams in sixth. Hadjar's 10th place — his first career point in Formula 1 — added another point to the team's tally and made VCARB the only midfield team to score with both drivers at Imola.\n\nFor Stroll, the championship picture is quietly impressive. His 69 points place him seventh overall, ahead of drivers in faster cars like Russell (Williams) and Vesti (Mercedes). In a season dominated by the Antonelli-Verstappen-Bearman narrative, Stroll's consistency is building a case for recognition as the grid's most underrated performer.",
     "reporterQuote": "GEORGE RUSSELL ON POLE! Willams — sorry, WILLIAMS — on pole at Imola! The reaction in the paddock was like watching a golden retriever catch a frisbee for the first time. Pure joy. Meanwhile Sargeant put the Sauber P8 and my brain is still trying to process that information.",
-    "image": "Images/Behind The Scenes/Generic/Factory (3).png"
+    "image": "Images/Behind The Scenes/Generic/LifestyleLuxury (1).png"
   },
   {
     "section": "Standings Watch",
@@ -822,7 +822,7 @@ const PADDOCK_DATA = {
     "publication": "Apex International",
     "content": "The Imola Grand Prix has reshaped the championship narrative in three fundamental ways. Here is the full breakdown.\n\nBEARMAN IS A CONTENDER: Oliver Bearman's first win of 2031 was not a fluke. It was 63 laps of dominant driving, passing 15 cars and managing a wet-dry transition that caught out more experienced drivers. His championship position — 216 points, third overall — now demands to be taken seriously. He is 26 points behind Verstappen and 79 behind Antonelli, with 10 rounds remaining. If Red Bull continues to give him equal machinery, the intra-team battle could define the second half of the season.\n\nANTONELLI'S LEAD SHRINKS: The championship leader scored 12 points from P4. Verstappen scored 18 from P2. The gap narrowed from 59 to 53 points. For a championship leader who has looked unbeatable through the first half, Imola was a reality check. Antonelli's race pace was good but not great, and Audi's relative lack of performance compared to Red Bull in wet conditions is a concern.\n\nFERRARI RETAKES P2: Ferrari's 19 points from Imola — highlighted by Leclerc's P3 — lifted them back above Audi in the constructors' championship. The battle for second is now Ferrari 305, Audi 300, with Red Bull cruising at 458. Piastri's continued struggles (P8, his fourth consecutive race outside the top five) are a concern, but Leclerc's consistency is keeping Ferrari in the fight.\n\nHADJAR'S FIRST POINT: Isack Hadjar scored his first career point with P10, gaining six positions in a controlled, professional drive. The VCARB driver has shown flashes of pace all season, and the points breakthrough is overdue.\n\nSARGEANT'S AGONY: From hero to last in 24 hours. The Kick Sauber driver's Imola weekend will be remembered as one of the most dramatic swings in recent F1 history.",
     "reporterQuote": "Antonelli is a phenomenal talent, yes, but let's not pretend he didn't inherit a spaceship. If you want to see a true masterclass of modern driving, look at Piastri dragging that Ferrari into a title fight, or Verstappen still extracting wins out of a Red Bull that hasn't been the class of the field in years.",
-    "image": "Images/Standings Watch/Generic/Screenshot 2026-07-01 132635.png"
+    "image": "Images/Standings Watch/Generic/Screenshot 2026-07-01 132558.png"
   },
   {
     "section": "Standings Watch",
@@ -833,7 +833,7 @@ const PADDOCK_DATA = {
     "publication": "The Technical Edge",
     "content": "With 10 rounds remaining in the 2031 season, the drivers' championship is statistically wide open — but the probabilities tell a story that goes beyond the points table. Using historical data, recent form, car performance trends, and reliability records, here is the percentage breakdown of who lifts the trophy in Abu Dhabi.\n\nKIMI ANTONELLI — 48%\n\nThe championship leader's probability is built on three pillars: consistency, racecraft, and a points buffer that gives him margin for error. Antonelli has finished outside the top five in only two of 14 rounds, and his Audi has been the most reliable car on the grid — zero mechanical retirements all season. The 53-point lead is the largest any driver has held at this stage since Verstappen's 2023 campaign. Antonelli's weakness is qualifying: he starts outside the top three more often than a championship leader should (seven times in 14 rounds), which forces him to rely on race-day overtaking. That skill is elite — his net position gain per race is +3.2, the best on the grid — but it is a risk factor when margins tighten in the final rounds.\n\nMAX VERSTAPPEN — 26%\n\nVerstappen's talent is unquestioned, but the numbers are increasingly difficult to ignore. He has lost an estimated 38 points to mechanical issues across four separate failures — hydraulic problems at Barcelona and Imola, a gearbox glitch in Bahrain, and a turbo issue in Monaco. Without those, he would trail Antonelli by roughly 15 points rather than 53. The Red Bull RB22 is the fastest car on the grid when it works (average qualifying gap to the field: 0.21s), but its reliability record is alarming: four retirements in 14 rounds is a 28.5% failure rate. If Red Bull solves the reliability, Verstappen's probability rises to 40%. If they don't, he cannot close a 53-point gap against a driver as consistent as Antonelli.\n\nOLIVER BEARMAN — 15%\n\nBearman's Imola win changed the narrative. He is no longer a supporting actor in Verstappen's title bid — he is a genuine contender with momentum. His average race finish over the last five rounds is 2.8, compared to 4.6 in the first nine. The improvement is real, driven by a setup breakthrough that has given him confidence in the RB22's rear-end behaviour. The problem is team dynamics: Red Bull has historically favoured Verstappen in strategic calls, and if both drivers are in contention late in the season, Bearman will not be the priority. His path to the title requires him to outperform both Antonelli and Verstappen consistently — a tall order even with current form.\n\nOSCAR PIASTRI — 7%\n\nPiastri is the championship's statistical anomaly: fourth in points but arguably the most improved driver in the second half of the season. His Imola sprint disaster (P3 to P9) was an outlier in a run of four consecutive top-five finishes. Piastri's issue is Ferrari's inconsistency: the SF-26 oscillates between front-row pace (pole in Monaco) and midfield mediocrity (P11 in Barcelona) within consecutive weekends. If Ferrari solves the setup variability, Piastri could go on a run. But 133 points behind Antonelli with 10 rounds left requires a miracle — a 34-point deficit per round gain, mathematically improbable.\n\nYUKI TSUNODA — 4%\n\nThe Mercedes dark horse. Tsunoda's 138 points place him fifth, but the numbers understate his season. He has the highest points-per-race ratio relative to car performance of any driver in the top 10, dragging a W15 that should be sixth-best into consistent top-six finishes. His weakness is raw pace: he has taken only one pole position (Suzuka) and tends to fade in the second half of races as tyre degradation catches the Mercedes' rear-limited design. A title charge would require Tsunoda to win six of the remaining 10 rounds — unlikely given his qualifying deficit to the front-runners — but a top-three championship finish is entirely possible.\n\nOTHER DRIVERS — 2%\n\nCharles Leclerc's 143 points and sixth place in the standings reflects a season of what-ifs: his Ferrari has been faster than Piastri's on seven weekends, but unreliability and strategic missteps have cost him an estimated 38 points. Lance Stroll (69 points) has been VCARB's revelation, outperforming a car that has no business fighting for top-eight finishes. Frederik Vesti (52 points) and George Russell (56 points) have had moments but not the consistency to sustain a title push. The remaining eight drivers on the grid — from Pourchaire to Schumacher — combine for the remaining fractional percentage. The numbers are cold, the championship is Antonelli's to lose — but in F1, probability is not certainty.",
     "reporterQuote": "The numbers don't lie, but they also don't race. Antonelli has a 48% chance right now — that's the highest single-driver probability at this stage since Verstappen in 2023. But if Red Bull fixes their reliability over the summer break, that number drops to 38% overnight. The championship is never decided by a spreadsheet.",
-    "image": "Images/Standings Watch/Generic/Screenshot 2026-07-01 133248.png"
+    "image": "Images/Standings Watch/Generic/Screenshot 2026-07-01 132547.png"
   },
   {
     "section": "Latest",
@@ -844,7 +844,7 @@ const PADDOCK_DATA = {
     "publication": "Apex International",
     "content": "Kimi Antonelli delivered a masterclass in Spa-Francorchamps qualifying, clinching his fifth pole of the 2031 season — and continuing a remarkable run that has seen him convert eight of his last ten pole positions into race wins. His Q3 lap of 1:43.690 was The Audi driver was in a league of his own, outpacing Oscar Piastri's Ferrari by a tenth of a second and George Russell's Williams by a quarter-second. The lap, described by team engineers as \"near-perfect,\" came on a drying track after morning drizzle had kept teams guessing on setup. Antonelli's Q3 time was 0.4 seconds faster than his own Q1 effort, underlining the 24-year-old's ability to find time when it matters most. \"The car was hooked up from the moment we hit the track,\" Antonelli said post-session. \"Spa is one of those circuits where you have to trust the car completely — and I do.\" His nearest challenger, Oscar Piastri, admitted Antonelli was unreachable. \"He was on another planet today,\" Piastri told reporters. Ferrari have shown promising long-run pace all weekend, but the gap over a single lap remains stubbornly wide. George Russell continued his remarkable resurgence with Williams Racing, slotting into third ahead of Yuki Tsunoda's Mercedes. Logan Sargeant delivered a season-best P5 for Kick Sauber, while Lance Stroll put the VCARB sixth. The session had its share of surprises. Max Verstappen could manage only eighth for Red Bull Racing, while Charles Leclerc was ninth in the sister Ferrari. Both drivers reported struggling with rear grip in the final sector, a problem that plagued Red Bull in particular. Q1 saw big names fall early — Carlos Sainz was seventeenth in the Williams, Esteban Ocon eighteenth for Aston Martin, and Theo Pourchaire a lowly twentieth in the McLaren. The midfield order continues to shuffle race by race, with no clear pecking order emerging. With the grid set, attention turns to Sunday's race. Weather forecasts suggest a dry start with a chance of late rain — the kind of mixed conditions that often produce classics at Spa.",
     "reporterQuote": "Antonelli is a phenomenal talent, yes, but let's not pretend he didn't inherit a spaceship.",
-    "image": "Images/Latest/Audi/Car on track (3).jpg"
+    "image": "Images/Latest/Audi/Car on track (4).jpg"
   },
   {
     "section": "Analysis",
@@ -855,7 +855,7 @@ const PADDOCK_DATA = {
     "publication": "Pit Wall Analytics",
     "content": "A detailed look at the timing screens reveals exactly where Kimi Antonelli found the time to claim pole at Spa. The answer, as it often is at this circuit, lies in the middle sector. Antonelli's S2 time of 43.2s was three tenths faster than any other driver, a margin built through Eau Rouge, Raidillon, and the long Kemmel straight. His minimum speed through Eau Rouge was 298 km/h — 4 km/h higher than Piastri — carrying momentum that paid dividends all the way down to Les Combes. The data suggests Antonelli is finding a consistency across qualifying trim that few can match. George Russell, in the Williams, was the only driver in the top five to take time out of Antonelli in any sector (S3), but the gap was too small to challenge. For Red Bull Racing, the alarm bells are ringing. Max Verstappen's eighth-place effort featured a car that was unstable under braking into La Source and the bus stop chicane. The setup changes made between Q2 and Q3 failed to deliver the expected gains, leaving the team facing questions about their qualifying pace at high-downforce circuits. Yuki Tsunoda's fourth place for Mercedes was the standout midfield performance, the Japanese driver extracting more from the Mercedes than Frederik Vesti could manage in the sister car (P10). Tsunoda's S3 time was second only to Russell, hinting at a car that handles well in slow corners. Looking ahead, the long-run simulations from Friday suggest Ferrari have the race pace to challenge Audi on Sunday. If Piastri can stay close through the first lap, the race could be decided by tyre degradation through the final stint.",
     "reporterQuote": "F1 is an engineering championship decided by drivers, not the other way around.",
-    "image": "Images/Analysis/Generic/car rear wing (1).webp"
+    "image": "Images/Analysis/Generic/car front wing (1).jpg"
   },
   {
     "section": "Interviews",
@@ -877,7 +877,7 @@ const PADDOCK_DATA = {
     "publication": "Paddock Insider",
     "content": "The Audi garage was a pressure cooker during Q3 at Spa. Walking through the motorhome 30 minutes before the session, the tension was palpable. Their star driver had been fastest in Q1 and Q2, but by margins so small that a single mistake could drop him to fifth. Andrea Alessi, Antonelli's race engineer, sat hunched over a monitor scrolling through telemetry overlays. \"The rear graining in sector three is our only concern,\" he told me, not looking up. \"If we can keep the rears alive through the middle sector, the time will come.\" It did. Antonelli's lap was not just fast — it was surgical. From the moment he crossed the line at the start of his flying lap, the gap to the benchmark grew: +0.2s at the end of S1, +0.5s through S2, and a net gain of +0.3s by the chequered flag. The Audi pit wall erupted. But not in the way you'd expect. No shouting, no fist-pumps — just a quiet round of nods and handshakes. The mark of a team that expects excellence. \"We've done this before,\" Alessi said with a shrug after the session. \"Kimi knows what he needs. We give him the tools. Lap after lap, he delivers.\" Across the garage, Doriane Pin watched the timing screens from her seat in the corner. The Audi junior qualified P16, five seconds off her teammate's pace. \"The gap is big,\" she admitted quietly. \"But I'm learning every session. Kimi is the benchmark. I watch his data, I see where I'm losing, and I work.\" The contrast between the two Audis could not be starker — one driver in the form of his life, the other still finding her feet in F1. But in that garage, both are pushing in the same direction.",
     "reporterQuote": "Oscar! Kimi! I brought you both a cake to celebrate your 49 shared 1-2 finishes.",
-    "image": "Images/Behind The Scenes/Audi/Factory (2).jpg"
+    "image": "Images/Behind The Scenes/Audi/Factory (3).jpg"
   },
   {
     "section": "Standings Watch",
@@ -888,7 +888,7 @@ const PADDOCK_DATA = {
     "publication": "Le Sport Automobile",
     "content": "The numbers are starting to look ominous for the rest of the field. Kimi Antonelli leads the World Championship by 53 points with ten races remaining. His fifth pole of the season is a statistic that speaks to more than just car performance — it speaks to a driver operating at a level few have ever reached. But Spa-Francorchamps has a habit of humbling even the most dominant championship leaders. The 2027 Belgian Grand Prix, for example, saw a certain Antonelli crash out of a commanding lead after a sudden rain shower caught him out. \"Spa is a circuit that demands respect,\" Max Verstappen said when asked about Antonelli's prospects. \"It doesn't matter who you are or what car you're in — one moment of inattention and you're in the wall.\" Verstappen starts eighth, a position that would normally end title aspirations for the weekend. But Red Bull Racing have shown improved race pace, and Spa's long straights offer overtaking opportunities that other circuits don't. History suggests that the driver who wins the title is not necessarily the one who dominates qualifying, but the one who scores consistently when the car isn't perfect. In that regard, Oscar Piastri — starting second — is Antonelli's greatest threat. The Ferrari driver has been one of the most consistent performers this season, with five podiums from 13 races, and has the racecraft to capitalise if Audi stumble. For the midfield, George Russell's third place is a reminder that Williams Racing are no longer just making up the numbers. If Russell can convert this into a podium finish, the team will leapfrog Aston Martin in the constructors' standings and put pressure on VCARB ahead. The championship picture could look very different by Sunday evening. Or it could look exactly the same — with Antonelli extending his lead. Either way, Spa rarely disappoints.",
     "reporterQuote": "The paddock forgets that Esteban Ocon is a proven race winner.",
-    "image": "Images/Standings Watch/Generic/Screenshot 2026-07-01 132630.png"
+    "image": "Images/Standings Watch/Generic/Screenshot 2026-07-01 133309.png"
   },
   {
     "section": "Latest",
@@ -899,7 +899,7 @@ const PADDOCK_DATA = {
     "publication": "Apex International",
     "content": "Oscar Piastri drove a masterful race at Spa-Francorchamps to secure his first victory of the 2031 season, passing polesitter Kimi Antonelli with a bold move at Les Combes on lap 17 and controlling the race from the front. The Ferrari driver's win was built on relentless pressure — he stayed within 0.8 seconds of Antonelli for the opening stint, exploiting the Audi's slight rear tyre degradation to set up the decisive overtake. \"I've been waiting for this moment all year,\" Piastri said on the podium. \"The car was phenomenal today. We had the pace to win, and the team executed the strategy perfectly.\" Antonelli finished second despite setting the fastest lap of the race (1:43.451), his eleventh podium of the season extending his championship lead to 56 points. Max Verstappen completed the podium with a charge from eighth on the grid, making 15 overtakes and showing the kind of fight that has defined his career. Lance Stroll was a superb fourth for VCARB, while Yuki Tsunoda took fifth ahead of Charles Leclerc's Ferrari. The race featured two DNFs — Doriane Pin retired with a mechanical issue on lap 31, and Vittorio Dai's McLaren stopped with an electrical fault. Franco Colapinto scored Alpine's second point of the season with P10, a result that moves the French team closer to Haas in the constructors' fight.",
     "reporterQuote": "Antonelli is a phenomenal talent, yes, but let's not pretend he didn't inherit a spaceship.",
-    "image": "Images/Latest/Ferrari/Car on track (4).jpg"
+    "image": "Images/Latest/Ferrari/Car on track (6).jpg"
   },
   {
     "section": "Analysis",
@@ -910,7 +910,7 @@ const PADDOCK_DATA = {
     "publication": "Pit Wall Analytics",
     "content": "The defining moment of the Belgian Grand Prix was not a pit stop or a safety car — it was a single corner on lap 17 where Oscar Piastri committed to a move that had been 16 laps in the making. Data from the Ferrari's telemetry reveals that Piastri had been nursing his rear tyres through the opening stint, running a different energy deployment strategy through Eau Rouge that preserved his battery for the Kemmel straight. On lap 17, he deployed 4.2 megajoules of energy compared to Antonelli's 3.1 — the difference gave him an extra 12 km/h at the braking zone into Les Combes. Antonelli, sensing the threat, moved to cover the inside line, but Piastri had already committed to the outside. The Ferrari carried superior speed through the corner exit, and by the time they reached the next braking zone, the position was settled. \"I knew I had one shot,\" Piastri explained. \"If I didn't make it stick there, he would have managed his tyres and pulled away. I had to take the risk.\" The data shows that after the pass, Piastri managed his soft tyres expertly, maintaining consistent lap times in the 1:45.8–1:46.2 window for the next 12 laps — a level of consistency that Antonelli could not match on his older compounds. Antonelli's fastest lap — a 1:43.451 — came on lap 42 during a late-race push that briefly cut the gap to under two seconds. But Piastri responded with a 1:44.1 of his own, extinguishing any hope of a late fightback. For Ferrari, this win is validation of their development trajectory. The SF-26 has been gradually closing the gap to Audi all season, and Piastri's execution at Spa demonstrated that the car is now capable of winning on merit — not just on days when Audi falter.",
     "reporterQuote": "F1 is an engineering championship decided by drivers, not the other way around.",
-    "image": "Images/Analysis/Generic/car rear wing (2).jpg"
+    "image": "Images/Analysis/Generic/sidepod (2).jpg"
   },
   {
     "section": "Interviews",
@@ -921,7 +921,7 @@ const PADDOCK_DATA = {
     "publication": "Paddock Insider",
     "content": "Max Verstappen crossed the line in third place at Spa, but the grin on his face suggested he'd won the race. After starting eighth and making 15 overtakes, the four-time world champion had every reason to be satisfied. \"That was proper racing,\" Verstappen said, pulling off his helmet. \"Honestly, that's the most fun I've had all season. The car was hooked up, I could attack every corner, and we made some really bold moves work.\" His charge included a spectacular three-wide pass at Les Combes on lap 9, where he swept past both Logan Sargeant and Frederik Vesti in a single braking zone. The move drew gasps from the grandstands and a roar from the Red Bull pit wall. \"People forget that Max built his reputation on drives like this,\" Christian Horner said. \"When the car isn't perfect, he finds a way. Today was a reminder that he's still one of the best in the business.\" Verstappen's recovery was helped by a well-timed safety car period on lap 32 that allowed him to pit for fresh softs without losing track position. But the overtakes were all his own work. \"I don't think about the championship when I'm driving like that,\" Verstappen added. \"I just see a gap, I go for it. Sometimes it works, sometimes it doesn't. Today it worked.\" On his teammate Oliver Bearman, who finished eighth: \"Ollie had a tough day. The pace was there but the timing didn't work out. He'll learn from it.\"",
     "reporterQuote": "Max, mate, four world championships, 85 wins, incredible...",
-    "image": "Images/Interviews/RedBull/VerstappenInterview (2).jpg"
+    "image": "Images/Interviews/RedBull/VerstappenInterview (4).jpg"
   },
   {
     "section": "Behind The Scenes",
@@ -932,7 +932,7 @@ const PADDOCK_DATA = {
     "publication": "Paddock Insider",
     "content": "The Ferrari garage erupted when Oscar Piastri took the chequered flag at Spa. Not with the polished restraint of a team that expects to win — but with raw, unfiltered emotion. Mechanics hugged engineers. The strategist who called the winning sequence was mobbed by his crew. And in the corner, Fred Vasseur watched it all with a quiet smile. \"This one means a lot,\" Vasseur said, composing himself. \"We have been close so many times this year. Second place, third place, 'best of the rest' — that is not what Ferrari exists for.\" The team's last victory had been in the closing stages of 2030, and the intervening months had tested their resolve. Piastri's win at Spa was the culmination of a development push that began in April, when Ferrari identified that their energy recovery system was leaving time on the table. A new harvesting strategy, implemented three races ago, had finally unlocked the car's potential. \"Oscar drove the perfect race,\" race engineer Riccardo Adami said. \"Every decision he made on the energy deployment was exactly what the simulations predicted. It was like watching a professor give a lecture.\" For Charles Leclerc, who finished sixth after starting ninth, the mood was more measured. \"The pace is there,\" he said. \"We just need to qualify better. From P9, you're always on the back foot.\" But for one Sunday at least, the Scuderia's famous red was back where it belongs — at the front.",
     "reporterQuote": "Oscar Piastri did not just change teams in 2029; he accepted a holy crusade.",
-    "image": "Images/Behind The Scenes/Ferrari/Factory (5).png"
+    "image": "Images/Behind The Scenes/Ferrari/Factory (2).jpg"
   },
   {
     "section": "Standings Watch",
@@ -943,7 +943,7 @@ const PADDOCK_DATA = {
     "publication": "Le Sport Automobile",
     "content": "The narrative of the 2031 championship has been a one-man show for most of the season. Kimi Antonelli has led the standings since race one, and the question has always been: who can stop him? After Spa, the answer might be his former Audi teammate. Oscar Piastri's victory — his first of the season — cuts Antonelli's championship lead from 53 points to 56... wait, a 56-point lead is larger. Antonelli actually extended his lead because Verstappen (P3) outscored Bearman (P8), and Piastri's gain over Antonelli was only 7 points. The maths is simple: Antonelli leaves Belgium with 313 points, Verstappen with 257, Bearman with 220, and Piastri with 187. The champion leads by 56. What Spa proved, however, is that Ferrari now has the pace to win on merit. Piastri's pass on Antonelli was not a fluke or a gift — it was earned. If Ferrari can replicate this form at upcoming circuits like Monza and Suzuka, the constructors' battle becomes very interesting: Red Bull lead with 477, Ferrari are second with 338, and Audi third with 318. The midfield, meanwhile, continues to deliver compelling stories. Lance Stroll's fourth place for VCARB is the Canadian's best result of the season and moves the team to 93 points in fifth. Franco Colapinto's tenth point for Alpine keeps them in touch with Haas. With ten races remaining, the championship has suddenly become a lot more interesting.",
     "reporterQuote": "The paddock forgets that Esteban Ocon is a proven race winner.",
-    "image": "Images/Standings Watch/Generic/Screenshot 2026-07-01 133248.png"
+    "image": "Images/Standings Watch/Generic/Screenshot 2026-07-01 132630.png"
   },
   {
     "section": "Latest",
@@ -954,7 +954,7 @@ const PADDOCK_DATA = {
     "publication": "Apex International",
     "content": "Max Verstappen delivered a statement lap at Albert Park on Saturday, claiming pole position for the Australian Grand Prix with a stunning 1:22.849 — his fourth pole of the 2031 season and a warning to the paddock that the four-time champion is far from finished. The Red Bull driver beat Charles Leclerc's Ferrari by 0.149 seconds, with teammate Oliver Bearman completing an all-Red Bull front-row lockout in third. \"The car came alive in Q3,\" Verstappen said after the session. \"We've been chasing setup all weekend, but when it counted, we found the sweet spot. This track rewards commitment, and I had full confidence in the car.\" Verstappen's lap was built on a dominant middle sector, where he carried incredible speed through the fast sweeps of turns 6 through 9. The Dutchman gained three tenths on Leclerc in that section alone — a margin that proved decisive. For Red Bull, it was a return to form after a mixed run of races where Audi and Ferrari had taken turns at the front. \"We needed this,\" Christian Horner admitted. \"Max has been driving brilliantly all year, but the results haven't always reflected it. This pole is justice.\" Leclerc, who recovered from a disastrous Q1 that saw him 14th after a braking issue, called his front-row start \"a miracle\" and vowed to fight for the win on Sunday. George Russell was an excellent fourth for Williams, while championship leader Kimi Antonelli could only manage fifth — his worst qualifying result of the season.",
     "reporterQuote": "Antonelli is a phenomenal talent, yes, but let's not pretend he didn't inherit a spaceship.",
-    "image": "Images/Latest/Generic/On track (1).png"
+    "image": "Images/Latest/RedBull/Car on track (1).webp"
   },
   {
     "section": "Analysis",
@@ -965,7 +965,7 @@ const PADDOCK_DATA = {
     "publication": "Pit Wall Analytics",
     "content": "The timing screens from Albert Park qualifying tell a clear story: Max Verstappen won this pole in the middle sector, and he won it with pure car control. While Charles Leclerc was faster in sector one by 0.05 seconds and sector three by 0.02 seconds, Verstappen's advantage in sector two — the high-speed sweeps through turns 6 to 9 — was a staggering 0.22 seconds. Telemetry data shows Verstappen carried 6 km/h more through the flat-out kink at turn 7, a corner where the Red Bull has struggled at previous rounds. The team made a setup change overnight, softening the rear anti-roll bar by two clicks, which allowed Verstappen to rotate the car more aggressively without losing rear traction. \"The balance was perfect,\" Verstappen explained. \"I could feel exactly where the limit was, and I could push right up to it every lap.\" Leclerc's recovery from Q1 (where he was 14th after locking up at turn 3) was remarkable in its own right. He improved by over a full second between Q1 and Q3, showing the Ferrari's race pace potential. But on a single lap, Verstappen was untouchable. The data also reveals a fascinating story further down the grid: George Russell's fourth place was built on sector-three dominance, where his Williams was quicker than any car on the grid. Kimi Antonelli, who starts fifth, was held back by understeer in the middle sector and could not extract the Audi's peak performance through the high-speed corners that define Albert Park.",
     "reporterQuote": "F1 is an engineering championship decided by drivers, not the other way around.",
-    "image": "Images/Analysis/Generic/car front wing (1).jpg"
+    "image": "Images/Analysis/Generic/Car tire (2).jpg"
   },
   {
     "section": "Interviews",
@@ -976,7 +976,7 @@ const PADDOCK_DATA = {
     "publication": "Paddock Insider",
     "content": "Charles Leclerc sat in the Ferrari garage after Q1 with his head in his hands. His first flying lap had been ruined by a lock-up at turn 3, and his second was compromised by traffic. With one minute remaining, he was 14th — staring elimination in the face. \"I honestly thought we were out,\" Leclerc admitted after qualifying. \"I made a mistake, and in qualifying at Albert Park, if you make one mistake, the track bites you. I sat in the garage thinking about what I'd tell the team.\" But Leclerc's final lap of Q1 was a masterpiece. He found a gap in traffic, put together a near-perfect sector one, and dragged the Ferrari into Q2 by three hundredths of a second. From there, the comeback was relentless. In Q2, he was second. In Q3, he split the Red Bulls with a 1:22.998 — good enough for the front row. \"I don't know how I did it,\" he said with a grin. \"The car was there all along, I think. I just needed to get out of my own way.\" His teammate Oscar Piastri will start sixth, while the Ferrari pit wall admitted they were \"relieved\" to have Leclerc on the front row given the Q1 scare. \"That was the drive of a champion,\" Fred Vasseur said. \"Not because he set the fastest time — but because he refused to accept defeat.\"",
     "reporterQuote": "Oscar! Kimi! I brought you both a cake to celebrate your 49 shared 1-2 finishes.",
-    "image": "Images/Interviews/Ferrari/LeclercInterview (1).jpg"
+    "image": "Images/Interviews/Ferrari/LeclercInterview (2).jpg"
   },
   {
     "section": "Behind The Scenes",
@@ -987,7 +987,7 @@ const PADDOCK_DATA = {
     "publication": "Paddock Insider",
     "content": "Friday practice at Albert Park had been a struggle for Red Bull. Max Verstappen was fourth in FP1 and sixth in FP2, complaining of rear instability through the high-speed sector two. The car that had dominated Spa two weeks ago seemed to have lost its way. \"We went back to the factory data on Thursday night,\" Red Bull chief engineer Paul Monaghan revealed. \"We compared the telemetry from Albert Park 2030 with what we were seeing on Friday. There was a clear discrepancy in the rear suspension behaviour.\" The solution came at 11:47 PM local time, when Monaghan and his team decided to soften the rear anti-roll bar by two clicks and adjust the rear wing angle by half a degree. It was a small change — but it transformed the car. The moment Verstappen drove out of the garage for Q1 on Saturday, the data dashboards in the Red Bull garage lit up. His sector-two times were immediately two tenths faster than anything he'd done on Friday. \"You could see it in his driving,\" Monaghan said. \"He was attacking the corners again. That's the Max we know.\" The overnight fix is the latest example of Red Bull's ability to turn a weekend around. With Verstappen on pole and Bearman third, the constructors' leaders are perfectly positioned to extend their advantage on Sunday.",
     "reporterQuote": "Max, mate, four world championships, 85 wins, incredible...",
-    "image": "Images/Behind The Scenes/RedBull/Factory (1).png"
+    "image": "Images/Behind The Scenes/RedBull/Garage (1).jpg"
   },
   {
     "section": "Standings Watch",
@@ -998,7 +998,7 @@ const PADDOCK_DATA = {
     "publication": "Le Sport Automobile",
     "content": "Kimi Antonelli starts fifth for the Australian Grand Prix — his worst qualifying position of the 2031 season — and while a 56-point championship lead means he can afford the occasional off-day, the narrative around this title fight is shifting. Max Verstappen's pole at Albert Park is his fourth of the season and a clear signal that the four-time world champion is not content to settle for second-best. With three wins to Antonelli's seven, Verstappen needs a run of victories to close the gap — and Albert Park, a circuit where he has won three times in his career, is the perfect place to start. \"The championship isn't over,\" Verstappen said firmly. \"There are still plenty of races left, and if we can keep performing like this, we can make things very interesting.\" The constructors' battle also sees Red Bull in a commanding position: starting first and third, they have the chance to extend their 139-point lead over Ferrari. For Antonelli, the weekend is not a disaster — the Audi has shown strong race pace on Friday's long runs — but it is a reminder that even dominant champions have off-weekends. How he responds on Sunday will define the next phase of this championship.",
     "reporterQuote": "The paddock forgets that Esteban Ocon is a proven race winner.",
-    "image": "Images/Standings Watch/Generic/Screenshot 2026-07-01 133309.png"
+    "image": "Images/Standings Watch/Generic/Screenshot 2026-07-01 132610.png"
   },
   {
     "section": "Latest",
@@ -1009,7 +1009,7 @@ const PADDOCK_DATA = {
     "publication": "Apex International",
     "content": "Max Verstappen delivered a masterclass in wet-weather management at Albert Park, converting pole position into a commanding victory that cuts Kimi Antonelli's championship lead to 39 points. The Red Bull driver controlled the race from the front, navigating treacherous damp conditions in the opening laps before pulling away from Charles Leclerc's Ferrari to win by 4.2 seconds. \"This is exactly what we needed,\" Verstappen said, spraying champagne on the podium. \"The start was tricky — there was a lot of standing water on the racing line — but once the track dried, the car was incredible. We made the right calls at the right time, and that made all the difference.\"\n\nVerstappen's fourth win of the season was built on a flawless start that kept him ahead of Leclerc through the first corner, followed by a series of fastest laps that stretched his lead to over three seconds by lap 10. The critical moment came on lap 6, when Verstappen set a 1:19.932 — nearly a full second faster than anyone else on track — to break the back of Leclerc's challenge. From that point, the Red Bull driver managed his gap with the patience of a veteran, never pushing beyond what the conditions required but always responding when Leclerc threatened to close in. His race engineer Gianpiero Lambiase kept a calm voice in his ear: \"Push now, Max. He's trying something different.\" And each time, Verstappen found another tenth.\n\nLeclerc finished second after a gritty drive that included 10 overtakes and 15 defensive moves. The Monegasque driver's recovery from a disastrous Q1 to a front-row start had been remarkable, and he maintained that form on race day, holding off teammate Oscar Piastri and Oliver Bearman in a tense middle stint. \"Charles drove one of his best races of the season,\" Fred Vasseur said. \"He didn't have the car to beat Max today, but he extracted everything from it. That's all we can ask.\" Leclerc's 169 points now have him fifth in the standings, but with the constructor battle tightening, every point matters.\n\nOscar Piastri completed the podium with a charge from sixth on the grid — passing Oliver Bearman with a bold move through turns 9 and 10 on lap 28 that drew cheers from the Albert Park grandstands. \"The car had great race pace,\" Piastri said. \"We probably had the speed to challenge for the win, but track position is everything at Albert Park. From sixth, you're always fighting the clock as much as the other drivers.\" The Ferrari driver's third place was his sixth podium of the season, moving him to fourth in the championship with 202 points. His 18 defensive moves led the field, a testament to Ferrari's improved straight-line speed.\n\nTheo Pourchaire scored a brilliant fourth for McLaren — his best result of the season — beating his teammate Vittorio Dai by 17 positions after the Italian finished 21st. Pourchaire's consistency across the weekend has been a highlight for McLaren, and team principal Andrea Stella confirmed post-race that the Frenchman's seat for 2032 is now all but secured. \"Theo has grown enormously this year,\" Stella said. \"This result is the proof.\"\n\nOliver Bearman struggled to fifth after starting third, losing positions through the first round of pit stops when a slow rear-left change cost him track position. \"We had the pace for the podium,\" Bearman admitted. \"The pit stop was unfortunate, but that's racing. We'll come back stronger next week.\" Antonelli had a quiet afternoon, rising from fifth to sixth with 17 overtakes but unable to challenge the cars ahead. The championship leader's worst finish of the season was still a points-scoring result, and his refusal to settle saw him making passes into the closing laps. Logan Sargeant scored Kick Sauber's first points of the season with a superb eighth place, his pass on Esteban Ocon for ninth on lap 36 a moment of genuine class that had the Swiss team's garage in tears by the chequered flag.",
     "reporterQuote": "Antonelli is a phenomenal talent, yes, but let's not pretend he didn't inherit a spaceship.",
-    "image": "Images/Latest/Generic/On track (1).png"
+    "image": "Images/Latest/RedBull/Car on track (3).jpg"
   },
   {
     "section": "Analysis",
@@ -1020,7 +1020,7 @@ const PADDOCK_DATA = {
     "publication": "Pit Wall Analytics",
     "content": "The story of the Australian Grand Prix was written in the first three laps. Max Verstappen's start was crucial — a textbook launch that kept him ahead of Charles Leclerc into turn 1 — but it was his tyre management in the damp conditions that followed that defined the race. Telemetry data from Red Bull's systems shows Verstappen was deliberately two-tenths slower than Leclerc through sectors one and two on lap 2, but he was preserving his intermediate tyres through the wet patches while the Ferrari driver was pushing to stay in touch. \"I could hear Charles pushing hard on the radio,\" Verstappen revealed post-race. \"He was sliding around, and I knew that would cost him later.\"\n\nBy lap 7, as the racing line dried, Verstappen's patience paid off in spectacular fashion: he set the fastest lap of the race so far, a 1:19.932, pulling 1.2 seconds clear of Leclerc in a single tour. The gap was decisive — it forced Leclerc onto the back foot for the remainder of the first stint. \"The key was not pushing too hard too early,\" Verstappen explained. \"I could see the dry line forming. I just had to wait for it.\" His sector-two advantage through the fast sweeps was where the race was truly won — he carried an average of 4 km/h more through turns 6-9 than any other driver in the first stint, a margin that translated to nearly three tenths per lap.\n\nThe pit stop phase was equally critical. Red Bull's crew delivered a 2.3-second stop on lap 18, one of the fastest of the race, while Ferrari's 2.8-second stop for Leclerc lost valuable time. The undercut had been a threat all weekend, and Verstappen's out-lap on fresh intermediates was a masterpiece of tyre warming — he crossed the start-finish line just 0.6 seconds behind Leclerc despite pitting a lap earlier, effectively making the pass in the pits.\n\nFurther down the field, Yuki Tsunoda's charge from 17th to 7th was the standout performance of the afternoon. The Mercedes driver made 11 overtakes and 27 defensive moves, with his race engineer describing his pace through the middle sector as \"exceptional.\" Tsunoda's ability to read the changing track conditions was particularly impressive — he committed to a switch to slicks two laps before any other midfield runner, a gamble that gained him four positions in a single lap. Logan Sargeant's eighth place for Kick Sauber was built on flawless consistency — his lap time variance of 0.28 seconds was the lowest of any driver in the top ten, a stat that speaks volumes about the American's maturity on a day when tyre preservation was paramount. The Williams of George Russell, meanwhile, slipped from fourth to ninth after a slow first stop, the team's pit crew struggling with a front-right wheel nut that cost the Briton valuable track position. For a driver who had qualified fourth and harboured podium ambitions, the result was a bitter disappointment.",
     "reporterQuote": "F1 is an engineering championship decided by drivers, not the other way around.",
-    "image": "Images/Analysis/Generic/car front wing (1).jpg"
+    "image": "Images/Analysis/Generic/sidepod (1).jpg"
   },
   {
     "section": "Interviews",
@@ -1042,7 +1042,7 @@ const PADDOCK_DATA = {
     "publication": "Paddock Insider",
     "content": "When Logan Sargeant crossed the line in eighth place at Albert Park, the Kick Sauber garage erupted with a noise that had not been heard all season. Team members who had been with the Swiss outfit through three difficult years embraced each other. A mechanic who had worked through the night to replace a damaged gearbox was seen wiping tears from his eyes. The first points of 2031 had been a long time coming — 15 races of near-misses, mechanical failures, and agonisingly close finishes that had left the team rooted to the bottom of the constructors' championship. \"I can't describe what this means,\" Sargeant said, his voice cracking with emotion as he hugged each member of his crew. \"The team has worked so hard. We've had so many races where we deserved points and didn't get them. Today, everything came together. Every decision, every pit stop, every corner — it was perfect.\"\n\nThe American driver's race was a study in patience and tyre management. Starting 14th, he avoided the chaos of the opening laps and settled into a rhythm that his race engineer described afterward as \"the most consistent stint of his career.\" His lap times in the middle of the race — a string of 1:19.0s that barely varied by more than two tenths — were as fast as the leaders, a remarkable feat for a car that had been on the back foot all season. \"The car was fantastic today,\" Sargeant explained. \"We made some setup changes after qualifying that transformed the handling. The balance through turns 6-9 was the best it's been all year, and that gave me the confidence to push.\"\n\nHis pass on Esteban Ocon for ninth on lap 36 was the moment that secured the points — a perfectly judged move into turn 3, where Sargeant committed to the outside line and carried more speed through the corner exit. Ocon, defending his inside line, was powerless to respond. \"I saw him in my mirrors and I knew I had to be brave,\" Sargeant said. \"I committed and hoped the grip was there. It was.\" Team principal Alessandro Alunni Bravi called the result \"a reward for resilience\" and confirmed that Sargeant's seat for 2032 is now part of the team's long-term planning. \"We've been telling Logan that the points would come if he kept delivering performances like this,\" Bravi said. \"Today was proof that patience and hard work are rewarded in this sport. Eighth place might not seem like much to the top teams, but for us, it feels like a victory.\" The result moves Sauber level with Haas on 12 points in the constructors' championship — a battle that could define the team's season and shape its future in the sport. For Pierre Gasly, Sauber's other driver, the weekend was another frustrating blanks, the Frenchman finishing 20th after struggling with a hydraulic issue throughout the race.",
     "reporterQuote": "Oscar Piastri did not just change teams in 2029; he accepted a holy crusade.",
-    "image": "Images/Behind The Scenes/Generic/garage (1).png"
+    "image": "Images/Behind The Scenes/Generic/Tireshot (2).png"
   },
   {
     "section": "Standings Watch",
@@ -1053,7 +1053,117 @@ const PADDOCK_DATA = {
     "publication": "Le Sport Automobile",
     "content": "The numbers after the Australian Grand Prix tell a fascinating story. Kimi Antonelli still leads the championship with 321 points, but Max Verstappen's dominant win at Albert Park has cut the gap from 56 points to 39 — the smallest it has been since round five, when Verstappen's win in Barcelona halved what had been an 82-point lead after Antonelli's DNF in Azerbaijan. The championship narrative has shifted in subtle but important ways. Three races ago, the question was whether anyone could catch Antonelli. Now, with Verstappen taking 25 points out of the lead in a single weekend, the question has become: can Antonelli afford another off-day?\n\nVerstappen's fourth win of the season is a reminder that the four-time world champion is not going quietly. \"We're building momentum,\" he said after the race. \"The car is getting better, and I'm driving as well as I ever have. If we can keep this form through the next few races, we can make this a real championship fight.\" His confidence is backed by data — Red Bull have now won three of the last five races, and Verstappen's Albert Park performance was arguably his most complete of the season, combining qualifying brilliance with race-winning execution.\n\nThe constructors' championship is an increasingly one-sided affair at the top: Red Bull now lead with 512 points, Ferrari are second with 371, and Audi third with 326. Red Bull's 1-5 finish (Verstappen P1, Bearman P5) delivered 35 points — a crucial haul that extends their lead over Ferrari to 141 points. For Audi, the weekend was a missed opportunity. Antonelli's sixth place and Doriane Pin's DNF meant the team scored just 8 points, dropping them further behind in the constructors' fight. Antonio Almeida admitted post-race that the team \"got the setup wrong\" and paid the price. \"We've been strong on street circuits all year,\" he said. \"Albert Park exposed a weakness we need to address.\"\n\nFor Antonelli, P6 was his worst finish of the season by a significant margin — his previous worst was P4 at Imola. But the Italian's 17 overtakes — more than any other driver on track — showed his determination to salvage damage from a weekend that could have been much worse. \"Not every weekend can be perfect,\" he said philosophically. \"We didn't have the pace today, but we limited the damage. Next week is another chance, and we'll come back stronger.\" The championship lead of 39 points is still substantial with nine races remaining, but the margin for error has shrunk.\n\nThe midfield continues to produce compelling narratives. Theo Pourchaire's fourth place for McLaren moves the Woking team to seventh in the constructors', ahead of Aston Martin by a single point. Pourchaire's result is the best of his career and cements his reputation as one of the rising stars of the midfield. Logan Sargeant's eighth for Kick Sauber opens up a new front in the battle at the back — Sauber now sits level with Haas on 12 points, with Alpine trailing on 2. With nine races remaining, the battle to avoid last place in the constructors' championship is as tight as anything at the front.",
     "reporterQuote": "The paddock forgets that Esteban Ocon is a proven race winner.",
-    "image": "Images/Standings Watch/Generic/Screenshot 2026-07-01 133309.png"
+    "image": "Images/Standings Watch/Generic/Screenshot 2026-07-01 133253.png"
+  },
+  {
+    "section": "Latest",
+    "tag": "Qualifying Report",
+    "title": "Tsunoda Stuns Vegas: Mercedes Ace Takes Pole on the Strip",
+    "source": "DIETER VANCE, Apex International",
+    "reporter": "DIETER VANCE",
+    "publication": "Apex International",
+    "content": "Yuki Tsunoda delivered the standout moment of the 2031 season so far, claiming a brilliant pole position under the Las Vegas lights — his fourth career pole with a stunning 1:33.648 — a lap that left the Mercedes garage in disbelief and sent shockwaves through the paddock. The Japanese driver's Q3 effort was 0.726 seconds clear of Oscar Piastri's Ferrari, a margin unheard of at this level of the sport. \"I nearly cried on the in-lap,\" Tsunoda admitted, his voice trembling. \"I've been waiting for this my whole career. To do it here, in Vegas, under the lights — it's everything.\" Tsunoda's lap was a masterclass in low-grip management, perfectly negotiating the slippery Vegas surface that had caught out several of his rivals. His sector-two time through the high-speed sweeps was three tenths faster than anyone else — a margin that proved decisive on a circuit where track evolution played a significant role throughout the session. Kimi Antonelli qualified third for Audi, while Max Verstappen could only manage sixth after struggling with rear grip through the slower corners. For Williams, George Russell continued his remarkable season with fourth place, and Logan Sargeant's tenth marked another Q3 appearance for the resurgent Kick Sauber team.",
+    "reporterQuote": "Antonelli is a phenomenal talent, yes, but let's not pretend he didn't inherit a spaceship.",
+    "image": "Images/Latest/Generic/WinCelebration (8).png"
+  },
+  {
+    "section": "Analysis",
+    "tag": "Qualifying Deep Dive",
+    "title": "Vegas Sector Analysis: How Tsunoda Found Time No One Else Could",
+    "source": "SARAH JENKINS, Pit Wall Analytics",
+    "reporter": "SARAH JENKINS",
+    "publication": "Pit Wall Analytics",
+    "content": "The timing screens from Las Vegas qualifying reveal a performance that deserves to be studied. Yuki Tsunoda's pole lap of 1:33.648 was not just quick — it was dominant in a way that single-lap qualifying rarely produces. His advantage of 0.726 seconds over Oscar Piastri in second place was the largest pole margin of the 2031 season by a significant margin. Telemetry data shows Tsunoda's advantage was concentrated in sector two, where he gained three tenths on the field through the high-speed sweeps. The Mercedes driver carried an average of 5 km/h more through the flat-out kink at turn 7 than any other driver, a margin that points to exceptional confidence in the car's rear stability. \"I could feel the rear was planted from the first lap of Q3,\" Tsunoda explained. \"In Vegas, if you don't trust the rear, you lose a tenth in every corner. Today I trusted it completely.\" Kimi Antonelli's third place was a damage-limitation exercise after Audi struggled with front graining through the slow-speed sections, while Max Verstappen's sixth place was his worst qualifying result since Imola. The Red Bull driver lost time in sector three, where the tight walls and low-grip surface punished his aggressive corner-entry style. Logan Sargeant's tenth place for Kick Sauber was another quiet statement from the American, whose consistency across the three qualifying segments has become one of the underrated stories of the season.",
+    "reporterQuote": "F1 is an engineering championship decided by drivers, not the other way around.",
+    "image": "Images/Analysis/Generic/sidepod (2).jpg"
+  },
+  {
+    "section": "Interviews",
+    "tag": "Pole Reaction",
+    "title": "Tsunoda on Vegas Pole: 'I've Dreamed of This Since I Was a Kid'",
+    "source": "\"CHLOE\" CHLO MARTINEZ, Paddock Insider",
+    "reporter": "CHLOE \"CHLO\" MARTINEZ",
+    "publication": "Paddock Insider",
+    "content": "The moment Yuki Tsunoda crossed the line in Q3, the timing screen flashed P1 and the Mercedes garage exploded. Engineers hugged. Toto Wolff punched the air. And in the cockpit, Tsunoda sat motionless for ten seconds, his helmet still on, processing what he had just done. \"I couldn't move,\" Tsunoda said, finally pulling his helmet off to reveal a face streaked with tears and sweat. \"I just sat there thinking about every single step that got me here. My parents. My first go-kart. Every engineer who believed in me when the results weren't coming.\" The moment was particularly significant given Tsunoda's journey to this point. After a difficult start to his F1 career with VCARB, he moved to Mercedes in 2028 and spent three seasons as the team's second driver, scoring podiums but never quite reaching the top step. \"People wrote me off so many times,\" he said. \"They said I was too emotional, too inconsistent, that I'd never be a front-runner. I kept those articles. I read them when I need motivation.\" Toto Wolff called the pole \"one of the most emotional moments I've experienced in this sport\" and confirmed that Tsunoda's contract extension, announced earlier this month, now looks like \"the best decision we've made in years.\" For Mercedes, Tsunoda's pole is a statement of intent — the team that has been fourth in the constructors' championship all season suddenly looks like a genuine threat for race wins.",
+    "reporterQuote": "Can we talk about Kimi Antonelli? 69 wins at 24 years old!",
+    "image": "Images/Interviews/Generic/interview (3).png"
+  },
+  {
+    "section": "Behind The Scenes",
+    "tag": "Garage Report",
+    "title": "Sargeant's Quiet Q3 Streak: How Sauber Became the Midfield's Biggest Surprise",
+    "source": "ENZO MARCHETTI, Paddock Insider",
+    "reporter": "ENZO MARCHETTI",
+    "publication": "Paddock Insider",
+    "content": "While the spotlight in Las Vegas fell on Yuki Tsunoda's historic pole, a quieter but no less remarkable story unfolded further down the timing screens. Logan Sargeant qualified tenth for the second consecutive weekend, extending Kick Sauber's unexpected Q3 streak and cementing the American driver's reputation as one of the most improved performers on the grid. \"Two Q3 appearances in a row — that's not luck anymore,\" Sargeant said with a satisfied smile. \"That's consistency. The car is getting better every weekend, and I'm understanding how to extract the maximum from it.\" Sauber's turnaround has been one of the quietest but most impressive stories of the 2031 season. At the halfway point, the team had zero points and looked destined for last place in the constructors' championship. Now, with 12 points and two consecutive Q3 appearances, they sit level with Haas and within striking distance of Aston Martin. \"The upgrade package we introduced in Singapore has transformed the car,\" technical director James Key explained. \"The correlation between the wind tunnel data and on-track performance has been the best I've seen in my career. Logan's feedback has been instrumental in fine-tuning the setup.\" For Sargeant, the upturn in form has personal significance. The 31-year-old American has faced persistent speculation about his future in the sport, with several young drivers waiting in the wings. \"I don't think about the noise,\" he said. \"I think about the next corner, the next session, the next race. If I deliver performances like this, everything else takes care of itself.\" Sauber's resurgence adds another layer to a midfield battle that is shaping up to be one of the closest in recent memory.",
+    "reporterQuote": "Oscar Piastri did not just change teams in 2029; he accepted a holy crusade.",
+    "image": "Images/Behind The Scenes/Generic/garage (5).png"
+  },
+  {
+    "section": "Standings Watch",
+    "tag": "Championship Check",
+    "title": "Verstappen's Vegas Struggle: Championship Window Cracks Open for Antonelli",
+    "source": "PIERRE DUBOIS, Le Sport Automobile",
+    "reporter": "PIERRE DUBOIS",
+    "publication": "Le Sport Automobile",
+    "content": "Max Verstappen's sixth-place qualifying in Las Vegas is not a disaster in isolation — he started eighth at Spa and finished third — but the pattern is becoming harder to ignore. The Red Bull driver has now been outqualified by teammate Oliver Bearman in four of the last six races, and his gap to the front row in Vegas — over a full second — was his largest of the season. \"We're missing something on the low-grip circuits,\" Verstappen admitted. \"The car has pace on high-downforce tracks, but when the surface is slippery, we can't get the rear to behave. We need to understand why.\" The timing of Verstappen's struggles is particularly significant. With Kimi Antonelli starting third and championship rival Oscar Piastri second, the gap at the top of the standings could shift dramatically on Sunday. Antonelli leads Verstappen by 39 points — a margin that could grow to 46 points if he finishes ahead of the Dutchman in Vegas. \"Every weekend Verstappen doesn't maximise the result, the door opens a little wider for Antonelli,\" one senior paddock analyst noted. \"The question is whether Red Bull can solve their low-grip issues before the title slips away.\" For the constructors' championship, the picture is more stable. Red Bull still hold a 141-point lead over Ferrari, and even a difficult weekend in Vegas is unlikely to threaten that advantage. But with nine races remaining, the driver's championship is suddenly looking like a contest again — and Verstappen knows he cannot afford many more weekends like this.",
+    "reporterQuote": "The paddock forgets that Esteban Ocon is a proven race winner.",
+    "image": "Images/Standings Watch/Generic/Screenshot 2026-07-01 132558.png"
+  },
+  {
+    "section": "Latest",
+    "tag": "Race Report",
+    "title": "Antonelli Wins Vegas Thriller: Championship Leader Strikes Back After Red Flag Drama",
+    "source": "DIETER VANCE, Apex International",
+    "reporter": "DIETER VANCE",
+    "publication": "Apex International",
+    "content": "Kimi Antonelli delivered a statement drive under the Las Vegas lights, overcoming a red flag and a fierce battle with Charles Leclerc to take his eighth win of the 2031 season — the 70th of his career — and extend his championship lead to 49 points. Starting third, the Audi driver used a brilliant overcut strategy and superior tyre management to leapfrog the front-runners during the pit window, then held his nerve through a chaotic restart following a lap 40 red flag to cross the line 2.3 seconds clear of Leclerc's Ferrari. \"That was the hardest race I've had to win all year,\" Antonelli said, the Las Vegas skyline reflecting off his trophy. \"The conditions were tricky, the red flag reset everything, and Charles pushed me every single lap. But the car was incredible tonight.\" The race was defined by a thrilling first 20 laps in which Antonelli, polesitter Yuki Tsunoda, and Oscar Piastri traded times within a second — a three-way battle that produced some of the closest racing of the season. Antonelli's decisive moment came when he stayed out three laps longer than his rivals during the first pit window, nursing his intermediate tyres to perfection and emerging with track position that he would never surrender. Leclerc finished second after a stunning drive from fifth on the grid, while Max Verstappen completed the podium with a composed recovery from sixth. Carlos Sainz was the driver of the day for Williams, climbing from 15th to fifth, while Pierre Gasly produced a remarkable charge from 21st to ninth, executing 30 overtakes in one of the finest midfield performances of the season.",
+    "reporterQuote": "Antonelli is a phenomenal talent, yes, but let's not pretend he didn't inherit a spaceship.",
+    "image": "Images/Latest/Audi/Car on track (3).jpg"
+  },
+  {
+    "section": "Analysis",
+    "tag": "Race Analysis",
+    "title": "Vegas Decoded: How Antonelli's Overcut Won the Race",
+    "source": "SARAH JENKINS, Pit Wall Analytics",
+    "reporter": "SARAH JENKINS",
+    "publication": "Pit Wall Analytics",
+    "content": "The Las Vegas Grand Prix will be remembered for the red flag, the restart, and the duels under the lights. But the race was won in a three-lap window on lap 17 that will be studied in engineering rooms for months. Kimi Antonelli's overcut on Oscar Piastri and Yuki Tsunoda was the defining strategic move of the 2031 season — a perfectly executed sequence that transformed a potential podium into a race-winning advantage. The data tells the story clearly. Antonelli, running third on lap 15, was 1.2 seconds behind Tsunoda when the leaders began their pit window. Rather than following them in, Audi's strategists kept Antonelli on track for three additional laps — a decision that required him to extract maximum performance from tyres that were already 17 laps old. \"We knew the undercut was the default play,\" Audi's strategy director explained. \"Everyone expected it. We decided the overcut was higher risk but higher reward. Kimi had to deliver, and he did.\" Antonelli's in-lap on lap 18 was a masterclass in tyre management: he set a 1:37.441, the fastest lap of the race at that point, creating enough of a gap to rejoin ahead of both Tsunoda and Piastri. The numbers are stark: Antonelli gained 0.8 seconds on his out-lap alone compared to what Tsunoda had managed on fresh tyres, a testament to how well he had preserved his rubber through the opening stint. The red flag on lap 40 reset the race and created a new dynamic, but Antonelli's restart management was equally impressive — he held off Leclerc through turns 1 and 2 with textbook defensive driving, then pulled a 1.5-second gap within five laps to secure the win — the 70th of his career, putting him in an exclusive club of drivers to reach that milestone.",
+    "reporterQuote": "F1 is an engineering championship decided by drivers, not the other way around.",
+    "image": "Images/Analysis/Generic/car front wing (2).jpg"
+  },
+  {
+    "section": "Interviews",
+    "tag": "Driver Interview",
+    "title": "Gasly's P21-to-P9 Charge: 'I Passed More Cars Tonight Than in My Whole Career'",
+    "source": "JAX VANDERBILT, Paddock Insider",
+    "reporter": "JAX VANDERBILT",
+    "publication": "Paddock Insider",
+    "content": "Pierre Gasly crossed the line in ninth place at Las Vegas, climbed out of his Kick Sauber, and stood beside the car for a long moment, breathing hard. He had just completed one of the most remarkable charges in recent memory — from 21st on the grid to a points-paying ninth, executing 30 overtakes in a race that saw more passing than any other this season. \"I don't think I've ever passed that many cars in my entire career, let alone one race,\" Gasly said, still catching his breath. \"Every lap was a battle. I was fighting from the first corner to the last.\" The Frenchman's drive was built on a series of bold moves in the opening laps, where he gained seven positions before the first pit window. His tyre management through the middle stint was exceptional — he ran 22 laps on a set of intermediates that most teams expected to last only 18, gaining track position as his rivals were forced into earlier stops. \"The car was incredible tonight,\" Gasly said. \"We made some changes after qualifying that transformed the balance. I could push in sectors where I had no confidence yesterday. That's the difference.\" The result is Gasly's first points finish since joining Kick Sauber mid-season, and it moves the Swiss team to ninth in the constructors' championship — ahead of Haas for the first time in 2031. \"This is why you never give up,\" he added. \"If you'd asked me after qualifying if points were possible, I'd have said no. But racing is 300 kilometres, not one lap. And tonight, we proved that.\"",
+    "reporterQuote": "Max, mate, four world championships, 85 wins, incredible...",
+    "image": "Images/Interviews/Generic/interview (3).png"
+  },
+  {
+    "section": "Behind The Scenes",
+    "tag": "Garage Report",
+    "title": "Sainz's Vegas Masterclass: From P15 to P5 for Williams' Best Result of 2031",
+    "source": "ENZO MARCHETTI, Paddock Insider",
+    "reporter": "ENZO MARCHETTI",
+    "publication": "Paddock Insider",
+    "content": "Carlos Sainz has been quietly rebuilding his career at Williams Racing since leaving Ferrari at the end of 2030. But in Las Vegas, the Spanish driver delivered a performance that served as a reminder to the entire paddock that he remains one of the most complete drivers on the grid. Starting 15th after a difficult qualifying session that saw him fail to set a time in Q2 due to a mechanical issue, Sainz sliced through the field with relentless precision, executing 26 overtakes and making 23 defensive moves to cross the line in fifth place — Williams' best result of the 2031 season. \"This one feels special,\" Sainz said, his race suit still dripping with sweat. \"When you start that far back, you have to take risks. Every overtake is a gamble. But the car was hooked up tonight, and I was in a rhythm where I felt like I could pass anyone.\" His charge included a spectacular four-car pass on lap 23, where Sainz used the slipstream down the Strip to sweep past three midfield cars in a single braking zone — a move that drew gasps from the Williams pit wall and was immediately replayed on the broadcast feed. \"Carlos drove with absolute commitment tonight,\" Williams team principal James Vowles said. \"He's been delivering performances like this all season, but tonight was the first time the result fully reflected the talent. This is the Carlos Sainz we signed.\" The result moves Sainz to 17 points for the season and lifts Williams to 81 points in the constructors' championship, firmly in sixth place and closing on VCARB ahead. For a team that was ninth at the halfway point, the trajectory is unmistakable.",
+    "reporterQuote": "Oscar Piastri did not just change teams in 2029; he accepted a holy crusade.",
+    "image": "Images/Behind The Scenes/Generic/TravelPlane (3).png"
+  },
+  {
+    "section": "Standings Watch",
+    "tag": "Championship Check",
+    "title": "Antonelli Answers: Championship Lead Back to 49 After Dominant Vegas Win",
+    "source": "PIERRE DUBOIS, Le Sport Automobile",
+    "reporter": "PIERRE DUBOIS",
+    "publication": "Le Sport Automobile",
+    "content": "After two weekends of questions about whether his championship lead was shrinking, Kimi Antonelli delivered the only answer that matters in Vegas: a race win. The Italian's eighth victory of the 2031 season — the 70th of his career — extends his lead over Max Verstappen to 49 points — 346 to 297 — and restores the status quo after Verstappen's Albert Park win had cut the gap to 39. The constructors' championship picture is shifting too. Red Bull still lead with 527 points, but Ferrari's double finish (Leclerc P2, Piastri P4) has closed the gap to 126 points, while Audi's win moves them to 351 points in third — just 50 behind Ferrari. \"We needed this,\" Antonelli admitted. \"Not just for the points, but for the momentum. Vegas could have been a difficult weekend after qualifying, but the team executed perfectly and we came away with maximum points.\" For Verstappen, third place was damage limitation after a qualifying that left him sixth on the grid. \"We didn't have the pace to win tonight,\" he said. \"The car was better than yesterday, but not good enough. We need to understand why.\" The midfield battle continues to deliver stories. Pierre Gasly's ninth place for Kick Sauber moves the Swiss team ahead of Haas in the constructors' for the first time this season, while Esteban Ocon's sixth place for Aston Martin lifts them to eighth in the standings. Carlos Sainz's fifth place was Williams' best result of the year and moves him to 12th in the driver's championship. With eight races remaining, the season is entering its decisive phase.",
+    "reporterQuote": "The paddock forgets that Esteban Ocon is a proven race winner.",
+    "image": "Images/Standings Watch/Generic/Screenshot 2026-07-01 132604.png"
   }
 ],
   "standings": {
@@ -1062,43 +1172,43 @@ const PADDOCK_DATA = {
       "num": 376,
       "name": "Kimi Antonelli",
       "team": "Audi",
-      "points": 321,
+      "points": 346,
       "color": "#808080"
     },
     {
       "num": 10,
       "name": "Max Verstappen",
       "team": "Red Bull Racing",
-      "points": 282,
+      "points": 297,
       "color": "#3671C6"
     },
     {
-      "num": 142,
+      "num": 27,
       "name": "Oliver Bearman",
       "team": "Red Bull Racing",
       "points": 230,
       "color": "#3671C6"
     },
     {
-      "num": 102,
+      "num": 81,
       "name": "Oscar Piastri",
       "team": "Ferrari",
-      "points": 202,
+      "points": 214,
       "color": "#E8002D"
     },
     {
-      "num": 81,
-      "name": "Yuki Tsunoda",
-      "team": "Mercedes",
-      "points": 154,
-      "color": "#27F4D2"
-    },
-    {
-      "num": 2,
+      "num": 16,
       "name": "Charles Leclerc",
       "team": "Ferrari",
-      "points": 169,
+      "points": 187,
       "color": "#E8002D"
+    },
+    {
+      "num": 22,
+      "name": "Yuki Tsunoda",
+      "team": "Mercedes",
+      "points": 160,
+      "color": "#27F4D2"
     },
     {
       "num": 18,
@@ -1108,105 +1218,105 @@ const PADDOCK_DATA = {
       "color": "#6692FF"
     },
     {
-      "num": 107,
-      "name": "Frederik Vesti",
-      "team": "Mercedes",
-      "points": 54,
-      "color": "#27F4D2"
-    },
-    {
-      "num": 23,
+      "num": 63,
       "name": "George Russell",
       "team": "Williams Racing",
       "points": 64,
-      "color": "#64C4FF"
+      "color": "#00A3E0"
     },
     {
-      "num": 14,
-      "name": "Esteban Ocon",
-      "team": "Aston Martin",
-      "points": 36,
-      "color": "#229971"
+      "num": 12,
+      "name": "Frederik Vesti",
+      "team": "Mercedes",
+      "points": 58,
+      "color": "#27F4D2"
     },
     {
-      "num": 87,
+      "num": 7,
       "name": "Theo Pourchaire",
       "team": "McLaren",
       "points": 51,
       "color": "#FF8000"
     },
     {
-      "num": 74,
+      "num": 31,
+      "name": "Esteban Ocon",
+      "team": "Aston Martin",
+      "points": 44,
+      "color": "#006F62"
+    },
+    {
+      "num": 55,
+      "name": "Carlos Sainz",
+      "team": "Williams Racing",
+      "points": 17,
+      "color": "#00A3E0"
+    },
+    {
+      "num": 8,
+      "name": "Isack Hadjar",
+      "team": "VCARB",
+      "points": 13,
+      "color": "#6692FF"
+    },
+    {
+      "num": 47,
       "name": "Mick Schumacher",
       "team": "Haas F1",
       "points": 12,
       "color": "#B6BABD"
     },
     {
-      "num": 144,
-      "name": "Isack Hadjar",
-      "team": "VCARB",
-      "points": 12,
-      "color": "#6692FF"
-    },
-    {
-      "num": 116,
+      "num": 2,
       "name": "Logan Sargeant",
       "team": "Kick Sauber",
       "points": 12,
-      "color": "#66BB6A"
+      "color": "#52E252"
     },
     {
-      "num": 11,
-      "name": "Carlos Sainz",
-      "team": "Williams Racing",
-      "points": 7,
-      "color": "#64C4FF"
-    },
-    {
-      "num": 636,
+      "num": 28,
       "name": "Doriane Pin",
       "team": "Audi",
       "points": 5,
       "color": "#808080"
     },
     {
-      "num": 95,
+      "num": 5,
+      "name": "Pierre Gasly",
+      "team": "Kick Sauber",
+      "points": 2,
+      "color": "#52E252"
+    },
+    {
+      "num": 43,
+      "name": "Franco Colapinto",
+      "team": "Alpine",
+      "points": 2,
+      "color": "#FF87BC"
+    },
+    {
+      "num": 4,
       "name": "Liam Lawson",
       "team": "Haas F1",
       "points": 1,
       "color": "#B6BABD"
     },
     {
-      "num": 15,
-      "name": "Pierre Gasly",
-      "team": "Kick Sauber",
-      "points": 0,
-      "color": "#66BB6A"
-    },
-    {
-      "num": 242,
+      "num": 44,
       "name": "Zane Maloney",
       "team": "Alpine",
       "points": 0,
-      "color": "#0093CC"
+      "color": "#FF87BC"
     },
     {
-      "num": 248,
-      "name": "Franco Colapinto",
-      "team": "Alpine",
-      "points": 2,
-      "color": "#0093CC"
-    },
-    {
-      "num": 373,
+      "num": 14,
       "name": "Arvid Lindblad",
       "team": "Aston Martin",
       "points": 0,
-      "color": "#229971"
+      "color": "#006F62"
     },
     {
-      "num": 551,
+      "num": 11,
       "name": "Vittorio Dai",
       "team": "McLaren",
       "points": 0,
@@ -1215,59 +1325,70 @@ const PADDOCK_DATA = {
   ],
   "constructors": [
     {
+      "num": 1,
       "name": "Red Bull Racing",
-      "points": 512,
+      "points": 527,
       "color": "#3671C6"
     },
     {
-      "name": "Audi",
-      "points": 326,
-      "color": "#808080"
-    },
-    {
+      "num": 2,
       "name": "Ferrari",
-      "points": 371,
+      "points": 401,
       "color": "#E8002D"
     },
     {
+      "num": 3,
+      "name": "Audi",
+      "points": 351,
+      "color": "#808080"
+    },
+    {
+      "num": 4,
       "name": "Mercedes",
-      "points": 208,
+      "points": 218,
       "color": "#27F4D2"
     },
     {
+      "num": 5,
       "name": "VCARB",
-      "points": 93,
+      "points": 94,
       "color": "#6692FF"
     },
     {
+      "num": 6,
       "name": "Williams Racing",
-      "points": 71,
-      "color": "#64C4FF"
+      "points": 81,
+      "color": "#00A3E0"
     },
     {
-      "name": "Aston Martin",
-      "points": 36,
-      "color": "#229971"
-    },
-    {
+      "num": 7,
       "name": "McLaren",
       "points": 51,
       "color": "#FF8000"
     },
     {
+      "num": 8,
+      "name": "Aston Martin",
+      "points": 44,
+      "color": "#006F62"
+    },
+    {
+      "num": 9,
+      "name": "Kick Sauber",
+      "points": 14,
+      "color": "#52E252"
+    },
+    {
+      "num": 10,
       "name": "Haas F1",
       "points": 13,
       "color": "#B6BABD"
     },
     {
-      "name": "Kick Sauber",
-      "points": 12,
-      "color": "#66BB6A"
-    },
-    {
+      "num": 11,
       "name": "Alpine",
       "points": 2,
-      "color": "#0093CC"
+      "color": "#FF87BC"
     }
   ]
 },
@@ -8801,137 +8922,544 @@ const PADDOCK_DATA = {
         "status": "DNF"
       }
     ]
+  },
+  {
+    "round": 16,
+    "country": "United States",
+    "flag": "🇺🇸",
+    "weather": "Drizzle, 11°C",
+    "startingGrid": [
+      {
+        "pos": 1,
+        "driver": "Yuki Tsunoda",
+        "team": "Mercedes",
+        "time": "1:33.648",
+        "gap": "+0.000"
+      },
+      {
+        "pos": 2,
+        "driver": "Oscar Piastri",
+        "team": "Ferrari",
+        "time": "1:34.374",
+        "gap": "+0.726"
+      },
+      {
+        "pos": 3,
+        "driver": "Kimi Antonelli",
+        "team": "Audi",
+        "time": "1:34.475",
+        "gap": "+0.827"
+      },
+      {
+        "pos": 4,
+        "driver": "George Russell",
+        "team": "Williams Racing",
+        "time": "1:34.599",
+        "gap": "+0.951"
+      },
+      {
+        "pos": 5,
+        "driver": "Charles Leclerc",
+        "team": "Ferrari",
+        "time": "1:34.616",
+        "gap": "+0.968"
+      },
+      {
+        "pos": 6,
+        "driver": "Max Verstappen",
+        "team": "Red Bull Racing",
+        "time": "1:34.666",
+        "gap": "+1.018"
+      },
+      {
+        "pos": 7,
+        "driver": "Esteban Ocon",
+        "team": "Aston Martin",
+        "time": "1:34.667",
+        "gap": "+1.019"
+      },
+      {
+        "pos": 8,
+        "driver": "Oliver Bearman",
+        "team": "Red Bull Racing",
+        "time": "1:34.779",
+        "gap": "+1.131"
+      },
+      {
+        "pos": 9,
+        "driver": "Frederik Vesti",
+        "team": "Mercedes",
+        "time": "1:34.794",
+        "gap": "+1.146"
+      },
+      {
+        "pos": 10,
+        "driver": "Logan Sargeant",
+        "team": "Kick Sauber",
+        "time": "1:35.271",
+        "gap": "+1.623"
+      },
+      {
+        "pos": 11,
+        "driver": "Liam Lawson",
+        "team": "Haas F1",
+        "time": "1:34.953",
+        "gap": "+0.859"
+      },
+      {
+        "pos": 12,
+        "driver": "Arvid Lindblad",
+        "team": "Aston Martin",
+        "time": "1:34.999",
+        "gap": "+0.905"
+      },
+      {
+        "pos": 13,
+        "driver": "Theo Pourchaire",
+        "team": "McLaren",
+        "time": "1:35.071",
+        "gap": "+0.977"
+      },
+      {
+        "pos": 14,
+        "driver": "Isack Hadjar",
+        "team": "VCARB",
+        "time": "1:35.288",
+        "gap": "+1.194"
+      },
+      {
+        "pos": 15,
+        "driver": "Carlos Sainz",
+        "team": "Williams Racing",
+        "time": "--",
+        "gap": "--"
+      },
+      {
+        "pos": 16,
+        "driver": "Mick Schumacher",
+        "team": "Haas F1",
+        "time": "1:35.318",
+        "gap": "+1.000"
+      },
+      {
+        "pos": 17,
+        "driver": "Franco Colapinto",
+        "team": "Alpine",
+        "time": "1:35.397",
+        "gap": "+1.079"
+      },
+      {
+        "pos": 18,
+        "driver": "Vittorio Dai",
+        "team": "McLaren",
+        "time": "1:35.400",
+        "gap": "+1.082"
+      },
+      {
+        "pos": 19,
+        "driver": "Zane Maloney",
+        "team": "Alpine",
+        "time": "1:35.411",
+        "gap": "+1.093"
+      },
+      {
+        "pos": 20,
+        "driver": "Lance Stroll",
+        "team": "VCARB",
+        "time": "1:35.658",
+        "gap": "+1.340"
+      },
+      {
+        "pos": 21,
+        "driver": "Pierre Gasly",
+        "team": "Kick Sauber",
+        "time": "1:35.806",
+        "gap": "+1.488"
+      },
+      {
+        "pos": 22,
+        "driver": "Doriane Pin",
+        "team": "Audi",
+        "time": "1:35.170",
+        "gap": "+1.076"
+      }
+    ],
+    "raceResults": [
+      {
+        "pos": 1,
+        "driver": "Kimi Antonelli",
+        "team": "Audi",
+        "pts": 25,
+        "start": 3,
+        "finish": 1,
+        "fastest": "1:36.786",
+        "overtakes": 19,
+        "defends": 8
+      },
+      {
+        "pos": 2,
+        "driver": "Charles Leclerc",
+        "team": "Ferrari",
+        "pts": 18,
+        "start": 5,
+        "finish": 2,
+        "fastest": "1:36.777",
+        "overtakes": 20,
+        "defends": 19
+      },
+      {
+        "pos": 3,
+        "driver": "Max Verstappen",
+        "team": "Red Bull Racing",
+        "pts": 15,
+        "start": 6,
+        "finish": 3,
+        "fastest": "1:38.160",
+        "overtakes": 18,
+        "defends": 16
+      },
+      {
+        "pos": 4,
+        "driver": "Oscar Piastri",
+        "team": "Ferrari",
+        "pts": 12,
+        "start": 2,
+        "finish": 4,
+        "fastest": "1:38.062",
+        "overtakes": 25,
+        "defends": 16
+      },
+      {
+        "pos": 5,
+        "driver": "Carlos Sainz",
+        "team": "Williams Racing",
+        "pts": 10,
+        "start": 15,
+        "finish": 5,
+        "fastest": "1:37.514",
+        "overtakes": 26,
+        "defends": 23
+      },
+      {
+        "pos": 6,
+        "driver": "Esteban Ocon",
+        "team": "Aston Martin",
+        "pts": 8,
+        "start": 7,
+        "finish": 6,
+        "fastest": "1:37.295",
+        "overtakes": 19,
+        "defends": 33
+      },
+      {
+        "pos": 7,
+        "driver": "Yuki Tsunoda",
+        "team": "Mercedes",
+        "pts": 6,
+        "start": 1,
+        "finish": 7,
+        "fastest": "1:38.253",
+        "overtakes": 29,
+        "defends": 42
+      },
+      {
+        "pos": 8,
+        "driver": "Frederik Vesti",
+        "team": "Mercedes",
+        "pts": 4,
+        "start": 9,
+        "finish": 8,
+        "fastest": "1:38.280",
+        "overtakes": 18,
+        "defends": 25
+      },
+      {
+        "pos": 9,
+        "driver": "Pierre Gasly",
+        "team": "Kick Sauber",
+        "pts": 2,
+        "start": 21,
+        "finish": 9,
+        "fastest": "1:36.905",
+        "overtakes": 30,
+        "defends": 29
+      },
+      {
+        "pos": 10,
+        "driver": "Isack Hadjar",
+        "team": "VCARB",
+        "pts": 1,
+        "start": 14,
+        "finish": 10,
+        "fastest": "1:37.290",
+        "overtakes": 26,
+        "defends": 20
+      },
+      {
+        "pos": 11,
+        "driver": "Zane Maloney",
+        "team": "Alpine",
+        "pts": 0,
+        "start": 19,
+        "finish": 11,
+        "fastest": "1:37.961",
+        "overtakes": 27,
+        "defends": 21
+      },
+      {
+        "pos": 12,
+        "driver": "Vittorio Dai",
+        "team": "McLaren",
+        "pts": 0,
+        "start": 18,
+        "finish": 12,
+        "fastest": "1:37.037",
+        "overtakes": 15,
+        "defends": 32
+      },
+      {
+        "pos": 13,
+        "driver": "Arvid Lindblad",
+        "team": "Aston Martin",
+        "pts": 0,
+        "start": 12,
+        "finish": 13,
+        "fastest": "1:38.928",
+        "overtakes": 20,
+        "defends": 33
+      },
+      {
+        "pos": 14,
+        "driver": "Logan Sargeant",
+        "team": "Kick Sauber",
+        "pts": 0,
+        "start": 10,
+        "finish": 14,
+        "fastest": "1:38.039",
+        "overtakes": 11,
+        "defends": 15
+      },
+      {
+        "pos": 15,
+        "driver": "Doriane Pin",
+        "team": "Audi",
+        "pts": 0,
+        "start": 22,
+        "finish": 15,
+        "fastest": "1:38.713",
+        "overtakes": 29,
+        "defends": 11
+      },
+      {
+        "pos": 16,
+        "driver": "Franco Colapinto",
+        "team": "Alpine",
+        "pts": 0,
+        "start": 17,
+        "finish": 16,
+        "fastest": "1:38.683",
+        "overtakes": 15,
+        "defends": 22
+      },
+      {
+        "pos": 17,
+        "driver": "Mick Schumacher",
+        "team": "Haas F1",
+        "pts": 0,
+        "start": 16,
+        "finish": 17,
+        "fastest": "1:38.586",
+        "overtakes": 17,
+        "defends": 13
+      },
+      {
+        "pos": 18,
+        "driver": "Oliver Bearman",
+        "team": "Red Bull Racing",
+        "pts": 0,
+        "start": 8,
+        "finish": 18,
+        "fastest": "1:39.250",
+        "overtakes": 20,
+        "defends": 44
+      },
+      {
+        "pos": 19,
+        "driver": "Theo Pourchaire",
+        "team": "McLaren",
+        "pts": 0,
+        "start": 13,
+        "finish": 19,
+        "fastest": "1:39.057",
+        "overtakes": 10,
+        "defends": 17
+      },
+      {
+        "pos": 20,
+        "driver": "Lance Stroll",
+        "team": "VCARB",
+        "pts": 0,
+        "start": 20,
+        "finish": 20,
+        "fastest": "1:39.581",
+        "overtakes": 9,
+        "defends": 11
+      },
+      {
+        "pos": 21,
+        "driver": "Liam Lawson",
+        "team": "Haas F1",
+        "pts": 0,
+        "start": 11,
+        "finish": 21,
+        "fastest": "1:40.354",
+        "overtakes": 8,
+        "defends": 18
+      },
+      {
+        "pos": 22,
+        "driver": "George Russell",
+        "team": "Williams Racing",
+        "pts": 0,
+        "start": 4,
+        "finish": 22,
+        "fastest": "1:38.207",
+        "overtakes": 13,
+        "defends": 27
+      }
+    ],
+    "sprintResults": []
   }
 ],
   "driverStats": {
   "Kimi Antonelli": {
-    "races": 183,
-    "wins": 69,
-    "podiums": 129,
+    "races": 184,
+    "wins": 70,
+    "podiums": 130,
     "poles": 30
   },
   "Max Verstappen": {
-    "races": 347,
+    "races": 348,
     "wins": 86,
-    "podiums": 176,
+    "podiums": 177,
     "poles": 83
   },
   "Oliver Bearman": {
-    "races": 63,
+    "races": 64,
     "wins": 4,
     "podiums": 8,
     "poles": 2
   },
   "Oscar Piastri": {
-    "races": 205,
+    "races": 206,
     "wins": 53,
     "podiums": 121,
     "poles": 54
   },
   "Yuki Tsunoda": {
-    "races": 201,
+    "races": 202,
     "wins": 3,
     "podiums": 27,
-    "poles": 3
+    "poles": 4
   },
   "Charles Leclerc": {
-    "races": 287,
+    "races": 288,
     "wins": 8,
-    "podiums": 63,
+    "podiums": 64,
     "poles": 31
   },
   "Lance Stroll": {
-    "races": 305,
+    "races": 306,
     "wins": 1,
     "podiums": 9,
     "poles": 2
   },
   "Frederik Vesti": {
-    "races": 111,
+    "races": 112,
     "wins": 0,
     "podiums": 0,
     "poles": 0
   },
   "George Russell": {
-    "races": 241,
+    "races": 242,
     "wins": 3,
     "podiums": 24,
     "poles": 3
   },
   "Esteban Ocon": {
-    "races": 294,
+    "races": 295,
     "wins": 2,
     "podiums": 13,
     "poles": 0
   },
   "Theo Pourchaire": {
-    "races": 159,
+    "races": 160,
     "wins": 1,
     "podiums": 17,
     "poles": 6
   },
   "Mick Schumacher": {
-    "races": 226,
+    "races": 227,
     "wins": 0,
     "podiums": 0,
     "poles": 0
   },
   "Isack Hadjar": {
-    "races": 87,
+    "races": 88,
     "wins": 0,
     "podiums": 0,
     "poles": 0
   },
   "Logan Sargeant": {
-    "races": 183,
+    "races": 184,
     "wins": 0,
     "podiums": 0,
     "poles": 0
   },
   "Carlos Sainz": {
-    "races": 345,
+    "races": 346,
     "wins": 7,
     "podiums": 50,
     "poles": 18
   },
   "Doriane Pin": {
-    "races": 15,
+    "races": 16,
     "wins": 0,
     "podiums": 0,
     "poles": 0
   },
   "Liam Lawson": {
-    "races": 111,
+    "races": 112,
     "wins": 0,
     "podiums": 1,
     "poles": 0
   },
   "Pierre Gasly": {
-    "races": 291,
+    "races": 292,
     "wins": 1,
     "podiums": 7,
     "poles": 0
   },
   "Zane Maloney": {
-    "races": 39,
+    "races": 40,
     "wins": 0,
     "podiums": 0,
     "poles": 0
   },
   "Franco Colapinto": {
-    "races": 63,
+    "races": 64,
     "wins": 0,
     "podiums": 0,
     "poles": 0
   },
   "Arvid Lindblad": {
-    "races": 63,
+    "races": 64,
     "wins": 0,
     "podiums": 0,
     "poles": 0
   },
   "Vittorio Dai": {
-    "races": 15,
+    "races": 16,
     "wins": 0,
     "podiums": 0,
     "poles": 0
